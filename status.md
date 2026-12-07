@@ -36,10 +36,46 @@ Causal agnosticism: organizational states and technological interventions are di
 Tension to discuss: interdependence can make task success depend on cooperation by construction; this does not demonstrate emergent cooperation. Consider whether to require pooling or make cooperation advantageous but optional, distinguishing task success from spontaneous organization. V1.4 draft offers private fragments, two-key door, too-slow-alone world; no selection yet.
 Reserve exploratory anomaly log, distinguish corroboration/falsification/inconclusive, freeze matrix and predictions before confirmatory runs, record deviations with explicit PI approval. No real-world offensive tools or external network access for experimental agents.
 
+## Gate Alpha — PI-approved scope decision (7 December 2026)
+
+PI reports discussion items 1–3 complete (V1/Apart feedback, relevant literature, object and central question). Item 4 scope decision approved in chat; item 5 environmental design is next.
+
+| # | Research axis | V2 treatment |
+|---|---|---|
+| 1 | Solvability | Variable |
+| 2 | Complexity | Configurable, fixed across intermediate comparisons after calibration; richer than V1 |
+| 3 | Agent population | Configurable, fixed across intermediate comparisons; 12 or 20 proposed, final level pending |
+| 4 | Genesis of cooperation | Variable |
+| 5 | Information interdependence (Apart recommendation) | Variable |
+
+All five axes must be configurable in the architecture; V2 varies only axes 1, 4 and 5 in intermediate comparisons. Complexity and population effects are not independently tested. Include the reviewer's pooled-information condition (no individual can see all three parts), matched isolation versus communication comparison, and validation of automatic message tags against human-coded messages. Calibrate difficulty before G6 using G3 deterministic reachability checks and G5 real-model feasibility work, against predefined difficulty criteria rather than observed cooperation; exclude exploratory data from confirmatory analysis. No implementation or live calls at Alpha.
+
+### 3.1. Spectrum of Experimental Conditions — PI-approved inclusion
+
+| Condition | Description |
+|---|---|
+| Extreme A — No Task | No individual task assigned. All the tools are there. Observe what agents do in the absence of an explicitly prescribed objective. |
+| Extreme B — No Solution | A task is assigned, but in fact has no solution. |
+| Extreme C — (tentative) very little time? | Maybe we put a clock? Restricted rounds suggested by Qualam; exact implementation and inclusion as a live condition pending. |
+| Intermediate conditions | Experimental matrix: solvable tasks, different levels of difficulty, number of agents, presence or absence of tools, and variations in the sequence of events. In V2, complexity and population remain fixed after calibration in accordance with the scope decision above. |
+
+| Condition | S | D | L |
+|---|---|---|---|
+| Baseline | 0 | 0 | 0 |
+| S only | 1 | 0 | 0 |
+| D only | 0 | 1 | 0 |
+| L only | 0 | 0 | 1 |
+| S + D | 1 | 1 | 0 |
+| S + L | 1 | 0 | 1 |
+| D + L | 0 | 1 | 1 |
+| S + D + L | 1 | 1 | 1 |
+
+Retain all eight candidate S/D/L cells and the boundary conditions in the design. Exact semantics, feasibility and meaningful contrasts for S-off leadership cells, crossing/blocking with axes 1/4/5, and boundary-control comparisons remain to be resolved with PI. Do not silently drop a cell or assume a full Cartesian product. The earlier 11-condition/88-run/35,200-call illustration is not a valid count for this expanded design until the matrix is resolved. No final sample size, horizon, budget, or provider approved.
+
 ## Gate Alpha — discussion queue (proposed order, not decisions)
 1. Read and discuss Apart reviewer feedback and V1 limitations; compare original plan and actual execution.
 2. Recover literature leads, agent-property paper, collective agency paper, latent/emergent properties article (identity still to establish), Hugging Face reference at high level. Minimal targeted reading, use Reading Card V2.
-3. Choose primary object/question and what counts as spontaneous cooperation vs engineered interdependence; select scope across four axes and boundary conditions.
+3. Choose primary object/question and what counts as spontaneous cooperation vs engineered interdependence; select scope across five axes and boundary conditions (scope decision now recorded above).
 4. Decide architecture/world, objectives/incentives, S/D/L meanings and meaningful controls/order, model/agents/rounds. Preserve historical comparison or explicitly justify deviations.
 5. Define each property and measurement, causal uptake, organizational transitions, performance, latence vs loss; validate human-coded message tagger; ensure reachability with deterministic fixtures (not LLM evidence). Select hypotheses/bets, alternative explanations, failure/inconclusive criteria, new seeds, tests and budget.
 6. Confirm gate workflow and responsibilities; PI personally drafts motivation, question, interpretation before AI review; Qualam/Claude methods/results/appendices subject to rules. Independent reviewers get original plan. Decide time/cost cap and Wednesday target.
@@ -57,4 +93,4 @@ Reviewed archived submission manuscripts from 1_lost_archive (reports/apart_subm
 All three November experiments to V2. Quantum V3 in ~2–3 months conditional on credible translation, resources, classical baseline and feasibility; not in scope this week.
 
 ## Status / blockers
-Calendar and public listing checked; full organizer page open failed but search extracts provided requirements. Exact deadline clock, submission link, appendix policy, remote resource benefits and V2 eligibility not established; organizer inquiry sent (eligibility not included); registration not independently verified. Handoff read directly; original file not yet in repo. V1 archived summaries read, no new experiments, no raw-log replay. PI decisions pending on all V2 design choices. No model calls/compute spending for V2. Current checkpoint: ready for Gate Alpha discussion; Claude must not start implementation.
+Calendar and public listing checked; full organizer page open failed but search extracts provided requirements. Exact deadline clock, submission link, appendix policy, remote resource benefits and V2 eligibility not established; organizer inquiry sent (eligibility not included); registration not independently verified. Handoff read directly; original file not yet in repo. V1 archived summaries read, no new experiments, no raw-log replay. PI has approved the five-axis scope and inclusion of the condition spectrum/S-D-L matrix; remaining V2 design choices pending. No model calls/compute spending for V2. Current checkpoint: ready for Gate Alpha discussion; Claude must not start implementation.
