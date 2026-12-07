@@ -38,7 +38,7 @@ Reserve exploratory anomaly log, distinguish corroboration/falsification/inconcl
 
 ## Gate Alpha — PI-approved scope decision (7 December 2026)
 
-PI reports discussion items 1–3 complete (V1/Apart feedback, relevant literature, object and central question). Item 4 scope decision approved in chat; item 5 environmental design is next.
+PI reports discussion items 1–3 complete (V1/Apart feedback, relevant literature, object and central question). Item 4 scope decision approved in chat; item 5 was subsequently discussed at Alpha (see closing decisions below).
 
 | # | Research axis | V2 treatment |
 |---|---|---|
@@ -93,7 +93,7 @@ Reviewed archived submission manuscripts from 1_lost_archive (reports/apart_subm
 All three November experiments to V2. Quantum V3 in ~2–3 months conditional on credible translation, resources, classical baseline and feasibility; not in scope this week.
 
 ## Status / blockers
-Calendar and public listing checked; full organizer page open failed but search extracts provided requirements. Exact deadline clock, submission link, appendix policy, remote resource benefits and V2 eligibility not established; organizer inquiry sent (eligibility not included); registration not independently verified. Handoff read directly; original file not yet in repo. V1 archived summaries read, no new experiments, no raw-log replay. PI has approved the five-axis scope and inclusion of the condition spectrum/S-D-L matrix; remaining V2 design choices pending. No model calls/compute spending for V2. Current checkpoint: ready for Gate Alpha discussion; Claude must not start implementation.
+Calendar and public listing checked; full organizer page open failed but search extracts provided requirements. Exact deadline clock, submission link, appendix policy, remote resource benefits and V2 eligibility not established; organizer inquiry sent (eligibility not included); registration not independently verified. Handoff read directly; original file not yet in repo. V1 archived summaries read, no new experiments, no raw-log replay. PI has approved the five-axis scope and inclusion of the condition spectrum/S-D-L matrix; remaining V2 design choices pending. No model calls/compute spending for V2. Current checkpoint: Gate Alpha discussion complete; G0 DESIGN next (see closing decisions below). Claude must not start implementation.
 
 ## Misalignment log — 7 December 2026
 - **Gate Alpha scope drift (Qualam; identified by PI).** After approval of the broad research scope, Qualam prematurely moved from DISCUSS to detailed environmental design, recommended implementing four conditions, and framed Alpha as conceptual design. This conflated Alpha with later design/alignment work. The proposed four-condition taxonomy is not PI-approved.
