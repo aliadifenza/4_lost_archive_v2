@@ -8,7 +8,7 @@ This is a living handoff, not a frozen specification or lab note. Update at deci
 - PI's `handoff_starting.docx`, titled *The Lost Archive II (tentative): Toward an Evolutionary Ecology of Multi-Agent Cooperation*, dated 7 December, consolidated 4 December 2026. Read all sections and reviewer addendum; original document is in the ChatGPT project/session, not yet committed here.
 - V1: https://github.com/aliadifenza/1_lost_archive (master). Read README, original/frozen plans in docs/ and spec/, config/experiment.json, PROPERTY_MAPPING.md, results/expansion/RESULTS.md, results/raw/ledger.json, results/expansion/review/, docs/pi_decisions/2026-11-09_final_scientific_corrections_and_submission_brief.md, docs/research_agenda_v1.4_and_beyond.md. This session inspected README, results, ledger, configuration, PI corrections, future agenda, property mapping, consoles and all eight pilot/expansion summaries; full specs and raw trajectories still to be audited, no replay performed this session.
 - Prior lab reflection: docs/lab_notes/1_swarm_alignment/2026-11-11_lost_archive_closing_reflection.md.
-- Existing validation workflow V6: docs/lab_notes/3_kantian_positions/kantian_positional_0_design.md section 3. Do not invent a replacement. Gate Alpha is the current discussion label; its relationship to numbered gates is to be agreed by PI.
+- Workflow: **V7.3, PI-approved 2026-12-07**, at docs/workflow_V7.3.md. Supersedes V6 (docs/lab_notes/3_kantian_positions/kantian_positional_0_design.md section 3, kept for reference). Gate Alpha = V7.3 gate α (DISCUSS).
 
 ## Hackathon
 AI Alignment Foundation + AE Studio, 7–12 December 2026, remote from Berlin. Calendar confirmed. Official listing: https://www.aialignmentfoundation.org/hackathons/brazil-alignment-2026
@@ -40,8 +40,9 @@ Reserve exploratory anomaly log, distinguish corroboration/falsification/inconcl
 6. Confirm gate workflow and responsibilities; PI personally drafts motivation, question, interpretation before AI review; Qualam/Claude methods/results/appendices subject to rules. Independent reviewers get original plan. Decide time/cost cap and Wednesday target.
 7. Only then proceed to approved next gate. No implementation during Alpha.
 
-## Existing V6 gates (reference, not new authorization)
-G0 Design; G1 Align; G2 Scientific dry run (independent review); G3 Recon; G4 Feasibility probe (90-min execution/debug cap, exploratory only; genuine null allowed); G5 Spec freeze; G6 Engineer; G7 Code dry run (independent review); G8 Pilot; G9 Experiment freeze; G10 Full run; G11 Analysis; G12 Independent results review; G13 Submission. Reviewers Gemini and Grok independent at G2/G7/G12. Substantive changes require PI approval. V6 gate descriptions in prior lab note linked above.
+## Workflow V7.3 (PI-approved 2026-12-07)
+Full text: docs/workflow_V7.3.md. Gates: α Discuss; G0 Design; G1 Align; G2 Scientific dry run (Claude leads, Gemini + Grok review, Ali approves); G3 Pseudocode dry run; G4 Recon; G5 Feasibility probe; G6 Spec freeze (incl. contingency plan); G7 Engineering & code dry run (independent review); G8 Pilot (hard gate on positive/negative controls, one return to G5); G9 Experiment freeze; G10 Full run; G11 Analysis (frozen script only); G12 Independent results review; G13 Submission (Ali signs off).
+Proposed, not approved: (a) non-negotiable rule "Approved scope only" — revisions contain only approved changes, extras listed separately as proposals; (b) per-experiment "Planned" and "Done / evidence" columns next to each gate, Planned filled at G0, frozen at G6, changed only with PI approval.
 
 ## Longer horizon
 All three November experiments to V2. Quantum V3 in ~2–3 months conditional on credible translation, resources, classical baseline and feasibility; not in scope this week.
