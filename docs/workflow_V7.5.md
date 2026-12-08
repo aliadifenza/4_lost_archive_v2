@@ -355,8 +355,10 @@ do.
 ## Run sheet rules
 
 - **Planned — two passes, each approved by Ali:** (1) end of α: full
-  detail for α–G4, one-line outline for G5–G10; (2) at G5: G5–G10
-  completed from the frozen spec, then Planned locks.
+  process detail for α–G4 (what, who, deliverable, time-box; not
+  scientific content those gates decide), one-line outline for
+  G5–G10; (2) at G5: G5–G10 completed from the frozen spec, then Planned
+  locks.
 
 - **Changes to Planned:** only with Ali's approval. The old text stays
   visible (struck through) and the change is logged in Deviation.
@@ -381,9 +383,11 @@ what is done, with which model, data, sizes, tools and deliverables.
 Fill Owner as in the template and Time-box from the design form. Set
 Status to ‘not started’ and leave Done / evidence and Deviation empty.
 Do not add, remove, merge or reorder gates, and put nothing in Planned
-that was not agreed in α or G1. List gaps or open questions under the
-table as ‘Open questions’. Output a Markdown table for the top of
-status.md. Give full detail for α–G4 and a one-line outline for G5–G10.”
+that was not agreed in α. List gaps or open questions under the table as
+‘Open questions’. Output a Markdown table for the top of status.md. For
+α–G4, give full process detail (what is done, by whom, deliverable,
+time-box), not scientific content those gates will decide; give a
+one-line outline for G5–G10.”
 
 Paste at G5:
 
