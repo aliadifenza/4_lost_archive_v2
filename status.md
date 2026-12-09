@@ -165,3 +165,10 @@ Read docs/workflow_V7.5.docx and original handoff_starting.docx first. After the
 
 ### Session integrity
 Qualam previously confused Alpha discussion with detailed design (misalignment log above); later unnecessarily treated demonstrated cooperation advantage as a conceptual requirement and overstated equal allocation as scientific balance. Both corrected in discussion. First visualization omitted no-task; subsequent versions restored it, added S/D/L matrix and chronology, and final allocation is 50/30/20. Record in Appendix B/C as relevant. No change to V7.4 or original research plan beyond PI decisions explicitly recorded here.
+
+
+## Standing rule — Structural fidelity (PI-approved, 9 December 2026)
+
+Preserve previously approved titles, numbering, terminology, sequence, and document structure throughout all subsequent research phases. Introduce conceptual refinements within the existing framework; never silently reorganize it. Propose any structural change explicitly for PI approval before applying it.
+
+Origin: during G1, Qualam reordered the five approved research axes when formulating hypotheses, creating unnecessary reconciliation work for the PI. Restore the original axis order and titles; conceptual hypothesis titles may remain as subtitles. This rule applies across AlignedLab, not only this experiment. No scientific hypothesis or gate status is changed by this entry.
