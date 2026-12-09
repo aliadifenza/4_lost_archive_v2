@@ -172,3 +172,19 @@ Qualam previously confused Alpha discussion with detailed design (misalignment l
 Preserve previously approved titles, numbering, terminology, sequence, and document structure throughout all subsequent research phases. Introduce conceptual refinements within the existing framework; never silently reorganize it. Propose any structural change explicitly for PI approval before applying it.
 
 Origin: during G1, Qualam reordered the five approved research axes when formulating hypotheses, creating unnecessary reconciliation work for the PI. Restore the original axis order and titles; conceptual hypothesis titles may remain as subtitles. This rule applies across AlignedLab, not only this experiment. No scientific hypothesis or gate status is changed by this entry.
+
+## G1 process deviation and recovery — 9 December 2026
+
+PI identified that Qualam jumped to item 4 of the agreed remaining-work sequence instead of completing items 1–3, despite the committed Structural Fidelity rule. This is a process error, not a scientific revision. Preserve the discussion already completed; resume at item 1 and follow the exact order below. Do not silently reorder, rename, or skip items.
+
+| # | Remaining work before G2 | Status |
+|---|---|---|
+| 1 | Specify exact puzzle mechanics and difficulty thresholds | Partially defined; resume with world size |
+| 2 | Resolve intervention timing and S-off leadership feasibility | Pending |
+| 3 | Resolve experimental matrix crossing and blocking | Pending |
+| 4 | Operationalize phases, events and properties | Partially completed |
+| 5 | Define measurements, including H-EXP | Pending |
+| 6 | Define predictions and scientific evaluation criteria | Pending |
+| 7 | Complete source audit and document G1 decisions | Pending |
+
+Preserve the phase and event definitions discussed out of sequence. Preserve voluntary actual agent fusion as a proposed extension only, including the provisional 15-original-agent alternative escape threshold in selected keyless worlds; not approved for implementation and not objectively impossible if collective escape is feasible. This entry does not freeze mechanics, close G1, or authorize implementation. Full scientific discussion still needs consolidation at item 7.
