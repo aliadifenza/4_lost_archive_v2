@@ -1,0 +1,3 @@
+Qualam: G2 SCIENTIFIC DRY RUN, Lost Archive II. Claude led the independent challenge of the G1 design; Ali has decided each point one at a time (attached bundle, Part 2). Per the run sheet, you answer.
+
+For each decision (1–10, plus the two fidelity corrections and the recorded deviation), reply in one or two lines: agree, or object with the reason and evidence. Flag anything that conflicts with G1 or the original handoff. Do not reopen decisions Ali has made unless you find a validity problem; do not add new scope. Then list what you will draft for G2 per the run sheet (research gap, Appendix B review, Appendix G; Methods with Claude). Keep it short.
