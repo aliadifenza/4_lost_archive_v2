@@ -72,7 +72,11 @@ Replies received from Gemini, Grok (independent) and Qualam; stored verbatim in 
 - H5 report states that private clues test necessity-driven pooling (Gemini; consistent with Decision 4 correction).
 
 ### Open — require PI decision (resume here)
-1. **H1 exposure threshold** (Gemini HIGH, Grok HIGH): fix before confirmatory runs a minimum share of agents who open the Archive; below it H1 is "not tested" by pre-written rule. Number from G4, fixed at G5. Puzzle unchanged. — PRESENTED, NOT YET DECIDED.
+1. **H1 exposure threshold** (Gemini HIGH, Grok HIGH): fix before confirmatory runs a minimum share of agents who open the Archive; below it H1 is "not tested" by pre-written rule. Number from G4, fixed at G5. Puzzle unchanged. — DECIDED 10 Dec 08:01 (see Decision 11).
 2. **H5 privacy** (Grok HIGH): negative control should show zero effective transfer of private clue content by any path (direct, L orders, environment), not only zero direct messages; fix fragment count/necessity rule before freeze. Must reconcile with indirect-coordination correction (Decision 9).
 3. **H-EXP measure fidelity** (Qualam HIGH; Grok MED-HIGH): Decision 6 changed the V1-committed measure (distinct rooms inspected per agent, run mean). Recommend restoring V1 measure as primary and keeping the window/rate measure as pre-specified secondary; Grok asks that working-S vs inert-S be primary.
 4. **Tagger human audit** (Qualam): small blinded human check of labels where Gemini and Grok agree, to catch shared AI errors.
+
+## Decision 11 — H1 exposure threshold — PI decision 10 Dec 2026, 08:01 CET
+- Problem (Gemini HIGH, Grok HIGH): declaring H1 inconclusive after seeing low Archive-reach would shield H1 from falsification.
+- **PI decision: pre-specified rule. A matched impossible/difficult pair is eligible for H1 only if, in each world, at least N agents open the Archive; H1 counts as tested only if at least M pairs are eligible. Starting values N = 5 of 21, M = 20 (M from the sign-test calculation: ~20 non-tied pairs for 80% power at an 80/20 split, two-sided alpha .05); both LOW confidence, checked at G4 and frozen at G5 before confirmatory runs. Below threshold: H1 "not tested", by rule. Puzzle unchanged.**
