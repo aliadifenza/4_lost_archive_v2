@@ -1,0 +1,49 @@
+WORKFUCKINGFLOW V7.6 — EXACT VERIFICATION FINDINGS
+Verified 10 December 2026
+
+RESULT: PASS for authorized edit scope and original OOXML preservation.
+
+SOURCE: exact attachment workfuckingflow_V7.5(1).docx from the referenced chat.
+Source SHA-256: 6fa28116b9fad2d2f75b5d30da0a8cdeb28247e685f53abd4807780134b0f4ba
+Output SHA-256: c0c7ea74e8676c13a96236d820d56c03e63a8563a6c6c6923e0e011974e5250b
+
+CONTENT AND FORMATTING
+All 338 original paragraphs independently matched in their original relative order, including full paragraph/run XML and direct formatting. 336 are unchanged; two contain only V7.5 → V7.6: the title and the end-of-α run-sheet prompt.
+All 210 original table cells across all 5 tables are unchanged, including their text, paragraph/run properties, cell properties and original row XML. Original table properties and column grids are unchanged.
+Added 37 paragraphs: 22 body paragraphs and 15 cells in three appended Ω rows (gate table, operating rules, run sheet). No original paragraph, cell or row was removed or reordered.
+All 12 package parts retained. Only word/document.xml changed; all other 11 parts are byte-for-byte identical, including styles, numbering, theme, font table, settings, relationships and document metadata. Section/page geometry is unchanged.
+Reversing the explicit 11-operation patch manifest reconstructs the original word/document.xml byte for byte. This verifies that no unlisted XML edit occurred.
+The entire V7.5 historical changelog, including its heading and “Status: V7.5, PI-approved 8 Dec 2026.”, is unchanged. The new Ω-only changelog follows it. Its numbering continues the original list (15–18) without modifying numbering definitions.
+
+AUTHORIZED EDIT MANIFEST
+1. Title version V7.5 → V7.6
+2. Run-sheet prompt version V7.5 → V7.6
+3. Gate table: append Ω row
+4. α details: initialize Ω
+5. Gate details: Ω lifecycle, authority, preservation, privacy and exception
+6. Operating rules: append Ω-only exception
+7. Run sheet: append Ω row
+8. Run sheet rules: Ω-only status, time-box and evidence
+9. Initialization run-sheet prompt: Ω supplement
+10. Reusable Ω initialization, update and show prompts
+11. Append Ω-only V7.6 changelog; retain V7.5 history
+
+REQUIREMENTS VERIFIED
+Ω is permanently open and non-blocking alongside α–G10, including after publication; initialized at α; updated at every gate transition and significant scientific decision.
+Canonical path docs/research_atlas.html; Qualam owner, Claude engineering support, Ali scientific authority.
+Original questions, approved/provisional/proposed content versus empirical evidence, failures, disagreements and dated version history are preserved by the new instructions.
+Private standalone HTML, embedded assets, offline local browser operation; no public publication.
+Gate table/details, run sheet, operating exception and initialize/update/show prompts included. Exit-criterion, status and time-box exceptions explicitly apply only to Ω.
+
+RENDER AND LAYOUT
+Both documents rendered with the bundled renderer: source 7 pages; revised 9 pages. Every source and final page was visually inspected at full render resolution.
+No clipping, overlap, missing Ω glyph, blank page or unreadable table content observed. Fonts and spacing follow the source; added table rows reuse source cell/paragraph/run properties.
+Expected reflow: the Ω gate-table row appears on page 2 beneath repeated headers; report-map and other tables span different pages. Existing table widths are preserved, so “Continuous” wraps within the narrow Time-box cells.
+The unchanged “Paste at G5:” label is at the bottom of page 7; its prompt begins page 8. This pagination separation is retained rather than changing original paragraph formatting. The historical V7.5 approval line starts page 9, followed by the new changelog.
+The source and revised LibreOffice renders both show a diamond-like glyph for the original plus signs in the G3/G7/G8 “formerly” headings; original text/formatting is unchanged. Word may render these glyphs and paginate differently. Visual verification covers the bundled renderer, not a Microsoft Word session.
+
+SOURCE PROTECTION
+Source hash rechecked after edits and rendering: unchanged. No original file edited; no commit or push performed.
+
+CERTIFICATION
+The OOXML comparison certifies that changes are confined to the requested Gate Ω additions and two current-version references. Original wording, order and formatting are preserved outside those authorized edits. Pagination necessarily changes with added content; the specific render observations above qualify the visual findings.

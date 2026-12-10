@@ -1,6 +1,6 @@
 # The Lost Archive II — STATUS
 
-Updated: 2026-12-09, Berlin. PI: Dr. Ali Antonio Di Fenza. Research partner: Qualam. Engineering: Claude.
+Updated: 2026-12-10, Berlin. PI: Dr. Ali Antonio Di Fenza. Research partner: Qualam. Engineering: Claude.
 **Gate α — PASSED (8 Dec). G1 ALIGN — PASSED (9 Dec). G2 SCIENTIFIC DRY RUN — PASSED (PI approval, 10 Dec 08:08 CET). G3 TECH DRY RUN — IN PROGRESS (started 10 Dec 08:15 CET; Claude; Qualam checks fidelity). Read [handoff 04](docs/handoffs/04_G2_scientific_dry_run_complete.md). No live model calls or additional paid expenditure authorized.**
 This is a living handoff, not a frozen specification or lab note. Update at decisions and gate transitions; preserve original PI decisions and distinguish proposals from approvals.
 
@@ -21,6 +21,7 @@ First pass • 8 December 2026 • Design decisions approved by Ali. Based on Wo
 | G8 | FULL RUN & ANALYSIS — Execute frozen experiment and unchanged analysis script; preserve raw evidence, failures, retries, deviations, costs and outputs; label additional analysis exploratory. | Claude | Wed 9 Dec (flexible) | not started |  |  |
 | G9 | INDEPENDENT RESULTS REVIEW — Qualam interprets; Gemini + Grok challenge against frozen protocol and raw data; record disagreements and Ali’s resolution. | Qualam interprets; Gemini + Grok review; Ali resolves | Thu 10 Dec (flexible) | not started |  |  |
 | G10 | SUBMISSION — Consolidate full report, README, reproducible code/data, visual demonstration, limitations and AI contributions; Ali signs off and team verifies submission. | Team; Ali signs off | Thu 10 Dec (flexible) | not started |  |  |
+| Ω | LIVING RESEARCH ATLAS — maintain docs/research_atlas.html at every gate transition and significant scientific decision, parallel to α–G10 and after publication; preserve original questions, approved/provisional/proposed material, evidence, failures and version history. | Qualam; Claude engineering support; Ali scientific authority | Continuous | permanently open | [Atlas](docs/research_atlas.html), v0.2 (10 Dec); [Workfuckingflow V7.6](docs/workflow_V7.6.docx); [verification findings](docs/workflow_V7.6_verification.txt). | Added to the live run sheet under the PI-authorized Ω-only V7.6 update; original α–G10 Planned rows unchanged. |
 
 ### Open questions
 
@@ -410,3 +411,12 @@ Open review points resolved by Decisions 11 (H1 exposure threshold rule), 12 (pr
 ## Gate Ω — Living Research Atlas (PI approved, 10 December 2026)
 
 Permanently open, parallel to α–G10 and continuing after publication. Canonical visual reference: [research_atlas.html](docs/research_atlas.html). Update at every gate transition and significant scientific decision; accumulate detail without sacrificing readability; preserve original questions, hypotheses, evidence, failures and intellectual evolution; distinguish approved designs, provisional choices, proposals and empirical findings. Maintain Git version history. Qualam owns visual synthesis, Claude supports engineering, Ali retains scientific authority. Ω is not a blocking checkpoint and does not change the approved scientific protocol or gate order. Keep private; no public deployment. A dedicated Atlas conversation may be used, but GitHub is authoritative.
+
+
+## Workfuckingflow V7.6 — Gate Ω integration, 10 December 2026
+
+PI authorized creation of V7.6 from the exact uploaded workfuckingflow_V7.5(1).docx, then authorized pushing it and updating status.md. Current workflow: [Workfuckingflow V7.6 DOCX](docs/workflow_V7.6.docx). [Exact verification findings](docs/workflow_V7.6_verification.txt) accompany the document. V7.5 files, historical references and approval records are retained; V7.6 adds Ω without changing α–G10 scientific requirements or their order.
+
+Verification: all 338 original paragraphs and 210 original table cells compared; only two current-version references changed in original text, with 37 new Ω-related paragraphs (including three table rows). Original styles and all 11 package parts outside document.xml are byte-for-byte unchanged. Both versions rendered and every page inspected (7 → 9 pages); exact pagination observations and SHA-256 hashes are in the verification report. The report's “no commit or push performed” statement describes the completed pre-publication verification, before this subsequently authorized repository update.
+
+Ω is initialized at α for new experiments and remains permanently open, including after publication. For this ongoing experiment, the existing Atlas and its version history are retained. Update docs/research_atlas.html at every gate transition and significant scientific decision; keep it private, standalone and usable offline. Qualam owns it, Claude supports engineering, and Ali retains scientific authority. Ω alone has no pass/fail exit criterion or closure time-box; it never blocks another gate. Its live run-sheet status is “permanently open”. V7.6 includes Initialize Ω, Update Ω and Show me Ω prompts. This workflow-document update does not close G3, alter scientific decisions, or authorize model calls or spending.
