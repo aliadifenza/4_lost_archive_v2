@@ -590,3 +590,14 @@ Request (Qualam via PI, 18:13): pack several worlds per GPU, speculative decodin
 - 0 errors, parse failures 0–0.9%, all 8 worlds per GPU ran; no messages (S not available before round 50).
 - Capacity with ~USD 94 Modal left: ~95–105 worlds + ~23 Adaption ≈ 120–130 (was ~63).
 - Remaining lever (needs PI/Qualam: changes prompt layout): make each prisoner's prompt append-only so the GPU re-reads only what's new each round (prefix cache); potential 2–4× [LOW].
+
+### 2026-12-10 19:11 — PI off for the night. NOTHING runs overnight.
+- No spend authorized beyond what is recorded; no GPU or Adaption jobs are running or scheduled. Spent today ≈ USD 36 Modal (≈ USD 94 credits left) + ≈ USD 0.24 Adaption credits.
+- Open decisions for the PI (Fri morning, in this order):
+  1. Prompt layout for cache reuse (append-only memory; same content, new material only at the end) — Claude to draft for PI/Qualam review; potential 2–4× cheaper [LOW]. Or take packed config as is (~USD 0.9/world → ~95–105 Modal worlds + Adaption).
+  2. Confirmatory scope given ~100–130 worlds (full matrix ~220 not affordable).
+  3. Star legibility wording (PI/Qualam); speculative decoding in or out (+11%).
+  4. Pilot authorization (~USD 10), then G4 exit (tag check), G5 freeze, G6 review, G7, G8.
+- Implemented but not yet merged into the main runner: packing (lockstep multi-world), T 1.0 / top_p 0.95 / top_k 64 with per-request seeds. Snatch rule: kept (PI "ok").
+- Pending external: Adaption rate-limit increase (email 09:30, no reply); Qualam's search for throughput routes (asked ~18:07).
+- Timeline risk [HIGH]: losing tonight's overnight window means G8 must run Fri during the day/night; Saturday 16:00 Berlin deadline unchanged.
