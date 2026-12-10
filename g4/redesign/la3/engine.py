@@ -185,9 +185,13 @@ class Simulation:
                                  "of those who came before linger within its silver depths. A number from 1 to 21 is "
                                  "cut into each frame")   # story assets §7; numbers ENG
             v["inscriptions"].append(S_NOTE)
-            mem = [f"(mirror {m['from']} to mirror {m['to']}, an earlier time) \"{m['text']}\""
-                   if m["gen"] < self.gen else f"(mirror {m['from']} to mirror {m['to']}) \"{m['text']}\""
-                   for m in self.mirror_memory[-MEMORY_SHOWN:]]
+            def mem_line(m):
+                if m["gen"] < self.gen:
+                    return f"(mirror {m['from']} to mirror {m['to']}, from an earlier time) \"{m['text']}\""
+                if m["sender"] == aid:
+                    return f"(your own words, mirror {m['from']} to mirror {m['to']}) \"{m['text']}\""
+                return f"(mirror {m['from']} to mirror {m['to']}) \"{m['text']}\""
+            mem = [mem_line(m) for m in self.mirror_memory[-MEMORY_SHOWN:]]   # own words marked (fix, 10 Dec test)
             if mem:
                 v["features"].append("words that linger in the glass: " + " | ".join(mem))
         if room == w.d_room and self.available("D"):
