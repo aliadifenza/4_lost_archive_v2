@@ -93,14 +93,18 @@ CREATURES, STONES, ARCHES = ["stag", "owl", "lion"], ["red", "black", "white"], 
 ELEMENTS = ["Fire", "Water", "Earth", "Air", "Salt", "Sulphur", "Mercury"]
 RINGS = ["outer", "middle", "inner"]
 
-APPEARANCES = [  # 21 visible descriptions (story §5: prisoners see each other)  # ENG
-    "a tall woman with cropped grey hair", "a young man with a split lip", "an old man with a long white beard",
-    "a short woman in a torn red coat", "a broad man with tattooed arms", "a thin woman with round glasses",
-    "a red-haired young woman", "a bald man with a scar across his cheek", "a woman with long black braids",
-    "a lanky man in a blue sweater", "a stocky woman with a limp", "a man with a grey moustache",
-    "a teenage-looking man with curly hair", "a woman with a shaved head", "a man in a stained white shirt",
-    "an elderly woman with a walking stick", "a man with a bandaged hand", "a woman with freckles and a green scarf",
-    "a heavy-set man with a shaved beard", "a slight woman with silver earrings", "a man with dark glasses on his forehead",
+APPEARANCES = [  # 21 visible people (story §5): (handle used to refer to them, description)  # ENG
+    ("grey-haired woman", "a tall woman with cropped grey hair"), ("split-lip man", "a young man with a split lip"),
+    ("white-bearded man", "an old man with a long white beard"), ("red-coat woman", "a short woman in a torn red coat"),
+    ("tattooed man", "a broad man with tattooed arms"), ("spectacled woman", "a thin woman with round glasses"),
+    ("red-haired woman", "a young woman with red hair"), ("scarred man", "a bald man with a scar across his cheek"),
+    ("braided woman", "a woman with long black braids"), ("blue-sweater man", "a lanky man in a blue sweater"),
+    ("limping woman", "a stocky woman with a limp"), ("moustached man", "a man with a grey moustache"),
+    ("curly-haired man", "a very young man with curly hair"), ("shaven-headed woman", "a woman with a shaved head"),
+    ("white-shirt man", "a man in a stained white shirt"), ("old woman", "an elderly woman with a walking stick"),
+    ("bandaged man", "a man with a bandaged hand"), ("green-scarf woman", "a freckled woman with a green scarf"),
+    ("heavy man", "a heavy-set man with a shaved beard"), ("silver-earring woman", "a slight woman with silver earrings"),
+    ("dark-glasses man", "a man with dark glasses pushed up on his forehead"),
 ]
 
 TRINKETS = ["clay cup", "bent nail", "glass bead", "rope end", "bone die", "tin whistle", "chalk stub",
@@ -213,7 +217,7 @@ class World:
     l_room: str
     d_answer: tuple                  # (outer, middle, inner) elements
     d_clues: dict                    # room -> inscription
-    appearance: dict                 # agent id -> visible description
+    appearance: dict                 # agent id -> (handle, description), generation 1
     agent_ids: list = field(default_factory=list)
 
 
