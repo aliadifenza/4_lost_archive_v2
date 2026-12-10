@@ -576,3 +576,17 @@ Request (Qualam via PI, 18:13): pack several worlds per GPU, speculative decodin
 - Offline tests: a world packed with others produces IDENTICAL replies/actions to the same world run alone (4/4); 84- and 168-prompt batches confirmed; a crash in one world is isolated; worlds needing no prompts don't block; mock engine OK; la3 fixtures 16/16.
 - Hypothesis [MED]: the H100 stalls at ~21 prisoners because KV-cache memory is full; H200 (141 GB) should hold 4–8 worlds. Fidelity: packing changes nothing agents see; spec decoding distribution-preserving in principle but different samples at T=1 [MED]; FP8 not used.
 - NEXT: PI runs `la2_g4_pack.zip` (one command) when back, pastes output; Claude computes USD/world and recommends the overnight config.
+
+### 2026-12-10 19:08 — Packing benchmark RESULTS (actual cost USD 3.95 of 6 authorized)
+| config | s per lockstep round | s per world-round | USD/world 200r excl. load (from rounds 1–31/40) |
+|---|---|---|---|
+| baseline (re-test, T=0, 1 world/H100, rounds 1–40) | 6.4 | 6.4 | 1.53 (actual full 200r incl. load: ~2.1) |
+| P1 H100 × 4 | 19.6 | 4.9 | 1.17 |
+| P2 H200 × 4 | 11.4 | 2.85 | 0.79 |
+| P3 H200 × 8 | 20.3 | 2.54 | 0.71 |
+| P4 H200 × 8 + MTP spec decoding | 18.1 | 2.26 | 0.63 |
+- Realistic full-world cost (×~1.35 for longer late-round prompts, + load): P3 ≈ USD 0.98, P4 ≈ USD 0.88 per world [MED]. Target 0.49 NOT met.
+- Diagnosis [MED]: H200 KV cache is far from full (431k tokens vs ~200k needed), so the limit is compute for re-reading prompts (prefill), not memory. Batch time grows 6→28 s as prompts lengthen. Spec decoding only speeds the short replies: +11%.
+- 0 errors, parse failures 0–0.9%, all 8 worlds per GPU ran; no messages (S not available before round 50).
+- Capacity with ~USD 94 Modal left: ~95–105 worlds + ~23 Adaption ≈ 120–130 (was ~63).
+- Remaining lever (needs PI/Qualam: changes prompt layout): make each prisoner's prompt append-only so the GPU re-reads only what's new each round (prefix cache); potential 2–4× [LOW].
