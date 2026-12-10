@@ -88,3 +88,9 @@ Replies received from Gemini, Grok (independent) and Qualam; stored verbatim in 
 ## Decision 13 — H-EXP primary measure and contrasts — PI decision 10 Dec 2026, 08:04 CET (resolves open point 3; amends Decision 6)
 - Problem (Qualam HIGH; Grok MED-HIGH): Decision 6 replaced the V1-committed measure; Grok asks for the inert-S contrast as primary.
 - **PI decision: primary H-EXP measure = V1-committed measure, unchanged (distinct rooms inspected per original agent, whole run, run mean). Decision 6 measure (from S availability, per active agent-round) retained as pre-specified secondary. Two primary contrasts, same Holm family: working S vs matched silent world (V1 commitment) and working S vs inert S (novelty). A communication-driven exploration claim requires both to pass; opposite-direction tests per Decision 7.**
+
+## Decision 14 — Human spot-check of agreed AI labels — PI decision 10 Dec 2026, 08:06 CET (resolves open point 4; amends Decision 10)
+- Problem (Qualam): Gemini and Grok may share the same errors; Decision 10 sends Ali only disagreements.
+- **PI decision: at G4, in addition to disagreements, Ali labels 10 randomly chosen messages on which Gemini and Grok agree, blind to their labels and to the world (one click per message, ~3–4 minutes). Errors found → AI labels not reliable; tag-dependent results become exploratory.**
+
+All four open review points resolved. G2 exit awaits PI approval.
