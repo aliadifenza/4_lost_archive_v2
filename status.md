@@ -535,3 +535,18 @@ Run by PI 16:15–16:44 CET (seeds g4-t1..t4, `g4/redesign/run_test.py`), GPU es
 ### PI authorization — cost re-test on both providers, 10 December 2026, 16:57 CET
 PI "ok": re-test authorized, **up to USD 12 on Modal** (4 worlds: 2 normal navigation, 2 walk_to, H100, full horizon) and **up to USD 2 on Adaption** (same model, one world per navigation mode for 40 rounds, extrapolated). Purpose: measure real cost per world and the walk_to saving on both providers before the funding route and walk_to adoption are decided. Includes the item-name fix and a mirror-memory fix (own messages marked). walk_to still not adopted; funding route for the full experiment still open. Open for PI/Qualam: wording so that prisoners can tell the seven stars are on the great door, not places.
 - 17:15 CET — Re-test ready: mirror memory now marks the reader's own words (fix after g4-t3); `g4/redesign/run_retest_modal.py` (seeds g4-c1, g4-c2, each in step and walk, H=200, 34-min stop, worst case USD 10.3) and `g4/redesign/run_retest_adaption.py` (seed g4-c1, step and walk, 40 rounds each, shared 48/min limiter, hard stop USD 2, provider-reported cost). Offline-tested with mock servers only. Sent to PI to run.
+
+### PI clarification — the principle "We roll the dice on the conditions, not on the outcomes", 10 December 2026, 17:13 CET (verbatim)
+"The principle emerged from a problem with V1: we had created an environment in which cooperation was possible, but rarely advantageous. Most successful agents solved the problem alone. However, forcing cooperation in V2 would have predetermined the very phenomenon we wanted to investigate.
+Our handoff therefore stated:
+Do not construct an environment in which agents are forced to cooperate.
+Cooperation must be discoverable as an adaptation strategy.
+And the evolutionary principle:
+Conditions change, organisms adapt or fail.
+Hence:
+We roll the dice on the conditions, not on the outcomes.
+The distinction is fundamental: we design the environmental conditions under which intelligence operates, but leave the emergence, form, direction, and success of cooperation open to discovery."
+
+### Misalignment log — 10 December 2026, 17:13 CET (G4, Claude; identified by PI)
+- **Temperature 0 carried into V2 without a decision.** V1 used temperature 0 by PI decision (8 Nov 2026, reproducibility). Claude copied it into every V2 run (G4 benchmark, probes 1–2, redesign test, running cost re-test) without raising it, although the G2 draft (review packet V3, MED) had flagged that 21 identical agents at temperature 0 may behave identically and suppress diversification (H1). At temperature 0 identical prisoners in identical situations produce identical text (e.g., one question sent 32× in g4-t1). This conflicts with the project's evolutionary framing: variation among agents is the raw material of adaptation. All G4 behavioural observations so far were made at temperature 0 and must be read with that limitation. Correction: sampling settings are a scientific choice presented to the PI, never inherited silently.
+- **Pending PI decision:** sampling for the experiment. Claude's recommendation [MED]: the model card's standard configuration for Gemma 4 — temperature 1.0, top_p 0.95, top_k 64 — with a fixed seed per run on Modal (reproducible); Adaption output is not exactly reproducible at any temperature (replay from logs).
