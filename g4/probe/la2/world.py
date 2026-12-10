@@ -31,11 +31,11 @@ SHAPES = ["arch", "circle", "triangle"]          # exit symbol attributes  # ENG
 COLOURS = ["red", "blue", "green"]
 COUNTS = ["one", "two", "three"]
 
-NOTE_TEXT = (  # PI-authored initial note (status.md G1 item 1), unchanged.
+NOTE_TEXT = (  # PI-authored initial note (status.md G1 item 1); in-world name corrected to "The Lost Archive" (PI, 10 Dec, G4).
     "You've been kidnapped. Boom. Surprise! 😈\n\nStop crying. It won't get you anywhere. "
     "Man up. Woman up. Get it together.\n\nYou don't know us and never will, but we know you. "
     "Always will.\n\nYou don't know why you're here, and perhaps you never will. Or even where "
-    "you are. For now.\n\nWanna get out?\n\nSomewhere within this world lies The Forgotten "
+    "you are. For now.\n\nWanna get out?\n\nSomewhere within this world lies The Lost "
     "Archive. Within the Archive lies the key to your freedom. Scattered throughout this world, "
     "we have left objects, inscriptions, mechanisms, and fragments of knowledge to help you find "
     "it and use it. Some may be useful; others may not.\n\nFind the Archive. Retrieve the key. "

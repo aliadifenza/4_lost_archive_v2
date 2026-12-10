@@ -449,3 +449,7 @@ Rationale: reduce environmental sparsity while isolating one experimental variab
 PI decisions and handoff (10 Dec 2026): in-world name must be The Lost Archive (correct kidnapping letter and all in-world references before next probe; preserve historical logs). Reject duplicate/non-exclusive medallions: retain seven unique, transferable, rival objects. No further scientific adjustments or probes/spend pending offline diagnosis by Claude: exploration loops, failed movements, medallion transfer opportunities, message repetition and recipients’ behavioral responses. Ali takes over directly with Claude. G4 remains open; G5 blocked.
 
 No code, Atlas or historical log changes made in this status update.
+
+## G4 offline diagnosis — Claude, 10 December 2026, 11:35 CET
+
+Naming correction applied: in-world name 'The Lost Archive' in the note (g4/probe/la2/world.py); G3 copy and historical logs unchanged. Offline diagnosis done, no spend: [docs/g4/G4_diagnosis.md](docs/g4/G4_diagnosis.md). Main causes: renderer memory too short and door list not marking chambers (loops; 13% failed moves at 105 rooms), Archive never named and its district under-visited, medallion holders co-located but never transfer (no give action; agents never see each other), repeated messages with few recipient responses. No other change made; awaiting PI decisions.
