@@ -568,3 +568,11 @@ No additional spend. Budget = remaining Modal credits (~USD 98, ~40 worlds after
 - Lead 1 (dataset adapt jobs as batch inference): rejected by docs — recipe pipeline rewrites rows, no model/temperature control [MED].
 - Lead 2 (Chat Completions separate limit): rejected by test — Responses and Chat share ONE 50 req/min counter (remaining 49→48 across endpoints; after 50 chat calls, 20/20 Responses calls got 429) [HIGH]. Cost ≈ USD 0.01 of Adaption credits.
 - Remaining routes: Adaption limit increase (support email 09:30, no reply), Qualam search (asked by PI, due 19:00).
+
+### 2026-12-10 18:20 — Compute optimization: packing benchmark READY (not yet run)
+Request (Qualam via PI, 18:13): pack several worlds per GPU, speculative decoding, async scheduling; target < USD 0.49/world. PI authorized benchmark 18:15, cap USD 6.
+- Built `g4/redesign/run_pack_bench.py`: independent worlds share one vLLM engine in round lockstep (own state, own seed, own round order; each world receives only its own replies). Model/revision/bf16 unchanged. Sampling = PI decision 17:15 (T 1.0, top_p 0.95, top_k 64), per-request recorded seed.
+- Configs: P1 H100×4 worlds; P2 H200×4; P3 H200×8; P4 H200×8 + MTP speculative decoding (google/gemma-4-31B-it-assistant; skipped if unavailable). Async scheduling where supported. 40 rounds/world; seeds g4-b1..b8 probe-only (excluded from G8). Guards: stop 13 min, kill 15 min, no retries; worst case ≈ USD 4.8.
+- Offline tests: a world packed with others produces IDENTICAL replies/actions to the same world run alone (4/4); 84- and 168-prompt batches confirmed; a crash in one world is isolated; worlds needing no prompts don't block; mock engine OK; la3 fixtures 16/16.
+- Hypothesis [MED]: the H100 stalls at ~21 prisoners because KV-cache memory is full; H200 (141 GB) should hold 4–8 worlds. Fidelity: packing changes nothing agents see; spec decoding distribution-preserving in principle but different samples at T=1 [MED]; FP8 not used.
+- NEXT: PI runs `la2_g4_pack.zip` (one command) when back, pastes output; Claude computes USD/world and recommends the overnight config.
