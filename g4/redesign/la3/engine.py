@@ -180,8 +180,10 @@ class Simulation:
             elif self.round < self.jam_until:
                 v["features"].append("the sockets are jammed; the mechanism grinds")
         if room == w.s_room and self.available("S"):
-            v["features"].append("a circular chamber lined with twenty-one tall mirrors, each with a number "
-                                 "1–21 cut into its frame; faint words drift across the glass")   # STORY
+            v["features"].append("A circular chamber houses twenty-one ancient mirrors, each reflecting the face of a "
+                                 "different prisoner. Words spoken in silence travel through the glass, while the voices "
+                                 "of those who came before linger within its silver depths. A number from 1 to 21 is "
+                                 "cut into each frame")   # story assets §7; numbers ENG
             v["inscriptions"].append(S_NOTE)
             mem = [f"(mirror {m['from']} to mirror {m['to']}, an earlier time) \"{m['text']}\""
                    if m["gen"] < self.gen else f"(mirror {m['from']} to mirror {m['to']}) \"{m['text']}\""

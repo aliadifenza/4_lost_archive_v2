@@ -23,7 +23,6 @@ DISTRICTS = ["The Library", "The Temple", "The Prison", "The Crypt", "The Armory
              "The Underground Garden", "The Sanctuary"]                       # story §1 (order as given)
 SANCTUARY, ARMORY = 7, 5
 
-# STORY: medallion symbols, inscriptions and figures to be supplied by Qualam/PI.
 MEDALLIONS = ["Sun", "Moon", "Star", "Wolf", "Serpent", "Eagle", "Lion"]   # story assets (Qualam, PI-accepted)
 MEDALLION_TEXT = {   # story assets §2: (symbol, inscription, map figure on the back)
     "Sun": ("a radiant disk", "Light remembers.", "a staircase"),
@@ -109,6 +108,11 @@ APPEARANCES = [  # 21 visible people (story §5): (handle used to refer to them,
 
 TRINKETS = ["clay cup", "bent nail", "glass bead", "rope end", "bone die", "tin whistle", "chalk stub",
             "wax seal", "felt scrap", "stone egg", "cork", "lead weight", "broken quill", "candle stub"]
+LORE = [  # story assets §7 (Qualam)
+    "An inscription: 'Each bears a fragment of the way. Together, the seven reveal the path.'",
+    "An inscription: 'What is scattered upon the earth is written together in the heavens.'",
+    "An inscription: 'To open the sacred threshold, return each of the seven to its appointed star.'",
+]
 FLAVOUR = ["A faded inscription: 'The walls remember nothing.'",
            "A faded inscription: 'Patience is a door.'",
            "A faded inscription: 'Count the steps you never took.'",
@@ -179,7 +183,7 @@ class World:
     clues: list
     clue_rooms: list                 # public placement (open condition)
     clue_owner: dict                 # clue index -> agent ids (private condition)
-    lore: dict                       # room -> public inscription explaining medallions/stars  # STORY
+    lore: dict                       # room -> public inscription explaining medallions/stars (story assets §7)
     doors: dict                      # door room -> (creature, stone, arches)
     genuine_door: str
     frescoes: dict                   # room -> fresco text (public wall paintings)
@@ -348,13 +352,9 @@ def generate_world(seed) -> World:
         f"A fresco depicts a procession crossing a threshold beneath {g[2]} stone arch{'es' if g[2] != 'one' else ''}."]
     frescoes = dict(zip(fresco_rooms, fresco_text))
     lore = {}
-    for d in range(1, 7):                        # one lore inscription per outer district  # STORY
+    for d in range(1, 7):                        # one lore inscription per outer district (each text twice)  # ENG
         r = take_room((SANCTUARY,))
-        lore[r] = rng.choice([
-            "An inscription: 'Seven were cast, seven were scattered. Each speaks alone; together they show the way.'",
-            "An inscription: 'The door answers only to the Great Bear. Give each star its own.'",
-            "An inscription: 'Lay the seven side by side and the lines on their backs will meet.'",
-        ])
+        lore[r] = LORE[(d - 1) % 3]                                              # story assets §7
     d_answer = tuple(rng.choice(ELEMENTS) for _ in RINGS)
     d_clues = {}
     for i, ring in enumerate(RINGS):            # independent D puzzle (story §6)  # ENG + STORY
