@@ -606,3 +606,9 @@ Request (Qualam via PI, 18:13): pack several worlds per GPU, speculative decodin
 - Offline measurement (la3 prompts, fake agents, 2 worlds × 60 rounds): the GPU already reuses 40–70% of each prompt from the previous round; best possible layout would cut re-read text from ~1,900 to ~900 chars after round 20 → at most ~1.5× cheaper [MED]. Claude's earlier "2–4×" was overstated [corrected].
 - Unexplained: packed batch time grew 6.8 → 28 s over 31 rounds while prompts grew only ~45%. Prompt length is not the main cause. Diagnosis needs the per-call token data in `la2_G4_pack_bench_2026-12-10T173830.json` (on PI's Mac / Modal volume la2-g4-results) — PI to send Fri.
 - Decision: prompt layout NOT changed tonight; diagnose first (free), then fix whatever actually drives the growth.
+
+### 2026-12-10 19:25 — Cache-friendly memory window IMPLEMENTED (PI 19:13–19:14: "still cheaper", no permission needed)
+- Measured offline which change matters: memory layout (table vs append-only log) makes NO difference; the gain comes only from the recent-rounds window. Re-read per prompt after round 20: ~1,900 → ~800 chars (reuse 40% → 78%).
+- Change in `la3/agent.py`: RECENT_MODE = "chunk" — prisoners now see their last 20–39 rounds (window grows to 39, then drops back to 20 every 20 rounds) instead of exactly the last 20. Memory layout unchanged ("table"); "log" variant kept in code, off.
+- Note for the paper/G5 freeze: recent-memory window is 20–39 rounds, not 20.
+- Tests: la3 fixtures 16/16, walk 10/10, packed = alone identical. Expected saving ~1.3–1.6× on top of packing [LOW]; to be confirmed in the pilot.

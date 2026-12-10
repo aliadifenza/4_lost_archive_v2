@@ -22,6 +22,12 @@ SYSTEM = (  # ENG; voicelessness and limited time from the story (§1, §5); PRO
     '{"thought": "<your reasoning, at most 60 words>", "action": "<action name>", "args": {...}}')
 MAX_RECENT = 20            # ENG: detailed recent rounds; the map of visited places is complete
 MAX_PROMPT_CHARS = 26000   # ENG: guard for max_model_len 8192 (oldest read texts dropped first, logged)
+LAYOUT = "table"           # ENG: "table" = original memory layout (kept); "log" = append-only list (measured: no extra gain)
+RECENT_MODE = "chunk"      # ENG: "chunk" shows the last 20-39 rounds (append-only, resets every 20); "slide" = exactly 20
+
+
+DISTRICTS = ['The Library', 'The Temple', 'The Prison', 'The Crypt', 'The Armory', 'The Underground Garden',
+             'The Sanctuary']
 
 
 class Mind:
@@ -34,6 +40,7 @@ class Mind:
         self.route = []           # walk_to: remaining rooms (navigation == "walk")
         self.dest = None
         self.stop_reason = None   # why the last walk stopped (shown once)
+        self.log = []             # LAYOUT "log": append-only (kind, line); kind "text" lines may be forgotten
 
 
 class Run(Simulation):
@@ -57,14 +64,27 @@ class Run(Simulation):
     def remember(self, m, t):
         if t and t not in m.texts:
             m.texts.append(t)
+            m.log.append(("text", t))
 
     def desc(self, o):
         return f"{self.handle.get(o, o)} ({self.w.object_desc.get(o, SHORT.get(o, o))})"
 
     def note_place(self, m, room):
         w = self.w
+        new = room not in m.places
         pl = m.places.setdefault(room, {"name": w.names[room], "district": w.district_of[room], "note": ""})
-        pl["doors"] = [w.names[x] for x in w.adj[room]]
+        doors = [w.names[x] for x in w.adj[room]]
+        if new:
+            m.log.append(("place", f"You found {pl['name']} ({DISTRICTS[pl['district'] - 1]}): doors to {', '.join(doors)}."))
+        elif doors != pl.get("doors"):
+            m.log.append(("place", f"{pl['name']} now has doors to {', '.join(doors)}."))
+        pl["doors"] = doors
+
+    def note_search(self, m, room, note):
+        pl = m.places[room]
+        if note != pl["note"]:
+            pl["note"] = note
+            m.log.append(("place", f"In {pl['name']}: {note}"))
 
     # ---------------------------------------------------------------- walk_to (event-interrupted navigation)
     def known_route(self, aid, dest):
@@ -202,6 +222,37 @@ class Run(Simulation):
             cur.append("The sockets are jammed for now.")
         tail = cur + ["", "Actions you can take now:", self.actions_text(aid, o), "", "Reply with the JSON object only."]
 
+        def recent_lines():
+            if RECENT_MODE == "chunk":
+                k = len(m.recent)
+                rec = m.recent[(max(0, k - MAX_RECENT) // MAX_RECENT) * MAX_RECENT:]
+            else:
+                rec = m.recent[-MAX_RECENT:]
+            return ["Your recent rounds:"] + [f"- Round {r}: {x} -> {y}" for r, x, y in rec] + [""] if rec else []
+
+        if LAYOUT == "log":
+            def build(drop, forgot):
+                sec = [SYSTEM, ""]
+                lines, n = [], 0
+                for kind, line in m.log:
+                    if kind == "text":
+                        n += 1
+                        if n <= drop:
+                            continue
+                    lines.append(f"- {line}")
+                if lines:
+                    sec += ["What you remember, in the order it happened" +
+                            (" (some older things you read are forgotten)" if forgot else "") + ":"] + lines + [""]
+                sec += recent_lines()
+                return "\n".join(sec + tail)
+
+            drop, text = 0, build(0, False)
+            ntext = sum(1 for k, _ in m.log if k == "text")
+            while len(text) > MAX_PROMPT_CHARS and drop < ntext - 1:
+                drop += 1
+                text = build(drop, True)
+            return text
+
         def build(texts, forgot):
             sec = [SYSTEM, ""]
             if texts:
@@ -209,11 +260,10 @@ class Run(Simulation):
                        [f"- {t}" for t in texts] + [""]
             if m.places:
                 sec += ["Places you remember:"] + [
-                    f"- {pl['name']} ({w.names and ['The Library','The Temple','The Prison','The Crypt','The Armory','The Underground Garden','The Sanctuary'][pl['district']-1]}): "
+                    f"- {pl['name']} ({DISTRICTS[pl['district'] - 1]}): "
                     f"doors to {', '.join(pl['doors'])}" + (f". {pl['note']}" if pl["note"] else "")
                     for pl in m.places.values()] + [""]
-            if m.recent:
-                sec += ["Your recent rounds:"] + [f"- Round {r}: {x} -> {y}" for r, x, y in m.recent[-MAX_RECENT:]] + [""]
+            sec += recent_lines()
             return "\n".join(sec + tail)
 
         keep = list(m.texts)
@@ -369,7 +419,7 @@ class Run(Simulation):
                 r0 = before[a]
                 m.inspected_here.add(r0)
                 self.note_place(m, r0)
-                m.places[r0]["note"] = ("Searched: " + line)[:400]
+                self.note_search(m, r0, ("Searched: " + line)[:400])
                 for t in res["inscriptions"]:
                     self.remember(m, f"In {self.w.names[r0]}: {t}")
             if self.agents[a].active:
