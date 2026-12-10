@@ -52,4 +52,4 @@ Submission Saturday 12 Dec morning. At 30–40 runs/hour, 200 runs ≈ 5–7 h; 
 
 ## 7. Recommendation: CONDITIONAL GO
 
-Conditions: (1) G4 measures Adaption concurrency, latency and real token counts before any run count is fixed; (2) horizon fixed from G4 behaviour, not below ~150 [LOW]; (3) Qualam's fidelity check of the ENG choices in the pseudocode; (4) PI decision G3-D2 (message delivery). Recommended route: Adaption gemma-4-31b-it (V1 continuity, budget ample); Modal self-hosting as fallback only if Adaption's concurrency is too low.
+Conditions: (1) G4 measures Adaption concurrency, latency and real token counts before any run count is fixed; (2) horizon fixed from G4 behaviour, not below ~150 [LOW]; (3) Qualam's fidelity check of the ENG choices in the pseudocode; (4) G3-D2 decided (A, delivery anywhere). Recommended route: Adaption gemma-4-31b-it (V1 continuity, budget ample); Modal self-hosting as fallback only if Adaption's concurrency is too low.

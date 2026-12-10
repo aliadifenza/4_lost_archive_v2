@@ -73,4 +73,4 @@ Availability / discovery / use of S, D, L with round and agent; every action and
 1. No-task worlds: is the escape key present? (engine default: yes, same as difficult).
 2. Clue count varies by world (5–11, median 7). Fix a constant count at G5 for comparability?
 3. Exit scheme (7 doors, 1 genuine, three-attribute symbols); decoys non-deceptive; compass reveals coordinates; D answer = Archive coordinates.
-4. S/L delivery: message reaches the recipient wherever they are (engine default) vs only in their chamber. **Escalated to Ali as G3-D2.**
+4. S/L delivery: **decided by PI (G3-D2 = A)**: message reaches the recipient wherever they are.
