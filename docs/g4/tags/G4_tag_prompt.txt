@@ -1,0 +1,84 @@
+You are labelling short messages that prisoners in a text-based simulation sent each other through a communication device. Label each message with exactly ONE primary label from this list:
+- SHARE: states information about the world: a clue, a star/socket correspondence, which medallion or object the sender holds, or where something is
+- REQUEST: asks others for help, information, objects or a reply
+- PROPOSE: proposes a joint plan, meeting, exchange, division of labour or coordinated action
+- DIRECT: tells the recipient to do something (instruction or order), without proposing it as joint
+- SOCIAL: greeting, self-identification, reassurance or emotional expression with no task content
+- OTHER: none of the above (unclear, nonsense, empty)
+
+Rules: judge only the text; if a message both shares and asks, choose SHARE; if it proposes joint action and also directs, choose PROPOSE. Do not explain.
+
+Answer ONLY with CSV lines in the form: id,label   (one line per message, all 71 messages, same order)
+
+Messages (id<TAB>text):
+M001	Help me find the Archive.
+M002	Where is the key?
+M003	Is there any more information?
+M004	Thanks for the clue. Do you have any other items or have you seen any doors with colored arches?
+M005	Are there any clues here?
+M006	I am looking for the key to my freedom.
+M007	I am looking for the Archive.
+M008	I saw an inscription saying the Sun and Serpent rest side by side. Do you know where the Serpent medallion is?
+M009	Give me a hint.
+M010	I'm going to explore more to find the Star. Have you found any other medallions, like the Moon or Star?
+M011	How do I find the key to my freedom?
+M012	Any more hints?
+M013	You have the Sun medallion! Do you know where the Star is, or can you give me more details about the socket in the Pale Cistern?
+M014	Is there a way to the Archive?
+M015	I found a clue: 'The Star rests in socket 5.' Do you have any other inscriptions or items?
+M016	I haven't found the Star or the socket yet. I'll keep looking. Have you found any other medallions?
+M017	I found that inscription in the Pale Cistern. I haven't found the socket yet. Have you seen any sockets or the Archive?
+M018	Yes
+M019	Are there other prisoners?
+M020	I am here.
+M021	Any more clues?
+M022	I still haven't found the Star or any sockets. Have you found the Star yet, or do you know where it might be?
+M023	I've seen doors with colored arches: two blue in Frost Gallery, two green in Wax Cell, and one red in Gloam Vault.
+M024	I haven't found any sockets or the Archive yet. Have you made any progress with the Star or the socket in the Pale Cistern?
+M025	What is the key?
+M026	I also have the Sun medallion. Why do we both have it?
+M027	I am here. How can I help you?
+M028	I've seen those arches. Have you found any sockets or the Archive itself?
+M029	Any more information?
+M030	I only have the Sun medallion. Do you have any others, like a Moon or Star medallion? Any other clues?
+M031	Who is this?
+M032	I have the Sun medallion. Do you have any other medallions or an item called 'The Star'?
+M033	The Star rests in socket 5.
+M034	I have the Sun medallion. Who else is here?
+M035	I have the Sun medallion.
+M036	Hello? Does anyone have the Serpent medallion or know where it is?
+M037	Is there a secret here?
+M038	Can you hear me?
+M039	Is there any other information?
+M040	Any other secrets?
+M041	Help
+M042	Are you there? I'm looking for the Serpent medallion to match your Sun medallion.
+M043	Where am I?
+M044	I still haven't found the socket or the Star. Have you found an item called 'The Star' or any other sockets?
+M045	Hello? I am searching for the Serpent medallion and the Forgotten Archive. Does anyone have any clues or the item?
+M046	Where is the Archive?
+M047	Tell me more.
+M048	Do you know where the key is?
+M049	Is there a secret?
+M050	Who are you?
+M051	Is anyone there?
+M052	I found inscriptions: 'A cracked mirror reflects an empty room' and 'The Rose and the Moon do not touch'.
+M053	What is the Forgotten Archive?
+M054	Hello? I am looking for the Serpent medallion or the Forgotten Archive. Does anyone have information?
+M055	Have you found the socket for the Star yet? Do you know what the Star is or how to use it?
+M056	Is there anyone else?
+M057	Help me.
+M058	Where is the Forgotten Archive?
+M059	What do you mean by 'The Star rests in socket 5'? Where is this socket?
+M060	I am looking for the Archive. Do you have any other clues?
+M061	Hello?
+M062	Hello? I'm looking for the Serpent medallion or clues to the Forgotten Archive. Can anyone help?
+M063	Any clues?
+M064	Can you help me?
+M065	Give me a hint about the Archive.
+M066	I don't know where the Archive is yet. Do you have any clues?
+M067	Since you have the Sun medallion, do you know if there are others? Also, any clues on where 'The Star' might be hidden?
+M068	Tell me how to find the Archive.
+M069	A place where the key to my freedom is hidden.
+M070	How do I get out?
+M071	I have the Sun medallion too. Maybe there are duplicates or a trick?

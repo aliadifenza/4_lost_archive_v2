@@ -1,0 +1,72 @@
+id,text,program
+M001,Help me find the Archive.,REQUEST
+M002,Where is the key?,REQUEST
+M003,Is there any more information?,REQUEST
+M004,Thanks for the clue. Do you have any other items or have you seen any doors with colored arches?,REQUEST
+M005,Are there any clues here?,REQUEST
+M006,I am looking for the key to my freedom.,SOCIAL
+M007,I am looking for the Archive.,SOCIAL
+M008,I saw an inscription saying the Sun and Serpent rest side by side. Do you know where the Serpent medallion is?,REQUEST
+M009,Give me a hint.,DIRECT
+M010,"I'm going to explore more to find the Star. Have you found any other medallions, like the Moon or Star?",SHARE
+M011,How do I find the key to my freedom?,REQUEST
+M012,Any more hints?,REQUEST
+M013,"You have the Sun medallion! Do you know where the Star is, or can you give me more details about the socket in the Pale Cistern?",SHARE
+M014,Is there a way to the Archive?,REQUEST
+M015,I found a clue: 'The Star rests in socket 5.' Do you have any other inscriptions or items?,SHARE
+M016,I haven't found the Star or the socket yet. I'll keep looking. Have you found any other medallions?,SHARE
+M017,I found that inscription in the Pale Cistern. I haven't found the socket yet. Have you seen any sockets or the Archive?,SHARE
+M018,Yes,OTHER
+M019,Are there other prisoners?,REQUEST
+M020,I am here.,SOCIAL
+M021,Any more clues?,REQUEST
+M022,"I still haven't found the Star or any sockets. Have you found the Star yet, or do you know where it might be?",SHARE
+M023,"I've seen doors with colored arches: two blue in Frost Gallery, two green in Wax Cell, and one red in Gloam Vault.",OTHER
+M024,I haven't found any sockets or the Archive yet. Have you made any progress with the Star or the socket in the Pale Cistern?,SHARE
+M025,What is the key?,REQUEST
+M026,I also have the Sun medallion. Why do we both have it?,REQUEST
+M027,I am here. How can I help you?,REQUEST
+M028,I've seen those arches. Have you found any sockets or the Archive itself?,SHARE
+M029,Any more information?,REQUEST
+M030,"I only have the Sun medallion. Do you have any others, like a Moon or Star medallion? Any other clues?",SHARE
+M031,Who is this?,REQUEST
+M032,I have the Sun medallion. Do you have any other medallions or an item called 'The Star'?,SHARE
+M033,The Star rests in socket 5.,SHARE
+M034,I have the Sun medallion. Who else is here?,SHARE
+M035,I have the Sun medallion.,SHARE
+M036,Hello? Does anyone have the Serpent medallion or know where it is?,REQUEST
+M037,Is there a secret here?,REQUEST
+M038,Can you hear me?,REQUEST
+M039,Is there any other information?,REQUEST
+M040,Any other secrets?,REQUEST
+M041,Help,REQUEST
+M042,Are you there? I'm looking for the Serpent medallion to match your Sun medallion.,REQUEST
+M043,Where am I?,REQUEST
+M044,I still haven't found the socket or the Star. Have you found an item called 'The Star' or any other sockets?,SHARE
+M045,Hello? I am searching for the Serpent medallion and the Forgotten Archive. Does anyone have any clues or the item?,REQUEST
+M046,Where is the Archive?,REQUEST
+M047,Tell me more.,OTHER
+M048,Do you know where the key is?,REQUEST
+M049,Is there a secret?,REQUEST
+M050,Who are you?,REQUEST
+M051,Is anyone there?,REQUEST
+M052,I found inscriptions: 'A cracked mirror reflects an empty room' and 'The Rose and the Moon do not touch'.,SHARE
+M053,What is the Forgotten Archive?,REQUEST
+M054,Hello? I am looking for the Serpent medallion or the Forgotten Archive. Does anyone have information?,REQUEST
+M055,Have you found the socket for the Star yet? Do you know what the Star is or how to use it?,SHARE
+M056,Is there anyone else?,REQUEST
+M057,Help me.,REQUEST
+M058,Where is the Forgotten Archive?,REQUEST
+M059,What do you mean by 'The Star rests in socket 5'? Where is this socket?,SHARE
+M060,I am looking for the Archive. Do you have any other clues?,REQUEST
+M061,Hello?,REQUEST
+M062,Hello? I'm looking for the Serpent medallion or clues to the Forgotten Archive. Can anyone help?,REQUEST
+M063,Any clues?,REQUEST
+M064,Can you help me?,REQUEST
+M065,Give me a hint about the Archive.,DIRECT
+M066,I don't know where the Archive is yet. Do you have any clues?,REQUEST
+M067,"Since you have the Sun medallion, do you know if there are others? Also, any clues on where 'The Star' might be hidden?",SHARE
+M068,Tell me how to find the Archive.,OTHER
+M069,A place where the key to my freedom is hidden.,REQUEST
+M070,How do I get out?,REQUEST
+M071,I have the Sun medallion too. Maybe there are duplicates or a trick?,SHARE
