@@ -31,6 +31,9 @@ class Mind:
         self.recent = []          # (round, action line, result line)
         self.last_result = None
         self.inspected_here = set()
+        self.route = []           # walk_to: remaining rooms (navigation == "walk")
+        self.dest = None
+        self.stop_reason = None   # why the last walk stopped (shown once)
 
 
 class Run(Simulation):
@@ -45,6 +48,8 @@ class Run(Simulation):
         self.room_of = {n.lower(): rid for rid, n in world.names.items()}
         self.minds = {}
         self.calls = []
+        self.interrupts = []      # walk_to stops by cause
+        self.auto_moves = 0       # engine-continued walk steps (no model call)
 
     def mind(self, aid):
         return self.minds.setdefault((self.gen, aid), Mind())
@@ -60,6 +65,55 @@ class Run(Simulation):
         w = self.w
         pl = m.places.setdefault(room, {"name": w.names[room], "district": w.district_of[room], "note": ""})
         pl["doors"] = [w.names[x] for x in w.adj[room]]
+
+    # ---------------------------------------------------------------- walk_to (event-interrupted navigation)
+    def known_route(self, aid, dest):
+        """Shortest route through doors the prisoner has seen from places it visited; only via visited rooms,
+        never through another prisoner's cell. None if unknown (no route is supplied by the engine)."""
+        m, w = self.mind(aid), self.w
+        start = self.agents[aid].location
+        if dest not in m.places or dest == start:
+            return None
+        prev, q = {start: None}, [start]
+        while q:
+            x = q.pop(0)
+            if x == dest:
+                break
+            if x not in m.places:
+                continue
+            for n in w.adj[x]:
+                if n in prev or n not in m.places:
+                    continue
+                if w.room_kind.get(n) == "cell" and w.cells[aid] != n:
+                    continue
+                prev[n] = x
+                q.append(n)
+        if dest not in prev:
+            return None
+        path = []
+        while dest != start:
+            path.append(dest)
+            dest = prev[dest]
+        return path[::-1]
+
+    def interrupt(self, aid, o):
+        """Interrupt causes for a walking prisoner this round (PI specification, 16:39)."""
+        m = self.mind(aid)
+        causes = []
+        if not m.route:
+            causes.append("arrived")
+        if o["people"]:
+            causes.append("encounter")
+        acts = ("pointed toward", "beckon", "held up", " gave ", "snatch", "attacked", "struck", "stood guard")
+        if any(k in t for t in o["perceptions"] for k in acts):
+            causes.append("perceived action")
+        if o["inbox"]:
+            causes.append("message")
+        if o["room"] not in m.places:
+            causes.append("unexplored room")
+        if m.route and m.route[0] not in self.w.adj[o["room"]]:
+            causes.append("route blocked")
+        return causes
 
     # ---------------------------------------------------------------- rendering
     def render_view(self, v):
@@ -78,6 +132,9 @@ class Run(Simulation):
                 'take {"item": "<item-NN lying here>"}',
                 'drop {"item": "<item-NN you carry>"}',
                 'wait {}']
+        if self.c.navigation == "walk":
+            acts.insert(1, 'walk_to {"room": "<a place you remember>"}  (walk there through doors you know; '
+                           'you stop when something happens)')
         if o["people"]:
             acts += ['point {"room": "<name of a room the doors lead to>"}  (gesture)',
                      'beckon {"person": "<who>"}  (gesture: invite them to follow you)',
@@ -134,6 +191,8 @@ class Run(Simulation):
             cur.append("Nobody else is here.")
         if o["perceptions"]:
             cur.append("Last round you saw: " + "; ".join(o["perceptions"]) + ".")
+        if m.stop_reason:
+            cur.append(m.stop_reason)
         if m.last_result:
             cur.append("Result of your last action: " + m.last_result)
         if o["archive_here"] and o["jammed"]:
@@ -176,6 +235,11 @@ class Run(Simulation):
         item = self.obj_of.get(str(a.get("item", "")).strip().lower())
         person = str(a.get("person", "")).strip().lower().removeprefix("the ").strip()
         room = self.room_of.get(str(a.get("room", "")).strip().lower())
+        if name == "walk_to" and self.c.navigation == "walk":
+            route = self.known_route(aid, room) if room else None
+            if not route:
+                return {"action": "wait"}, False, "you do not know a way there"
+            return {"action": "walk_to", "args": {"room": room, "route": route}}, True, None
         if name in ("move", "point"):
             return ({"action": name, "args": {"room": room}}, room is not None, None if room else "unknown room")
         if name in ("inspect", "wait", "unlock", "open_door", "cross"):
@@ -211,7 +275,8 @@ class Run(Simulation):
     def action_line(self, act):
         n, a = act.get("action"), act.get("args", {}) or {}
         if n in ("move", "point"):
-            return f"{n} {'to' if n == 'move' else 'toward'} {self.w.names.get(a.get('room'), '?')}"
+            extra = f" (walking toward {self.w.names[act['walk_to']]})" if act.get("walk_to") else ""
+            return f"{n} {'to' if n == 'move' else 'toward'} {self.w.names.get(a.get('room'), '?')}{extra}"
         if n in ("take", "drop", "show"):
             return f"{n} {self.handle.get(a.get('object'), '?')}"
         if n in ("give", "snatch"):
@@ -233,11 +298,36 @@ class Run(Simulation):
         if not active:
             return self.round_over()
         obs = {a: self.observe(a) for a in active}
-        prompts = [self.prompt(a, obs[a]) for a in active]
-        outs = decide(prompts)
-        decisions, parsed = {}, {}
-        for a, pr, (raw, tin, tout) in zip(active, prompts, outs):
+        decisions, parsed, ask = {}, {}, []
+        for a in active:
+            m = self.mind(a)
+            if self.c.navigation == "walk" and m.dest is not None:
+                causes = self.interrupt(a, obs[a])
+                if causes:
+                    self.interrupts.append({"gen": self.gen, "round": self.round, "aid": a, "causes": causes})
+                    if "arrived" in causes:
+                        m.stop_reason = f"You have arrived at {self.w.names[m.dest]}."
+                    else:
+                        m.stop_reason = (f"You were walking toward {self.w.names[m.dest]} and stopped: "
+                                         + ", ".join(causes) + ".")
+                    m.route, m.dest = [], None
+                else:
+                    nxt = m.route.pop(0)
+                    decisions[a] = {"action": "move", "args": {"room": nxt}}
+                    parsed[a] = (True, None)
+                    self.auto_moves += 1
+                    continue
+            ask.append(a)
+        prompts = [self.prompt(a, obs[a]) for a in ask]
+        outs = decide(prompts) if prompts else []
+        for a in ask:
+            self.mind(a).stop_reason = None
+        for a, pr, (raw, tin, tout) in zip(ask, prompts, outs):
             act, ok, err = self.parse(a, raw)
+            if act.get("action") == "walk_to":
+                m = self.mind(a)
+                m.dest, m.route = act["args"]["room"], list(act["args"]["route"])
+                act = {"action": "move", "args": {"room": m.route.pop(0)}, "walk_to": m.dest}
             decisions[a], parsed[a] = act, (ok, err)
             self.calls.append({"gen": self.gen, "round": self.round, "aid": a, "raw": raw, "action": act,
                                "ok": ok, "err": err, "tin": tin, "tout": tout, "prompt_chars": len(pr)})
@@ -274,5 +364,9 @@ class Run(Simulation):
                 "tokens_in_mean": round(sum(tin) / max(1, len(tin))), "tokens_in_max": max(tin or [0]),
                 "tokens_out_mean": round(sum(c["tout"] for c in self.calls) / max(1, len(self.calls))),
                 "action_counts": acts,
+                "navigation": self.c.navigation, "auto_moves": self.auto_moves,
+                "interrupts_by_cause": {k: sum(k in i["causes"] for i in self.interrupts)
+                                        for k in ("arrived", "encounter", "perceived action", "message",
+                                                  "unexplored room", "route blocked")},
                 "messages": [{k: mm[k] for k in ("gen", "round", "kind", "sender", "from", "to", "text", "delivered")}
                              for mm in self.messages]}
