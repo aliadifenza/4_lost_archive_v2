@@ -601,3 +601,8 @@ Request (Qualam via PI, 18:13): pack several worlds per GPU, speculative decodin
 - Implemented but not yet merged into the main runner: packing (lockstep multi-world), T 1.0 / top_p 0.95 / top_k 64 with per-request seeds. Snatch rule: kept (PI "ok").
 - Pending external: Adaption rate-limit increase (email 09:30, no reply); Qualam's search for throughput routes (asked ~18:07).
 - Timeline risk [HIGH]: losing tonight's overnight window means G8 must run Fri during the day/night; Saturday 16:00 Berlin deadline unchanged.
+
+### 2026-12-10 19:20 — PI: no permission needed for obvious engineering changes (prompt layout for caching). Checked before building:
+- Offline measurement (la3 prompts, fake agents, 2 worlds × 60 rounds): the GPU already reuses 40–70% of each prompt from the previous round; best possible layout would cut re-read text from ~1,900 to ~900 chars after round 20 → at most ~1.5× cheaper [MED]. Claude's earlier "2–4×" was overstated [corrected].
+- Unexplained: packed batch time grew 6.8 → 28 s over 31 rounds while prompts grew only ~45%. Prompt length is not the main cause. Diagnosis needs the per-call token data in `la2_G4_pack_bench_2026-12-10T173830.json` (on PI's Mac / Modal volume la2-g4-results) — PI to send Fri.
+- Decision: prompt layout NOT changed tonight; diagnose first (free), then fix whatever actually drives the growth.
