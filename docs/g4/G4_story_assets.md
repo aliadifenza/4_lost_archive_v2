@@ -82,3 +82,18 @@ The symbols must correspond to the actual generated solution. Nothing explicitly
 Qualam reviewed status.md and the approved redesign document. The new g4/redesign/la3/world.py was not accessible on GitHub at review time, so implementation-level fidelity remains unverified. The specific medallion names, inscriptions, atmospheric descriptions and alchemical puzzle wording are Qualam's creative proposals, accepted for the exploratory build. The provisional scientific defaults remain provisional; no new spending or additional scientific changes authorized.
 
 Next: Claude completes the build, deterministic tests and narrative walkthrough; Qualam reviews implementation fidelity and the prisoner experience; PI authorizes any real-model probe separately.
+
+
+## 7. Additional story texts for Claude — 10 December 2026
+
+Three inscriptions explaining the medallions and stars:
+
+1. “Each bears a fragment of the way. Together, the seven reveal the path.”
+2. “What is scattered upon the earth is written together in the heavens.”
+3. “To open the sacred threshold, return each of the seven to its appointed star.”
+
+Mirror chamber:
+
+“A circular chamber houses twenty-one ancient mirrors, each reflecting the face of a different prisoner. Words spoken in silence travel through the glass, while the voices of those who came before linger within its silver depths.”
+
+Star clues: keep the six direct correspondences per world (e.g., “The Wolf belongs to Mizar”) for Saturday's exploratory demonstration. No relational clues required for this build. This does not freeze the later confirmatory protocol.
