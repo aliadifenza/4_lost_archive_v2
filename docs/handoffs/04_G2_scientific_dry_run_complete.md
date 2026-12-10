@@ -24,3 +24,16 @@ Effect/null margins (Decision 8); tagger agreement thresholds; exposure threshol
 
 ## 5. Outstanding, not blocking
 Qualam drafts: research gap, Appendix B (review), Appendix G; Methods (variables, measurements, controls) with Claude. Ali's Introduction/Appendix A drafts. Preliminary cost/time figures in the G2 v0 draft packet are unverified assumptions.
+
+## 6. Start of the next conversation (Claude → Claude)
+1. Add and clone aliadifenza/4_lost_archive_v2; read status.md (top line and run sheet), this handoff, docs/g2/G2_decision_log.md, docs/workflow_V7.5.md. V1 code for reuse: github.com/aliadifenza/1_lost_archive (public; lostarchive/engine.py, world.py, policies.py, metrics.py).
+2. We are at **G3 TECH DRY RUN, owner Claude, not yet started**. Do not ask Ali to restate the plan. Start the work.
+3. First action needing Ali: remaining credits on Adaption and Modal (screenshots, or open the dashboards in the built-in browser with his permission). Everything else in G3 is Claude's: pseudocode of the world and agent loop, scripted deterministic fixtures (solvability, solo walker must not escape, Archive reach, clue privacy, no brute force, controls constructible, trace inventory, inert S), infrastructure check, refined time/cost estimates, GO / CONDITIONAL GO / NO-GO. Qualam checks fidelity to G1.
+4. No real-model calls and no spend in G3. G4 probe needs Ali's explicit authorization of budget.
+
+## 7. How Ali wants to work (lessons from G2)
+- Italian input → Italian output.
+- Escalate only real scientific decisions, **one at a time**: the problem in 2–3 plain sentences, options if useful, a recommendation, one yes/no question. Never multi-decision packets or long reports in chat.
+- Never present an estimate as a fact; label HIGH/MED/LOW; say "I don't know yet" when true.
+- Routine engineering is Claude's and never reaches Ali.
+- Update status.md run sheet (Done / evidence, Deviation in the G1 row format) and commit/push at each decision and gate change.
