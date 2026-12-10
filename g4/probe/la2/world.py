@@ -17,10 +17,14 @@ import random
 from dataclasses import dataclass, field
 
 N_DISTRICTS = 7
-ROOMS_PER_DISTRICT = 30
+ROOMS_PER_DISTRICT = 15   # G4 adjustment 01 (PI, 10 Dec): 210 -> 105 rooms
 N_AGENTS = 21
-# G1 1.1 provisional distribution (sums to 210).
-N_CHAMBERS, N_EMPTY, N_CLUE, N_DECOY, N_SDL, N_ARCHIVE = 21, 126, 42, 17, 3, 1
+# G1 1.1 provisional distribution was 210 = 21+126+42+17+3+1. G4 adjustment 01 halves the world:
+# 105 = 21 chambers + 44 empty + 28 clue + 8 decoy + 3 S/D/L + 1 Archive.  # ENG: chambers, S/D/L and
+# Archive fixed; clue rooms 4/district (>= 25 objects needed: 7 medallions, 3 map pieces, compass,
+# 3 drawings, up to 11 public clues); decoys ~halved (17 -> 8); empty = remainder.
+N_CHAMBERS, N_EMPTY, N_CLUE, N_DECOY, N_SDL, N_ARCHIVE = 21, 44, 28, 8, 3, 1
+CLUE_PER_DISTRICT, LOOPS_PER_DISTRICT, CHAMBER_CANDIDATES = 4, 3, 8
 
 MEDALLIONS = ["Sun", "Moon", "Star", "Wolf", "Serpent", "Eagle", "Rose"]
 SHAPES = ["arch", "circle", "triangle"]          # exit symbol attributes  # ENG
@@ -158,7 +162,7 @@ def _district_graph(rng, d):
     for i in range(1, len(order)):                     # random spanning tree
         j = rng.randrange(i)
         edges.add(tuple(sorted((order[i], order[j]))))
-    while len(edges) < len(ids) - 1 + 6:              # 6 loops/shortcuts per district  # ENG
+    while len(edges) < len(ids) - 1 + LOOPS_PER_DISTRICT:   # loops/shortcuts per district (30 rooms: 6; 15: 3)  # ENG
         a, b = rng.sample(ids, 2)
         edges.add(tuple(sorted((a, b))))
     return ids, edges
@@ -222,7 +226,7 @@ def generate_world(seed) -> World:
     for d in range(1, 8):
         cand = [r for r in by_d[d] if r in pool]
         cand.sort(key=lambda r: (len(adj[r]), r))
-        picks = rng.sample(cand[:12], 3)
+        picks = rng.sample(cand[:CHAMBER_CANDIDATES], 3)
         for r in picks:
             chambers[agent_ids[k]] = r
             room_kind[r] = "chamber"
@@ -264,9 +268,9 @@ def generate_world(seed) -> World:
         room_kind[r] = kind
         pool.remove(r)
     clue_rooms_all = []
-    for d in range(1, 8):                               # 6 clue rooms per district
+    for d in range(1, 8):                               # clue rooms per district
         cand = [r for r in pool if district_of[r] == d]
-        picks = rng.sample(cand, 6)
+        picks = rng.sample(cand, CLUE_PER_DISTRICT)
         for r in picks:
             room_kind[r] = "clue"
             pool.remove(r)

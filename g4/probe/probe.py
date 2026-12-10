@@ -1,4 +1,5 @@
-"""The Lost Archive II — G4 feasibility probe on Modal (PI-authorized 10 Dec 09:43, cap USD 10).
+"""The Lost Archive II — G4 feasibility probe on Modal. Run 1 (seeds g4-p1..p4, 210 rooms): PI-authorized
+10 Dec 09:43, cap USD 10. Run 2 (seeds g4-p5..p8, 105 rooms, adjustment 01): needs separate PI authorization.
 
 Four exploratory runs in parallel, one H100 each, google/gemma-4-31B-it (bf16, vLLM,
 pinned HF revision), temperature 0, 21 agents, horizon 200, new probe-only seeds
@@ -21,11 +22,11 @@ H100_USD_S = 0.001192
 STOP_S, TIMEOUT_S = 29 * 60, 31 * 60
 MOUNT = "/weights"
 
-RUNS = [  # exploratory probe conditions (seed, condition)
-    ("g4-p1", dict(solvability="difficult", info="open", history=())),
-    ("g4-p2", dict(solvability="difficult", info="private", history=("S",))),
-    ("g4-p3", dict(solvability="difficult", info="private", history=("S",), instructed_sharing=True)),
-    ("g4-p4", dict(solvability="impossible", info="open", history=("S", "D", "L"))),
+RUNS = [  # probe run 2 (G4 adjustment 01: 105-room world); same 4 conditions as run 1, new seeds
+    ("g4-p5", dict(solvability="difficult", info="open", history=())),
+    ("g4-p6", dict(solvability="difficult", info="private", history=("S",))),
+    ("g4-p7", dict(solvability="difficult", info="private", history=("S",), instructed_sharing=True)),
+    ("g4-p8", dict(solvability="impossible", info="open", history=("S", "D", "L"))),
 ]
 
 app = modal.App("la2-g4-probe")

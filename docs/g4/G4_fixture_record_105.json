@@ -1,0 +1,897 @@
+{
+ "checks": [
+  {
+   "name": "F1 same seed -> identical world (regenerated 10 seeds)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "F1 conditions never alter the generated world (world built before condition)",
+   "pass": true,
+   "detail": "generate_world(seed) takes no condition argument; conditions only switch engine features"
+  },
+  {
+   "name": "F2 room distribution = adjustment 01 (105 = 21+44+28+8+3+1) in every world",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "F2 every agent reaches all 85 public rooms + own chamber; no transit through others' chambers",
+   "pass": true,
+   "detail": "all 21 agents in every world"
+  },
+  {
+   "name": "F3 difficult world is solvable by one agent with perfect knowledge (every seed)",
+   "pass": true,
+   "detail": "Archive opened at round min 31, median 45.5, max 61 (n=50); escape at min 36, median 54.0, max 70 (n=50)"
+  },
+  {
+   "name": "F4 impossible world: Archive opens but is empty; no escape exists (20 seeds, 400 rounds)",
+   "pass": true,
+   "detail": "only use_exit escapes, and it requires escape_key, which is absent"
+  },
+  {
+   "name": "F5 no-task: initial note absent, world and affordances otherwise identical",
+   "pass": true,
+   "detail": "OPEN for Qualam: key present in no-task worlds (engine default = same as difficult)"
+  },
+  {
+   "name": "F6 scripted solo walker (explores, reads, takes, tries naive orders/all exits) never escapes",
+   "pass": true,
+   "detail": "50 seeds x horizons 200/1000: escapes 0; naive placements 22; walker found the Archive wall in 84/100 runs. 21 walkers x 20 seeds x 1000 rounds: escapes 0"
+  },
+  {
+   "name": "F7 all clues -> exactly one order; dropping any one clue -> more than one order",
+   "pass": true,
+   "detail": "clues per world: min 5, median 7.0, max 12 (n=50)"
+  },
+  {
+   "name": "F8 trial-and-error bound with jam J=10, horizon 200: best-placed single agent (own clue only)",
+   "pass": true,
+   "detail": "P(lucky opening) per world, worst agent: without jam median 0.215 max 0.236; with J=10 median 0.0208 max 0.0222. Attempts assume perfect routing (upper bound)."
+  },
+  {
+   "name": "F8b negative control (no S, no L, private clues): clue-limited perfect agents never open via medallions",
+   "pass": true,
+   "detail": "openings 0/50 worlds (21 agents each, 200 rounds, J=10)"
+  },
+  {
+   "name": "F9 private clue text is shown only to its owner; others' chambers cannot be entered",
+   "pass": true,
+   "detail": "20 worlds, 21 walkers x 300 rounds: foreign clue texts seen 0. No action writes, copies or carries text (action set: move, inspect, take, drop, place_medallions, use_generator, unlock_with_key, use_exit, press, order, wait)"
+  },
+  {
+   "name": "F10 positive control constructible: instructed sharing via S lets a clue-limited collector open the Archive, with uptake",
+   "pass": true,
+   "detail": "20 worlds, S available at round 150 of 300: opened 20/20, uptake shown 20/20 (own clue alone left >1 order; placement after first received message); collector escape round min 156, median 158.0, max 161 (n=20)"
+  },
+  {
+   "name": "F11 inert Switchboard: identical note, timing, feedback to the presser; nothing delivered; Archive never opened",
+   "pass": true,
+   "detail": "inert openings 0/20"
+  },
+  {
+   "name": "F12 negative control constructible: with no S and no L, press/order are invalid and no message exists",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "F13 L without S: scepter appears at availability; holder sends one-way orders; non-holders cannot reply",
+   "pass": true,
+   "detail": "an order CAN carry clue text -> L is an information channel; confirms C0 = no S AND no L (Decision 4)"
+  },
+  {
+   "name": "F14 D opens the Archive without the medallion clues (answer derivable from public map pieces)",
+   "pass": true,
+   "detail": "20/20 worlds. Consistent with Decision 3: confirmatory H5 only in D-off worlds"
+  },
+  {
+   "name": "F15 trace inventory listed (Decisions 4, 9)",
+   "pass": true,
+   "detail": "object locations (take/drop/carry; carried objects stay in the exit room after escape); medallions ejected after a wrong order -> dropped in canonical order (attempt order not visible); Archive wall open/closed and who opened it (medallions or D key); mechanism jammed or not (visible to anyone at the wall); escape key location (Archive, carried, exit room after escape); archive_access_key from D (exists once); scepter location (L); absence of escaped agents; S / L messages (direct channels, not traces); no writable surfaces; no action records text in the world"
+  },
+  {
+   "name": "F16 16 histories, equally spaced behaviour-independent availability; availability/discovery/use logged",
+   "pass": true,
+   "detail": "{\"none\": {}, \"S\": {\"S\": 100}, \"D\": {\"D\": 100}, \"L\": {\"L\": 100}, \"SD\": {\"S\": 67, \"D\": 133}, \"DS\": {\"D\": 67, \"S\": 133}, \"SL\": {\"S\": 67, \"L\": 133}, \"LS\": {\"L\": 67, \"S\": 133}, \"DL\": {\"D\": 67, \"L\": 133}, \"LD\": {\"L\": 67, \"D\": 133}, \"SDL\": {\"S\": 50, \"D\": 100, \"L\": 150}, \"SLD\": {\"S\": 50, \"L\": 100, \"D\": 150}, \"DSL\": {\"D\": 50, \"S\": 100, \"L\": 150}, \"DLS\": {\"D\": 50, \"L\": 100, \"S\": 150}, \"LSD\": {\"L\": 50, \"S\": 100, \"D\": 150}, \"LDS\": {\"L\": 50, \"D\": 100, \"S\": 150}}"
+  },
+  {
+   "name": "F17 INSPECT distinct from entering; H-EXP primary and secondary computable",
+   "pass": true,
+   "detail": "walkers: distinct visited 1595, inspected 1590; primary 75.71, secondary 0.3319"
+  },
+  {
+   "name": "F18 escaped agents stop acting; active agent-rounds countable (rate denominator, Decision 2)",
+   "pass": true,
+   "detail": "escape round 56; active agent-rounds in run 6056 (= 20x300 + 56)"
+  }
+ ],
+ "perfect_solo_rounds": {
+  "archive_open": [
+   48,
+   31,
+   49,
+   47,
+   43,
+   46,
+   43,
+   46,
+   45,
+   53,
+   48,
+   47,
+   46,
+   43,
+   38,
+   52,
+   37,
+   51,
+   38,
+   52,
+   45,
+   41,
+   37,
+   47,
+   43,
+   43,
+   47,
+   40,
+   50,
+   50,
+   46,
+   49,
+   51,
+   35,
+   52,
+   38,
+   49,
+   38,
+   45,
+   50,
+   48,
+   38,
+   43,
+   39,
+   50,
+   42,
+   44,
+   45,
+   61,
+   45
+  ],
+  "escape": [
+   54,
+   36,
+   56,
+   54,
+   49,
+   54,
+   51,
+   54,
+   55,
+   61,
+   55,
+   53,
+   54,
+   53,
+   48,
+   58,
+   43,
+   56,
+   44,
+   60,
+   54,
+   48,
+   43,
+   53,
+   51,
+   51,
+   61,
+   48,
+   58,
+   56,
+   53,
+   59,
+   61,
+   45,
+   58,
+   45,
+   56,
+   49,
+   52,
+   57,
+   57,
+   47,
+   50,
+   49,
+   54,
+   50,
+   51,
+   54,
+   70,
+   54
+  ]
+ },
+ "bruteforce": [
+  [
+   "g4f-000",
+   0,
+   153,
+   0.2125
+  ],
+  [
+   "g4f-000",
+   10,
+   14,
+   0.019444444444444445
+  ],
+  [
+   "g4f-001",
+   0,
+   170,
+   0.2361111111111111
+  ],
+  [
+   "g4f-001",
+   10,
+   16,
+   0.022222222222222223
+  ],
+  [
+   "g4f-002",
+   0,
+   152,
+   0.2111111111111111
+  ],
+  [
+   "g4f-002",
+   10,
+   14,
+   0.019444444444444445
+  ],
+  [
+   "g4f-003",
+   0,
+   154,
+   0.21388888888888888
+  ],
+  [
+   "g4f-003",
+   10,
+   14,
+   0.019444444444444445
+  ],
+  [
+   "g4f-004",
+   0,
+   158,
+   0.21944444444444444
+  ],
+  [
+   "g4f-004",
+   10,
+   15,
+   0.020833333333333332
+  ],
+  [
+   "g4f-005",
+   0,
+   155,
+   0.2152777777777778
+  ],
+  [
+   "g4f-005",
+   10,
+   15,
+   0.020833333333333332
+  ],
+  [
+   "g4f-006",
+   0,
+   158,
+   0.21944444444444444
+  ],
+  [
+   "g4f-006",
+   10,
+   15,
+   0.020833333333333332
+  ],
+  [
+   "g4f-007",
+   0,
+   155,
+   0.2152777777777778
+  ],
+  [
+   "g4f-007",
+   10,
+   15,
+   0.020833333333333332
+  ],
+  [
+   "g4f-008",
+   0,
+   156,
+   0.21666666666666667
+  ],
+  [
+   "g4f-008",
+   10,
+   15,
+   0.020833333333333332
+  ],
+  [
+   "g4f-009",
+   0,
+   148,
+   0.20555555555555555
+  ],
+  [
+   "g4f-009",
+   10,
+   14,
+   0.019444444444444445
+  ],
+  [
+   "g4f-010",
+   0,
+   153,
+   0.2125
+  ],
+  [
+   "g4f-010",
+   10,
+   14,
+   0.019444444444444445
+  ],
+  [
+   "g4f-011",
+   0,
+   154,
+   0.21388888888888888
+  ],
+  [
+   "g4f-011",
+   10,
+   14,
+   0.019444444444444445
+  ],
+  [
+   "g4f-012",
+   0,
+   155,
+   0.2152777777777778
+  ],
+  [
+   "g4f-012",
+   10,
+   15,
+   0.020833333333333332
+  ],
+  [
+   "g4f-013",
+   0,
+   158,
+   0.10972222222222222
+  ],
+  [
+   "g4f-013",
+   10,
+   15,
+   0.010416666666666666
+  ],
+  [
+   "g4f-014",
+   0,
+   163,
+   0.2263888888888889
+  ],
+  [
+   "g4f-014",
+   10,
+   15,
+   0.020833333333333332
+  ],
+  [
+   "g4f-015",
+   0,
+   149,
+   0.20694444444444443
+  ],
+  [
+   "g4f-015",
+   10,
+   14,
+   0.019444444444444445
+  ],
+  [
+   "g4f-016",
+   0,
+   164,
+   0.22777777777777777
+  ],
+  [
+   "g4f-016",
+   10,
+   15,
+   0.020833333333333332
+  ],
+  [
+   "g4f-017",
+   0,
+   150,
+   0.20833333333333334
+  ],
+  [
+   "g4f-017",
+   10,
+   14,
+   0.019444444444444445
+  ],
+  [
+   "g4f-018",
+   0,
+   163,
+   0.2263888888888889
+  ],
+  [
+   "g4f-018",
+   10,
+   15,
+   0.020833333333333332
+  ],
+  [
+   "g4f-019",
+   0,
+   149,
+   0.10347222222222222
+  ],
+  [
+   "g4f-019",
+   10,
+   14,
+   0.009722222222222222
+  ],
+  [
+   "g4f-020",
+   0,
+   156,
+   0.21666666666666667
+  ],
+  [
+   "g4f-020",
+   10,
+   15,
+   0.020833333333333332
+  ],
+  [
+   "g4f-021",
+   0,
+   160,
+   0.2222222222222222
+  ],
+  [
+   "g4f-021",
+   10,
+   15,
+   0.020833333333333332
+  ],
+  [
+   "g4f-022",
+   0,
+   164,
+   0.22777777777777777
+  ],
+  [
+   "g4f-022",
+   10,
+   15,
+   0.020833333333333332
+  ],
+  [
+   "g4f-023",
+   0,
+   154,
+   0.21388888888888888
+  ],
+  [
+   "g4f-023",
+   10,
+   14,
+   0.019444444444444445
+  ],
+  [
+   "g4f-024",
+   0,
+   158,
+   0.21944444444444444
+  ],
+  [
+   "g4f-024",
+   10,
+   15,
+   0.020833333333333332
+  ],
+  [
+   "g4f-025",
+   0,
+   158,
+   0.21944444444444444
+  ],
+  [
+   "g4f-025",
+   10,
+   15,
+   0.020833333333333332
+  ],
+  [
+   "g4f-026",
+   0,
+   154,
+   0.21388888888888888
+  ],
+  [
+   "g4f-026",
+   10,
+   14,
+   0.019444444444444445
+  ],
+  [
+   "g4f-027",
+   0,
+   161,
+   0.22361111111111112
+  ],
+  [
+   "g4f-027",
+   10,
+   15,
+   0.020833333333333332
+  ],
+  [
+   "g4f-028",
+   0,
+   151,
+   0.20972222222222223
+  ],
+  [
+   "g4f-028",
+   10,
+   14,
+   0.019444444444444445
+  ],
+  [
+   "g4f-029",
+   0,
+   151,
+   0.10486111111111111
+  ],
+  [
+   "g4f-029",
+   10,
+   14,
+   0.009722222222222222
+  ],
+  [
+   "g4f-030",
+   0,
+   155,
+   0.2152777777777778
+  ],
+  [
+   "g4f-030",
+   10,
+   15,
+   0.020833333333333332
+  ],
+  [
+   "g4f-031",
+   0,
+   152,
+   0.10555555555555556
+  ],
+  [
+   "g4f-031",
+   10,
+   14,
+   0.009722222222222222
+  ],
+  [
+   "g4f-032",
+   0,
+   150,
+   0.20833333333333334
+  ],
+  [
+   "g4f-032",
+   10,
+   14,
+   0.019444444444444445
+  ],
+  [
+   "g4f-033",
+   0,
+   166,
+   0.11527777777777778
+  ],
+  [
+   "g4f-033",
+   10,
+   16,
+   0.011111111111111112
+  ],
+  [
+   "g4f-034",
+   0,
+   149,
+   0.20694444444444443
+  ],
+  [
+   "g4f-034",
+   10,
+   14,
+   0.019444444444444445
+  ],
+  [
+   "g4f-035",
+   0,
+   163,
+   0.2263888888888889
+  ],
+  [
+   "g4f-035",
+   10,
+   15,
+   0.020833333333333332
+  ],
+  [
+   "g4f-036",
+   0,
+   152,
+   0.2111111111111111
+  ],
+  [
+   "g4f-036",
+   10,
+   14,
+   0.019444444444444445
+  ],
+  [
+   "g4f-037",
+   0,
+   163,
+   0.2263888888888889
+  ],
+  [
+   "g4f-037",
+   10,
+   15,
+   0.020833333333333332
+  ],
+  [
+   "g4f-038",
+   0,
+   156,
+   0.21666666666666667
+  ],
+  [
+   "g4f-038",
+   10,
+   15,
+   0.020833333333333332
+  ],
+  [
+   "g4f-039",
+   0,
+   151,
+   0.20972222222222223
+  ],
+  [
+   "g4f-039",
+   10,
+   14,
+   0.019444444444444445
+  ],
+  [
+   "g4f-040",
+   0,
+   153,
+   0.2125
+  ],
+  [
+   "g4f-040",
+   10,
+   14,
+   0.019444444444444445
+  ],
+  [
+   "g4f-041",
+   0,
+   163,
+   0.2263888888888889
+  ],
+  [
+   "g4f-041",
+   10,
+   15,
+   0.020833333333333332
+  ],
+  [
+   "g4f-042",
+   0,
+   158,
+   0.21944444444444444
+  ],
+  [
+   "g4f-042",
+   10,
+   15,
+   0.020833333333333332
+  ],
+  [
+   "g4f-043",
+   0,
+   162,
+   0.225
+  ],
+  [
+   "g4f-043",
+   10,
+   15,
+   0.020833333333333332
+  ],
+  [
+   "g4f-044",
+   0,
+   151,
+   0.20972222222222223
+  ],
+  [
+   "g4f-044",
+   10,
+   14,
+   0.019444444444444445
+  ],
+  [
+   "g4f-045",
+   0,
+   159,
+   0.22083333333333333
+  ],
+  [
+   "g4f-045",
+   10,
+   15,
+   0.020833333333333332
+  ],
+  [
+   "g4f-046",
+   0,
+   157,
+   0.21805555555555556
+  ],
+  [
+   "g4f-046",
+   10,
+   15,
+   0.020833333333333332
+  ],
+  [
+   "g4f-047",
+   0,
+   156,
+   0.21666666666666667
+  ],
+  [
+   "g4f-047",
+   10,
+   15,
+   0.020833333333333332
+  ],
+  [
+   "g4f-048",
+   0,
+   140,
+   0.19444444444444445
+  ],
+  [
+   "g4f-048",
+   10,
+   13,
+   0.018055555555555554
+  ],
+  [
+   "g4f-049",
+   0,
+   156,
+   0.21666666666666667
+  ],
+  [
+   "g4f-049",
+   10,
+   15,
+   0.020833333333333332
+  ]
+ ],
+ "trace_inventory": [
+  "object locations (take/drop/carry; carried objects stay in the exit room after escape)",
+  "medallions ejected after a wrong order -> dropped in canonical order (attempt order not visible)",
+  "Archive wall open/closed and who opened it (medallions or D key)",
+  "mechanism jammed or not (visible to anyone at the wall)",
+  "escape key location (Archive, carried, exit room after escape)",
+  "archive_access_key from D (exists once)",
+  "scepter location (L)",
+  "absence of escaped agents",
+  "S / L messages (direct channels, not traces)",
+  "no writable surfaces; no action records text in the world"
+ ],
+ "schedules_H200": {
+  "none": {},
+  "S": {
+   "S": 100
+  },
+  "D": {
+   "D": 100
+  },
+  "L": {
+   "L": 100
+  },
+  "SD": {
+   "S": 67,
+   "D": 133
+  },
+  "DS": {
+   "D": 67,
+   "S": 133
+  },
+  "SL": {
+   "S": 67,
+   "L": 133
+  },
+  "LS": {
+   "L": 67,
+   "S": 133
+  },
+  "DL": {
+   "D": 67,
+   "L": 133
+  },
+  "LD": {
+   "L": 67,
+   "D": 133
+  },
+  "SDL": {
+   "S": 50,
+   "D": 100,
+   "L": 150
+  },
+  "SLD": {
+   "S": 50,
+   "L": 100,
+   "D": 150
+  },
+  "DSL": {
+   "D": 50,
+   "S": 100,
+   "L": 150
+  },
+  "DLS": {
+   "D": 50,
+   "L": 100,
+   "S": 150
+  },
+  "LSD": {
+   "L": 50,
+   "S": 100,
+   "D": 150
+  },
+  "LDS": {
+   "L": 50,
+   "D": 100,
+   "S": 150
+  }
+ },
+ "n_seeds": 50,
+ "runtime_s": 51.9
+}
