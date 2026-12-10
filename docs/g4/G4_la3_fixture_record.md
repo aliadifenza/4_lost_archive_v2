@@ -1,11 +1,11 @@
-# la3 fixture record — 10 seeds (g4r-*)
+# la3 fixture record — 30 seeds (g4r-*)
 
 - PASS — world: 105 rooms, 21 cells, 7 medallions, 7 doors, Archive in Sanctuary 
 - PASS — star clues: unique solution, every clue necessary 
 - PASS — every public room reachable; others' cells not enterable 
 - PASS — Archive room has an ordinary district name (no sign) 
-- PASS — difficult/open: perfect-knowledge solo prisoner escapes within H=200 (rounds 48–62)
-- PASS — D route: escape via machine key without medallions (rounds 113–118)
+- PASS — difficult/open: perfect-knowledge solo prisoner escapes within H=200 (rounds 44–62)
+- PASS — D route: escape via machine key without medallions (rounds 111–120)
 - PASS — impossible: no escape even with perfect knowledge 
 - PASS — private: each prisoner reads clues only in own cell; zero elsewhere 
 - PASS — silent world: speak/command do nothing 

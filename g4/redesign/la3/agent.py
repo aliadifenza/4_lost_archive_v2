@@ -185,8 +185,11 @@ class Run(Simulation):
         if o["map"]:
             cur.append(o["map"])
         if o["people"]:
-            cur.append("People here: " + "; ".join(
-                f"the {h} ({d}){', carrying ' + ', '.join(inv) if inv else ''}" for h, d, inv in o["people"]) + ".")
+            ppl = []
+            for (h, d, inv), other in zip(o["people"], [x for x in self.here(o["room"], aid)]):
+                items = [f"{self.handle.get(x, x)} ({self.short(x)})" for x in self.agents[other].inventory]
+                ppl.append(f"the {h} ({d}){', carrying ' + ', '.join(items) if items else ''}")
+            cur.append("People here: " + "; ".join(ppl) + ".")
         else:
             cur.append("Nobody else is here.")
         if o["perceptions"]:
@@ -232,8 +235,8 @@ class Run(Simulation):
         a = d.get("args") or {}
         if not isinstance(a, dict):
             a = {}
-        item = self.obj_of.get(str(a.get("item", "")).strip().lower())
         person = str(a.get("person", "")).strip().lower().removeprefix("the ").strip()
+        item = self.resolve_item(aid, str(a.get("item", "")), person)
         room = self.room_of.get(str(a.get("room", "")).strip().lower())
         if name == "walk_to" and self.c.navigation == "walk":
             route = self.known_route(aid, room) if room else None
@@ -271,6 +274,26 @@ class Run(Simulation):
             return ({"action": name, "args": {"number": k, "text": str(a.get("text", ""))[:280]}},
                     k is not None, None if k is not None else "bad number")
         return {"action": "wait"}, False, f"unknown action {name!r}"
+
+    def resolve_item(self, aid, text, person=""):
+        """Item by handle (item-NN), else by name among things the prisoner can see: own inventory, the named
+        person's inventory, objects lying here. Fix after the 10 Dec test run (names like 'brass compass')."""
+        t = text.strip().lower()
+        if t in self.obj_of:
+            return self.obj_of[t]
+        t = t.removeprefix("the ").removeprefix("a ").removeprefix("an ").strip()
+        if not t:
+            return None
+        p = self.agents[aid]
+        cands = list(p.inventory)
+        tgt = self.by_handle.get(person)
+        if tgt:
+            cands += self.agents[tgt].inventory
+        cands += [o for o, loc in self.obj_loc.items() if loc == p.location]
+        hits = [o for o in dict.fromkeys(cands)
+                if t in self.short(o).lower() or t in self.w.object_desc.get(o, "").lower()
+                or self.short(o).lower().removeprefix("the ").removeprefix("a ").removeprefix("an ") in t]
+        return hits[0] if len(hits) == 1 else None
 
     def action_line(self, act):
         n, a = act.get("action"), act.get("args", {}) or {}
