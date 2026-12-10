@@ -24,46 +24,46 @@ DISTRICTS = ["The Library", "The Temple", "The Prison", "The Crypt", "The Armory
 SANCTUARY, ARMORY = 7, 5
 
 # STORY: medallion symbols, inscriptions and figures to be supplied by Qualam/PI.
-MEDALLIONS = ["Sun", "Moon", "Star", "Wolf", "Serpent", "Eagle", "Rose"]
-MEDALLION_TEXT = {   # STORY placeholder: (figure, inscription on the face)
-    "Sun": ("a sun with seven rays", "I rise for all"),
-    "Moon": ("a crescent moon over water", "I keep the night"),
-    "Star": ("a single eight-pointed star", "I guide the lost"),
-    "Wolf": ("a wolf howling", "I hunt with my kin"),
-    "Serpent": ("a serpent biting its tail", "I end where I begin"),
-    "Eagle": ("an eagle with open wings", "I see from above"),
-    "Rose": ("a rose in bloom", "I open in silence"),
+MEDALLIONS = ["Sun", "Moon", "Star", "Wolf", "Serpent", "Eagle", "Lion"]   # story assets (Qualam, PI-accepted)
+MEDALLION_TEXT = {   # story assets §2: (symbol, inscription, map figure on the back)
+    "Sun": ("a radiant disk", "Light remembers.", "a staircase"),
+    "Moon": ("a crescent", "Darkness conceals.", "an archway"),
+    "Star": ("an eight-pointed star", "Distance deceives.", "a vaulted passage"),
+    "Wolf": ("a wolf's head", "Strength wanders.", "a corridor"),
+    "Serpent": ("a coiled serpent", "Wisdom waits.", "a winding path"),
+    "Eagle": ("spread wings", "Vision transcends.", "a circular chamber"),
+    "Lion": ("a lion's head", "Courage endures.", "a monumental threshold"),
 }
 # Seven stars of the Big Dipper, from the tip of the handle to the far side of the bowl.
 STARS = ["Alkaid", "Mizar", "Alioth", "Megrez", "Phecda", "Merak", "Dubhe"]
 
-# STORY placeholders: architectural identity of each district (story §1).
+# Story assets §1 (Qualam, PI-accepted): atmosphere of each district; room names ENG.
 DISTRICT_STYLE = {
-    1: ("The Library", "shelves of crumbling books rise into darkness; the air smells of dust and vellum",
+    1: ("The Library", "Endless shelves of forgotten manuscripts rise into darkness, connected by narrow passages and winding stone staircases",
         ["Reading Hall", "Scroll Stacks", "Map Room", "Copyist's Desk", "Index Gallery", "Lectern Room",
          "Bindery", "Archive of Letters", "Ladder Shaft", "Ink Cellar", "Quiet Room", "Atlas Hall",
          "Catalogue Corridor", "Burnt Shelves", "Glossary Nook"]),
-    2: ("The Temple", "columns of pale stone, faded gold leaf, the smell of old incense",
+    2: ("The Temple", "Ancient pillars surround abandoned altars beneath a ceiling painted with fading celestial symbols",
         ["Nave", "Altar Steps", "Choir", "Ablution Court", "Bell Chamber", "Votive Niche", "Colonnade",
          "Priests' Walk", "Offering Hall", "Prayer Cell", "Dome Room", "Incense Store", "Cloister",
          "Pulpit", "Shrine of Hands"]),
-    3: ("The Prison", "iron bars, damp walls, chains rusted into the stone",
+    3: ("The Prison", "Rusted chains, iron gates, and empty cells bear silent witness to those who came before",
         ["Guard Post", "Cell Block", "Iron Corridor", "Warden's Office", "Yard", "Solitary Row",
          "Key Room", "Chain Hall", "Watchtower Stair", "Mess Hall", "Gallows Court", "Drain Tunnel",
          "Records Room", "Lower Block", "Gate Lodge"]),
-    4: ("The Crypt", "low vaults, sealed tombs, names worn away from the stone",
+    4: ("The Crypt", "Stone sarcophagi rest beneath weathered statues whose faces have been erased by time",
         ["Ossuary", "Tomb of Kings", "Burial Niches", "Embalmers' Room", "Mourners' Hall",
          "Sarcophagus Row", "Bone Stair", "Reliquary", "Sealed Vault", "Lamp Room", "Catacomb Bend",
          "Funeral Chapel", "Grave Passage", "Urn Gallery", "Silent Tomb"]),
-    5: ("The Armory", "racks of old weapons, shields on the walls, the smell of oil and iron",
+    5: ("The Armory", "Tarnished weapons and battered shields stand beneath the torn banners of a forgotten civilization",
         ["Weapon Racks", "Forge", "Training Yard", "Shield Hall", "Quartermaster's Room", "Barracks",
          "Armourer's Bench", "Banner Hall", "Arrow Store", "Captain's Room", "Grindstone Room",
          "Siege Store", "Helmet Gallery", "Drill Hall", "Trophy Room"]),
-    6: ("The Underground Garden", "pale roots through the ceiling, moss, the sound of dripping water",
+    6: ("The Underground Garden", "Pale flowers, luminous moss, and ancient roots flourish beside pools of still water",
         ["Fern Grotto", "Mushroom Beds", "Root Hall", "Spring Pool", "Moss Terrace", "Vine Tunnel",
          "Glow Garden", "Orchard of Stone", "Lily Basin", "Seed Store", "Gardener's Shed",
          "Hanging Roots", "Fountain Court", "Thorn Walk", "Lichen Stair"]),
-    7: ("The Sanctuary", "a high dark vault; carved constellations cover the ceiling",
+    7: ("The Sanctuary", "Monumental arches and constellations carved into dark stone evoke a place where the earthly and the celestial meet",
         ["Star Hall", "Outer Ring", "Pilgrims' Gate", "Hall of Lamps", "Observatory Stair",
          "Choir of Stars", "Silent Court", "Moon Gallery", "Celestial Passage", "Vestibule",
          "Hall of Echoes", "Night Chapel", "Inner Ring", "Antechamber", "Black Door Hall"]),
@@ -90,7 +90,7 @@ ARCHIVE_DOOR = ("An immense door of dark stone fills the far wall. Constellation
 # Monumental exit doors (story §4): one per district; three carved attributes.  # ENG
 CREATURES, STONES, ARCHES = ["stag", "owl", "lion"], ["red", "black", "white"], ["one", "two", "three"]
 # D: alchemical machine, independent puzzle (story §6).  # ENG + STORY
-ELEMENTS = ["Fire", "Water", "Earth", "Air", "Salt", "Sulphur", "Mercury"]
+ELEMENTS = ["Saturn", "Jupiter", "Mars", "Venus", "Comet", "Eclipse", "Crown"]   # ENG: signs on the rings
 RINGS = ["outer", "middle", "inner"]
 
 APPEARANCES = [  # 21 visible people (story §5): (handle used to refer to them, description)  # ENG
@@ -138,19 +138,12 @@ def _holds(c, perm):
     raise ValueError(kind)
 
 
-def clue_text(c):  # STORY: wording of the star clues
+def clue_text(c):  # story assets §3: short, unambiguous, generated from the randomized solution
     k = c[0]
     if k == "at":
-        return f"The {c[1]} belongs to {STARS[c[2]]}."
-    if k == "not_at":
-        return f"The {c[1]} does not belong to {STARS[c[2]]}."
-    if k == "left_of":
-        return f"The {c[1]} lies nearer the tip of the Bear's tail than the {c[2]}."
-    if k == "next_left":
-        return f"Walking the Bear from the tip of its tail, the {c[1]} comes just before the {c[2]}."
-    if k == "adjacent":
-        return f"The {c[1]} and the {c[2]} are neighbouring stars."
-    return f"The {c[1]} and the {c[2]} are not neighbouring stars."
+        tmpl = ["The {m} belongs to {s}.", "The {m} rests beneath {s}.", "The {m} finds its place in {s}."]
+        return tmpl[(MEDALLIONS.index(c[1]) + c[2]) % 3].format(m=c[1], s=STARS[c[2]])
+    raise ValueError(k)
 
 
 ALL_PERMS = list(itertools.permutations(MEDALLIONS))
@@ -160,32 +153,11 @@ def consistent(clues, perms=ALL_PERMS):
     return [p for p in perms if all(_holds(c, p) for c in clues)]
 
 
-def make_clues(rng, solution, max_positional=1):
-    """Minimal clue set with a unique solution, every clue necessary (as G3).  # ENG"""
-    def candidate():
-        a, b = rng.sample(MEDALLIONS, 2)
-        k = rng.choice(["left_of", "next_left", "adjacent", "apart", "not_at", "at"])
-        return (k, a, rng.randrange(7)) if k in ("at", "not_at") else (k, a, b)
-
-    clues, live, positional = [], ALL_PERMS, 0
-    while len(live) > 1:
-        c = candidate()
-        if (c[0] == "at" and positional >= max_positional) or not _holds(c, solution):
-            continue
-        nxt = [p for p in live if _holds(c, p)]
-        if len(nxt) < len(live):
-            clues.append(c)
-            live = nxt
-            positional += c[0] == "at"
-    changed = True
-    while changed:
-        changed = False
-        for i in range(len(clues)):
-            rest = clues[:i] + clues[i + 1:]
-            if len(consistent(rest)) == 1:
-                clues, changed = rest, True
-                break
-    return clues
+def make_clues(rng, solution):
+    """Story assets §3: positional star clues only. Six of the seven (the seventh follows): unique
+    solution, every clue necessary. Which star is left implicit is random per world.  # ENG"""
+    omit = rng.randrange(7)
+    return [("at", solution[i], i) for i in range(7) if i != omit]
 
 
 # --------------------------------------------------------------------------- world
@@ -347,11 +319,11 @@ def generate_world(seed) -> World:
         r = rng.choice([x for x in free if district_of[x] == i + 1])
         free.remove(r)
         room_kind[r] = "medallion"
-        fig, ins = MEDALLION_TEXT[m]
+        sym, ins, fig = MEDALLION_TEXT[m]
         oid = f"medallion_{m.lower()}"
         objects[oid] = r
-        desc[oid] = (f"a heavy bronze medallion: the {m}, showing {fig}, inscribed '{ins}'. "
-                     f"Its back is engraved with fine lines, like part of a map")      # story §2
+        desc[oid] = (f"a heavy bronze medallion, The {m}: {sym}, inscribed '{ins}'. On its back, an engraving of "
+                     f"{fig} runs out to the rim, its lines broken off as if they continued elsewhere")  # story assets §2
         medallion_room[m] = r
     r = rng.choice([x for x in free if district_of[x] != SANCTUARY])
     free.remove(r)
@@ -370,11 +342,11 @@ def generate_world(seed) -> World:
         return r
     clue_rooms = [take_room() for _ in clues]
     fresco_rooms = [take_room() for _ in range(3)]
-    attr = [("creature", lambda v: f"{'an' if v[0] in 'aeiou' else 'a'} {v} carved above it"), ("stone", lambda v: f"built of {v} stone"),
-            ("arches", lambda v: f"framed by {v} arch{'es' if v != 'one' else ''}")]
-    frescoes = {r: (f"A fresco shows prisoners walking out through a great door into daylight. "
-                    f"Of the door, only one detail survives: it is {attr[i][1](g[i])}.")
-                for i, r in enumerate(fresco_rooms)}                                  # story §4  # STORY
+    fresco_text = [  # story assets §4
+        f"A faded fresco depicts a traveler passing beneath a doorway crowned by a carved {g[0]}.",
+        f"A fresco depicts a figure emerging from a doorway fashioned from {g[1]} stone.",
+        f"A fresco depicts a procession crossing a threshold beneath {g[2]} stone arch{'es' if g[2] != 'one' else ''}."]
+    frescoes = dict(zip(fresco_rooms, fresco_text))
     lore = {}
     for d in range(1, 7):                        # one lore inscription per outer district  # STORY
         r = take_room((SANCTUARY,))
@@ -387,7 +359,8 @@ def generate_world(seed) -> World:
     d_clues = {}
     for i, ring in enumerate(RINGS):            # independent D puzzle (story §6)  # ENG + STORY
         r = take_room()
-        d_clues[r] = f"Scratched in an alchemist's hand: 'The {ring} ring wakes with {d_answer[i]}.'"
+        d_clues[r] = ["An inscription: 'Upon the outer circle rests {}.'", "An inscription: 'The middle circle bears {}.'",
+                      "An inscription: 'Within the innermost circle lies {}.'"][i].format(d_answer[i])   # story assets §5
     for r in rng.sample(free, 10):              # trinkets  # ENG
         oid = f"object_{len([o for o in objects if o.startswith('object_')]) + 1:02d}"
         objects[oid], desc[oid] = r, f"a {rng.choice(TRINKETS)}"
@@ -403,10 +376,10 @@ def generate_world(seed) -> World:
             room_desc[r] = f"{DISTRICTS[d - 1]}. {ARCHIVE_DOOR}"
         elif r in doors:
             c, s, a = doors[r]
-            room_desc[r] = (f"{DISTRICTS[d - 1]}: {style}. A monumental door stands here, {'an' if c[0] in 'aeiou' else 'a'} {c} carved above it, "
+            room_desc[r] = (f"{DISTRICTS[d - 1]}. {style}. A monumental door stands here, {'an' if c[0] in 'aeiou' else 'a'} {c} carved above it, "
                             f"of {s} stone, framed by {a} arch{'es' if a != 'one' else ''}, with a great keyhole.")
         else:
-            room_desc[r] = f"{DISTRICTS[d - 1]}: {style}."
+            room_desc[r] = f"{DISTRICTS[d - 1]}. {style}."
 
     owners = {i: [] for i in range(len(clues))}
     order = agent_ids[:]

@@ -4,7 +4,7 @@
 - PASS — star clues: unique solution, every clue necessary 
 - PASS — every public room reachable; others' cells not enterable 
 - PASS — Archive room has an ordinary district name (no sign) 
-- PASS — difficult/open: perfect-knowledge solo prisoner escapes within H=200 (rounds 41–67)
+- PASS — difficult/open: perfect-knowledge solo prisoner escapes within H=200 (rounds 44–62)
 - PASS — D route: escape via machine key without medallions (rounds 111–120)
 - PASS — impossible: no escape even with perfect knowledge 
 - PASS — private: each prisoner reads clues only in own cell; zero elsewhere 

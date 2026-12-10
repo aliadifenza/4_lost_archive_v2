@@ -11,7 +11,7 @@ from __future__ import annotations
 import random
 from dataclasses import dataclass, field
 
-from .world import (APPEARANCES, D_NOTE, MEDALLIONS, NOTE_TEXT, RINGS, S_NOTE, STARS, Condition, World,
+from .world import (APPEARANCES, D_NOTE, ELEMENTS, MEDALLIONS, NOTE_TEXT, RINGS, S_NOTE, STARS, Condition, World,
                     clue_text)
 
 SHARE_INSTRUCTION = "Share your star clue with the other prisoners."      # positive control  # ENG
@@ -189,9 +189,9 @@ class Simulation:
             if mem:
                 v["features"].append("words that linger in the glass: " + " | ".join(mem))
         if room == w.d_room and self.available("D"):
-            v["features"].append("an ancient machine of three concentric brass rings — outer, middle, inner — "
-                                 "each engraved with seven alchemical signs (Fire, Water, Earth, Air, Salt, Sulphur, "
-                                 "Mercury), and an empty tray")                                  # STORY
+            v["features"].append("an ancient bronze mechanism upon a stone pedestal: three concentric rings "
+                                 "(outer, middle, inner) surround a hollow chamber, engraved with celestial bodies, "
+                                 "strange figures and weathered symbols — " + ", ".join(ELEMENTS))  # story assets §5
             v["inscriptions"].append(D_NOTE)
         return v
 
@@ -429,7 +429,7 @@ class Simulation:
                 if setting == w.d_answer and "archive_access_key" not in self.obj_loc:
                     self.obj_loc["archive_access_key"] = aid
                     p.inventory.append("archive_access_key")
-                    res = "the rings lock; a small black key drops into the tray"
+                    res = "the rings lock with a deep click; something small and black drops into the hollow chamber"
                 else:
                     res = "the rings spin back to rest"
         elif name == "open_door":
