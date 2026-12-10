@@ -563,3 +563,8 @@ Run by PI 17:02–17:53. **Modal** (seeds g4-c1, g4-c2 × step/walk, full 200 ro
 
 ### 2026-12-10 18:00 — PI decision: no top-up
 No additional spend. Budget = remaining Modal credits (~USD 98, ~40 worlds after pilot + reserve) + Adaption free credits (rate-limited 50 req/min, ~0.7 worlds/h, ~20 worlds Fri 00:30–Sat 06:00). Total ~60 worlds. Full matrix (~220) not affordable → confirmatory scope must be chosen by PI (pending). Snatch rule: PI "ok" (current rule kept unless PI says otherwise).
+
+### 2026-12-10 18:13 — Adaption throughput leads tested
+- Lead 1 (dataset adapt jobs as batch inference): rejected by docs — recipe pipeline rewrites rows, no model/temperature control [MED].
+- Lead 2 (Chat Completions separate limit): rejected by test — Responses and Chat share ONE 50 req/min counter (remaining 49→48 across endpoints; after 50 chat calls, 20/20 Responses calls got 429) [HIGH]. Cost ≈ USD 0.01 of Adaption credits.
+- Remaining routes: Adaption limit increase (support email 09:30, no reply), Qualam search (asked by PI, due 19:00).
