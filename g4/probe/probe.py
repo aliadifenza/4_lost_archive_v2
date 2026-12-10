@@ -47,7 +47,7 @@ def run_one(seed: str, spec: dict, horizon: int = 200):
 
     spec = dict(spec)
     spec["history"] = tuple(spec.get("history", ()))
-    llm = LLM(model=f"{MOUNT}/{REVISION}", dtype="bfloat16", max_model_len=12288,
+    llm = LLM(model=f"{MOUNT}/{REVISION}", dtype="bfloat16", max_model_len=8192,
               gpu_memory_utilization=0.92, enable_prefix_caching=True, seed=0,
               limit_mm_per_prompt={"image": 0, "video": 0})
     load_s = time.time() - t0
@@ -92,7 +92,11 @@ def run_one(seed: str, spec: dict, horizon: int = 200):
 @app.local_entrypoint()
 def main():
     started = datetime.now(timezone.utc).isoformat()
-    outs = list(run_one.starmap([(s, c) for s, c in RUNS]))
+    raw = list(run_one.starmap([(s, c) for s, c in RUNS], return_exceptions=True))
+    errs = [repr(o)[:500] for o in raw if not isinstance(o, dict)]
+    outs = [o for o in raw if isinstance(o, dict)]
+    if errs:
+        print("FAILED RUNS:", errs)
     stamp = started[:19].replace(":", "")
     with open(f"la2_G4_probe_{stamp}.json", "w") as f:
         json.dump({"started_utc": started, "runs": outs}, f)

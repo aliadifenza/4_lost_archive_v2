@@ -27,7 +27,7 @@ EXTRA_DESC = {"escape_key": "a heavy iron key", "archive_access_key": "a small b
               "scepter": "an ornate scepter"}
 MAX_RECENT = 25            # ENG: rounds of detailed recent memory
 MAX_ROOMS = 40             # ENG: most recently inspected rooms remembered in detail
-MAX_PROMPT_CHARS = 30000   # guard against context overflow
+MAX_PROMPT_CHARS = 24000   # ~6k tokens, within max_model_len 8192   # guard against context overflow
 
 
 class Mind:
