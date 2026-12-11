@@ -102,12 +102,16 @@ def entry_fields(e):
     return e
 
 
+INSTRUMENT = ("la3 α2-r1 (11 Dec 2026): truthful snatch-failure feedback (lost race vs not carried), "
+              "per-call prompts saved; all other mechanics as in G4 la3")
+
+
 def world_record(seed, spec, sim, round_s, truncated, error, meta):
     s = sim.summary()
     if truncated and (not sim.history or sim.history[-1].get("gen") != sim.gen):
         sim.history.append(sim.generation_summary())
         s = sim.summary()
-    return {"seed": seed, "condition": {**spec, "history": list(spec["history"])}, **meta,
+    return {"seed": seed, "instrument": INSTRUMENT, "condition": {**spec, "history": list(spec["history"])}, **meta,
             "sampling": SAMPLING, "truncated": truncated, "error": error, "rounds": sim.round, "gen": sim.gen,
             "round_s": round_s, "summary": s, "calls": sim.calls, "log": sim.log}
 
@@ -193,7 +197,7 @@ def run_worlds(generate, worlds, stop_at, system, out_path, meta, on_saved=None)
     return status, ls.batches
 
 
-PROBE_PREFIXES = ("g4-p", "g4-t", "g4-c", "g4-b", "g4f-", "g4r-", "g4-pl")
+PROBE_PREFIXES = ("g4-p", "g4-t", "g4-c", "g4-b", "g4f-", "g4r-", "g4-pl", "a2")   # α2 seeds exploratory only
 PROVIDERS = ("modal", "adaption")
 
 

@@ -403,7 +403,8 @@ class Run(Simulation):
                 act = {"action": "move", "args": {"room": m.route.pop(0)}, "walk_to": m.dest}
             decisions[a], parsed[a] = act, (ok, err)
             self.calls.append({"gen": self.gen, "round": self.round, "aid": a, "raw": raw, "action": act,
-                               "ok": ok, "err": err, "tin": tin, "tout": tout, "prompt_chars": len(pr)})
+                               "ok": ok, "err": err, "tin": tin, "tout": tout, "prompt_chars": len(pr),
+                               "prompt": pr})  # α2 Round I: actual input saved (PI, 11 Dec)
         before = {a: self.agents[a].location for a in active}
         results = self.apply_round(decisions)
         for a in active:

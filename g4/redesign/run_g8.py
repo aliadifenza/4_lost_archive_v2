@@ -25,7 +25,7 @@ REVISION = "842da3794eaa0b77d5f08bae87a17459d91ff475"
 VLLM = "vllm==0.35.0"
 H200_USD_S = 0.001386
 PER_GPU = 8
-STOP_MIN = 100                 # pilot: 8 worlds x 200 rounds expected ~70-95 min [MED]
+STOP_MIN = 150                 # α2 Round I (PI 11 Dec): 8 worlds x 200 rounds ≈ 140 min measured-based [MED]
 TIMEOUT_S = (STOP_MIN + 5) * 60
 MAX_GPUS = 12                  # Modal H200 concurrency not verified; extra shards queue
 MOUNT = "/weights"

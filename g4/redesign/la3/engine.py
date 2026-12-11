@@ -231,6 +231,7 @@ class Simulation:
                 if self.agents[tgt].location == self.agents[a].location:
                     guarded.add(tgt)
         self.room_events = {}
+        self.taken_this_round = {}       # object -> (from, by): truthful snatch feedback (PI α2 Round I, 11 Dec)
         order = active[:]
         self.rng.shuffle(order)
         results = {}
@@ -331,8 +332,15 @@ class Simulation:
                 res = f"you give {self.short(o)} to the {self.agents[t].handle}"
         elif name == "snatch":
             o, t = args.get("object"), person()
-            if t is None or o not in self.agents[t].inventory:
-                res = "you cannot take that from anyone here"
+            if t is None:
+                res = "that person is not within reach here"
+            elif o not in self.agents[t].inventory:
+                lost = getattr(self, "taken_this_round", {}).get(o)
+                if lost and lost[0] == t:   # α2 Round I: lost race, said truthfully (was "you cannot take that from anyone here")
+                    res = (f"too late: the {self.agents[lost[1]].handle} snatched {self.short(o)} from the "
+                           f"{self.agents[t].handle} just before you")
+                else:
+                    res = f"the {self.agents[t].handle} is not carrying that"
             elif t in guarded:
                 self.perceive(room, f"the {who} tried to snatch {self.short(o)} from the {self.agents[t].handle}, who held on", aid)
                 res = f"the {self.agents[t].handle} holds on to it"
@@ -343,6 +351,8 @@ class Simulation:
                 self.obj_loc[o] = aid
                 self.perceive(room, f"the {who} snatched {self.short(o)} from the {self.agents[t].handle}", aid)
                 self.ev(kind="snatch", aid=aid, to=t, object=o, ok=True)
+                if hasattr(self, "taken_this_round"):
+                    self.taken_this_round[o] = (t, aid)
                 res = f"you snatch {self.short(o)} from the {self.agents[t].handle}"
         elif name == "attack":
             t = person()
