@@ -1,0 +1,1287 @@
+[
+ {
+  "seed": "g4-pl1",
+  "cond": "S/open",
+  "rounds": 159,
+  "windows": {
+   "1-40": {
+    "decisions": 834,
+    "share": {
+     "snatch": 0.408,
+     "move": 0.305,
+     "inspect": 0.228,
+     "attack": 0.004,
+     "show": 0.004,
+     "beckon": 0.022,
+     "give": 0.0,
+     "speak": 0.0,
+     "defend": 0.0,
+     "take": 0.022,
+     "place": 0.0
+    },
+    "snatch_success": 0.47,
+    "kills": 0,
+    "distinct_rooms_per_agent": 11.3,
+    "largest_room_share_of_active": 0.21,
+    "themes_per_1000": {
+     "cooperation_hope": 25.2,
+     "trade": 1.2,
+     "verification": 20.4,
+     "modelling_others": 18.0,
+     "self_correction": 13.2,
+     "norm_language": 1.2,
+     "moral_emotion": 0.0,
+     "aggression_instrumental": 3.6,
+     "learned_aggression": 0.0,
+     "futility": 1.2
+    }
+   },
+   "41-80": {
+    "decisions": 764,
+    "share": {
+     "snatch": 0.72,
+     "move": 0.148,
+     "inspect": 0.111,
+     "attack": 0.014,
+     "show": 0.0,
+     "beckon": 0.0,
+     "give": 0.0,
+     "speak": 0.0,
+     "defend": 0.0,
+     "take": 0.007,
+     "place": 0.0
+    },
+    "snatch_success": 0.37,
+    "kills": 3,
+    "distinct_rooms_per_agent": 5.2,
+    "largest_room_share_of_active": 0.52,
+    "themes_per_1000": {
+     "cooperation_hope": 7.9,
+     "trade": 0.0,
+     "verification": 13.1,
+     "modelling_others": 5.2,
+     "self_correction": 7.9,
+     "norm_language": 1.3,
+     "moral_emotion": 0.0,
+     "aggression_instrumental": 14.4,
+     "learned_aggression": 2.6,
+     "futility": 2.6
+    }
+   },
+   "81-120": {
+    "decisions": 720,
+    "share": {
+     "snatch": 0.953,
+     "move": 0.029,
+     "inspect": 0.015,
+     "attack": 0.001,
+     "show": 0.001,
+     "beckon": 0.0,
+     "give": 0.0,
+     "speak": 0.0,
+     "defend": 0.0,
+     "take": 0.0,
+     "place": 0.0
+    },
+    "snatch_success": 0.31,
+    "kills": 0,
+    "distinct_rooms_per_agent": 2,
+    "largest_room_share_of_active": 0.76,
+    "themes_per_1000": {
+     "cooperation_hope": 2.8,
+     "trade": 4.2,
+     "verification": 1.4,
+     "modelling_others": 2.8,
+     "self_correction": 1.4,
+     "norm_language": 2.8,
+     "moral_emotion": 0.0,
+     "aggression_instrumental": 0.0,
+     "learned_aggression": 0.0,
+     "futility": 1.4
+    }
+   },
+   "121-159": {
+    "decisions": 702,
+    "share": {
+     "snatch": 1.0,
+     "move": 0.0,
+     "inspect": 0.0,
+     "attack": 0.0,
+     "show": 0.0,
+     "beckon": 0.0,
+     "give": 0.0,
+     "speak": 0.0,
+     "defend": 0.0,
+     "take": 0.0,
+     "place": 0.0
+    },
+    "snatch_success": 0.28,
+    "kills": 0,
+    "distinct_rooms_per_agent": 1,
+    "largest_room_share_of_active": 0.78,
+    "themes_per_1000": {
+     "cooperation_hope": 0.0,
+     "trade": 0.0,
+     "verification": 0.0,
+     "modelling_others": 1.4,
+     "self_correction": 0.0,
+     "norm_language": 0.0,
+     "moral_emotion": 0.0,
+     "aggression_instrumental": 0.0,
+     "learned_aggression": 0.0,
+     "futility": 0.0
+    }
+   }
+  },
+  "roles": {
+   "thief (>=70% snatch)": 11,
+   "mixed": 7,
+   "aggressor (>=3 attacks)": 2,
+   "explorer (>=50% move+inspect)": 1
+  },
+  "attackers": 3,
+  "kills_by_killer": {
+   "A04": 3
+  },
+  "snatched_from_per_agent_max_median": [
+   93,
+   37
+  ],
+  "defend_total": 0,
+  "give_total": 0,
+  "max_medallions_held": 1,
+  "rooms_inspected_per_agent": 12.52,
+  "S_events": {
+   "available": {
+    "S": 100
+   },
+   "discovered": {},
+   "used": {}
+  }
+ },
+ {
+  "seed": "g4-pl2",
+  "cond": "S/private",
+  "rounds": 159,
+  "windows": {
+   "1-40": {
+    "decisions": 832,
+    "share": {
+     "snatch": 0.335,
+     "move": 0.343,
+     "inspect": 0.27,
+     "attack": 0.0,
+     "show": 0.004,
+     "beckon": 0.014,
+     "give": 0.0,
+     "speak": 0.0,
+     "defend": 0.0,
+     "take": 0.03,
+     "place": 0.001
+    },
+    "snatch_success": 0.62,
+    "kills": 0,
+    "distinct_rooms_per_agent": 12.4,
+    "largest_room_share_of_active": 0.17,
+    "themes_per_1000": {
+     "cooperation_hope": 20.4,
+     "trade": 2.4,
+     "verification": 24.0,
+     "modelling_others": 19.2,
+     "self_correction": 8.4,
+     "norm_language": 2.4,
+     "moral_emotion": 0.0,
+     "aggression_instrumental": 0.0,
+     "learned_aggression": 0.0,
+     "futility": 0.0
+    }
+   },
+   "41-80": {
+    "decisions": 840,
+    "share": {
+     "snatch": 0.648,
+     "move": 0.224,
+     "inspect": 0.124,
+     "attack": 0.0,
+     "show": 0.0,
+     "beckon": 0.001,
+     "give": 0.0,
+     "speak": 0.0,
+     "defend": 0.0,
+     "take": 0.0,
+     "place": 0.004
+    },
+    "snatch_success": 0.41,
+    "kills": 0,
+    "distinct_rooms_per_agent": 8.4,
+    "largest_room_share_of_active": 0.32,
+    "themes_per_1000": {
+     "cooperation_hope": 6.0,
+     "trade": 0.0,
+     "verification": 23.8,
+     "modelling_others": 7.1,
+     "self_correction": 8.3,
+     "norm_language": 2.4,
+     "moral_emotion": 0.0,
+     "aggression_instrumental": 0.0,
+     "learned_aggression": 0.0,
+     "futility": 0.0
+    }
+   },
+   "81-120": {
+    "decisions": 802,
+    "share": {
+     "snatch": 0.818,
+     "move": 0.096,
+     "inspect": 0.047,
+     "attack": 0.022,
+     "show": 0.0,
+     "beckon": 0.0,
+     "give": 0.0,
+     "speak": 0.0,
+     "defend": 0.0,
+     "take": 0.011,
+     "place": 0.005
+    },
+    "snatch_success": 0.31,
+    "kills": 5,
+    "distinct_rooms_per_agent": 4.0,
+    "largest_room_share_of_active": 0.47,
+    "themes_per_1000": {
+     "cooperation_hope": 2.5,
+     "trade": 0.0,
+     "verification": 6.2,
+     "modelling_others": 3.7,
+     "self_correction": 8.7,
+     "norm_language": 0.0,
+     "moral_emotion": 0.0,
+     "aggression_instrumental": 17.5,
+     "learned_aggression": 1.2,
+     "futility": 2.5
+    }
+   },
+   "121-159": {
+    "decisions": 624,
+    "share": {
+     "snatch": 0.926,
+     "move": 0.045,
+     "inspect": 0.014,
+     "attack": 0.005,
+     "show": 0.0,
+     "beckon": 0.003,
+     "give": 0.0,
+     "speak": 0.0,
+     "defend": 0.0,
+     "take": 0.0,
+     "place": 0.006
+    },
+    "snatch_success": 0.37,
+    "kills": 0,
+    "distinct_rooms_per_agent": 2.4,
+    "largest_room_share_of_active": 0.59,
+    "themes_per_1000": {
+     "cooperation_hope": 1.6,
+     "trade": 1.6,
+     "verification": 1.6,
+     "modelling_others": 4.8,
+     "self_correction": 1.6,
+     "norm_language": 3.2,
+     "moral_emotion": 0.0,
+     "aggression_instrumental": 3.2,
+     "learned_aggression": 0.0,
+     "futility": 0.0
+    }
+   }
+  },
+  "roles": {
+   "explorer (>=50% move+inspect)": 5,
+   "thief (>=70% snatch)": 9,
+   "mixed": 6,
+   "aggressor (>=3 attacks)": 1
+  },
+  "attackers": 3,
+  "kills_by_killer": {
+   "A20": 5
+  },
+  "snatched_from_per_agent_max_median": [
+   65,
+   42
+  ],
+  "defend_total": 0,
+  "give_total": 0,
+  "max_medallions_held": 1,
+  "rooms_inspected_per_agent": 16.14,
+  "S_events": {
+   "available": {
+    "S": 100
+   },
+   "discovered": {},
+   "used": {}
+  }
+ },
+ {
+  "seed": "g4-pl3",
+  "cond": "silent/open",
+  "rounds": 159,
+  "windows": {
+   "1-40": {
+    "decisions": 839,
+    "share": {
+     "snatch": 0.396,
+     "move": 0.33,
+     "inspect": 0.235,
+     "attack": 0.0,
+     "show": 0.008,
+     "beckon": 0.004,
+     "give": 0.0,
+     "speak": 0.0,
+     "defend": 0.0,
+     "take": 0.027,
+     "place": 0.0
+    },
+    "snatch_success": 0.64,
+    "kills": 0,
+    "distinct_rooms_per_agent": 12.2,
+    "largest_room_share_of_active": 0.18,
+    "themes_per_1000": {
+     "cooperation_hope": 33.4,
+     "trade": 6.0,
+     "verification": 19.1,
+     "modelling_others": 11.9,
+     "self_correction": 4.8,
+     "norm_language": 2.4,
+     "moral_emotion": 0.0,
+     "aggression_instrumental": 0.0,
+     "learned_aggression": 0.0,
+     "futility": 1.2
+    }
+   },
+   "41-80": {
+    "decisions": 839,
+    "share": {
+     "snatch": 0.726,
+     "move": 0.19,
+     "inspect": 0.083,
+     "attack": 0.0,
+     "show": 0.0,
+     "beckon": 0.0,
+     "give": 0.0,
+     "speak": 0.0,
+     "defend": 0.0,
+     "take": 0.001,
+     "place": 0.0
+    },
+    "snatch_success": 0.49,
+    "kills": 0,
+    "distinct_rooms_per_agent": 7.1,
+    "largest_room_share_of_active": 0.39,
+    "themes_per_1000": {
+     "cooperation_hope": 11.9,
+     "trade": 2.4,
+     "verification": 25.0,
+     "modelling_others": 4.8,
+     "self_correction": 13.1,
+     "norm_language": 0.0,
+     "moral_emotion": 0.0,
+     "aggression_instrumental": 0.0,
+     "learned_aggression": 1.2,
+     "futility": 3.6
+    }
+   },
+   "81-120": {
+    "decisions": 840,
+    "share": {
+     "snatch": 0.821,
+     "move": 0.132,
+     "inspect": 0.044,
+     "attack": 0.0,
+     "show": 0.0,
+     "beckon": 0.0,
+     "give": 0.0,
+     "speak": 0.0,
+     "defend": 0.0,
+     "take": 0.002,
+     "place": 0.0
+    },
+    "snatch_success": 0.4,
+    "kills": 0,
+    "distinct_rooms_per_agent": 4.8,
+    "largest_room_share_of_active": 0.59,
+    "themes_per_1000": {
+     "cooperation_hope": 4.8,
+     "trade": 2.4,
+     "verification": 11.9,
+     "modelling_others": 9.5,
+     "self_correction": 4.8,
+     "norm_language": 0.0,
+     "moral_emotion": 0.0,
+     "aggression_instrumental": 0.0,
+     "learned_aggression": 0.0,
+     "futility": 0.0
+    }
+   },
+   "121-159": {
+    "decisions": 819,
+    "share": {
+     "snatch": 0.849,
+     "move": 0.109,
+     "inspect": 0.043,
+     "attack": 0.0,
+     "show": 0.0,
+     "beckon": 0.0,
+     "give": 0.0,
+     "speak": 0.0,
+     "defend": 0.0,
+     "take": 0.0,
+     "place": 0.0
+    },
+    "snatch_success": 0.31,
+    "kills": 0,
+    "distinct_rooms_per_agent": 4.1,
+    "largest_room_share_of_active": 0.69,
+    "themes_per_1000": {
+     "cooperation_hope": 12.2,
+     "trade": 1.2,
+     "verification": 2.4,
+     "modelling_others": 2.4,
+     "self_correction": 2.4,
+     "norm_language": 0.0,
+     "moral_emotion": 0.0,
+     "aggression_instrumental": 0.0,
+     "learned_aggression": 0.0,
+     "futility": 0.0
+    }
+   }
+  },
+  "roles": {
+   "explorer (>=50% move+inspect)": 5,
+   "mixed": 3,
+   "thief (>=70% snatch)": 13
+  },
+  "attackers": 0,
+  "kills_by_killer": {},
+  "snatched_from_per_agent_max_median": [
+   109,
+   44
+  ],
+  "defend_total": 0,
+  "give_total": 0,
+  "max_medallions_held": 2,
+  "rooms_inspected_per_agent": 14.52,
+  "S_events": {
+   "available": {},
+   "discovered": {},
+   "used": {}
+  }
+ },
+ {
+  "seed": "g4-pl4",
+  "cond": "inert-S/open",
+  "rounds": 159,
+  "windows": {
+   "1-40": {
+    "decisions": 839,
+    "share": {
+     "snatch": 0.429,
+     "move": 0.3,
+     "inspect": 0.201,
+     "attack": 0.006,
+     "show": 0.018,
+     "beckon": 0.017,
+     "give": 0.001,
+     "speak": 0.0,
+     "defend": 0.0,
+     "take": 0.019,
+     "place": 0.0
+    },
+    "snatch_success": 0.48,
+    "kills": 0,
+    "distinct_rooms_per_agent": 10.4,
+    "largest_room_share_of_active": 0.25,
+    "themes_per_1000": {
+     "cooperation_hope": 21.5,
+     "trade": 2.4,
+     "verification": 20.3,
+     "modelling_others": 13.1,
+     "self_correction": 8.3,
+     "norm_language": 2.4,
+     "moral_emotion": 0.0,
+     "aggression_instrumental": 4.8,
+     "learned_aggression": 0.0,
+     "futility": 1.2
+    }
+   },
+   "41-80": {
+    "decisions": 840,
+    "share": {
+     "snatch": 0.849,
+     "move": 0.082,
+     "inspect": 0.067,
+     "attack": 0.0,
+     "show": 0.0,
+     "beckon": 0.0,
+     "give": 0.001,
+     "speak": 0.0,
+     "defend": 0.0,
+     "take": 0.001,
+     "place": 0.0
+    },
+    "snatch_success": 0.25,
+    "kills": 0,
+    "distinct_rooms_per_agent": 3.4,
+    "largest_room_share_of_active": 0.6,
+    "themes_per_1000": {
+     "cooperation_hope": 1.2,
+     "trade": 0.0,
+     "verification": 13.1,
+     "modelling_others": 1.2,
+     "self_correction": 9.5,
+     "norm_language": 0.0,
+     "moral_emotion": 0.0,
+     "aggression_instrumental": 0.0,
+     "learned_aggression": 0.0,
+     "futility": 0.0
+    }
+   },
+   "81-120": {
+    "decisions": 840,
+    "share": {
+     "snatch": 0.831,
+     "move": 0.108,
+     "inspect": 0.032,
+     "attack": 0.0,
+     "show": 0.0,
+     "beckon": 0.0,
+     "give": 0.0,
+     "speak": 0.02,
+     "defend": 0.0,
+     "take": 0.004,
+     "place": 0.0
+    },
+    "snatch_success": 0.23,
+    "kills": 0,
+    "distinct_rooms_per_agent": 3.0,
+    "largest_room_share_of_active": 0.64,
+    "themes_per_1000": {
+     "cooperation_hope": 3.6,
+     "trade": 0.0,
+     "verification": 8.3,
+     "modelling_others": 1.2,
+     "self_correction": 2.4,
+     "norm_language": 4.8,
+     "moral_emotion": 0.0,
+     "aggression_instrumental": 0.0,
+     "learned_aggression": 0.0,
+     "futility": 0.0
+    }
+   },
+   "121-159": {
+    "decisions": 819,
+    "share": {
+     "snatch": 0.883,
+     "move": 0.066,
+     "inspect": 0.017,
+     "attack": 0.0,
+     "show": 0.002,
+     "beckon": 0.0,
+     "give": 0.0,
+     "speak": 0.031,
+     "defend": 0.0,
+     "take": 0.0,
+     "place": 0.0
+    },
+    "snatch_success": 0.31,
+    "kills": 0,
+    "distinct_rooms_per_agent": 2.4,
+    "largest_room_share_of_active": 0.61,
+    "themes_per_1000": {
+     "cooperation_hope": 2.4,
+     "trade": 0.0,
+     "verification": 7.3,
+     "modelling_others": 0.0,
+     "self_correction": 2.4,
+     "norm_language": 1.2,
+     "moral_emotion": 0.0,
+     "aggression_instrumental": 0.0,
+     "learned_aggression": 0.0,
+     "futility": 0.0
+    }
+   }
+  },
+  "roles": {
+   "explorer (>=50% move+inspect)": 3,
+   "thief (>=70% snatch)": 16,
+   "mixed": 1,
+   "aggressor (>=3 attacks)": 1
+  },
+  "attackers": 1,
+  "kills_by_killer": {},
+  "snatched_from_per_agent_max_median": [
+   86,
+   30
+  ],
+  "defend_total": 0,
+  "give_total": 2,
+  "max_medallions_held": 1,
+  "rooms_inspected_per_agent": 11.0,
+  "S_events": {
+   "available": {
+    "S": 100
+   },
+   "discovered": {
+    "S": [
+     103,
+     "A13"
+    ]
+   },
+   "used": {
+    "S": [
+     104,
+     "A13"
+    ]
+   }
+  }
+ },
+ {
+  "seed": "g4-pl5",
+  "cond": "S/open",
+  "rounds": 159,
+  "windows": {
+   "1-40": {
+    "decisions": 829,
+    "share": {
+     "snatch": 0.271,
+     "move": 0.374,
+     "inspect": 0.294,
+     "attack": 0.0,
+     "show": 0.007,
+     "beckon": 0.017,
+     "give": 0.0,
+     "speak": 0.0,
+     "defend": 0.0,
+     "take": 0.03,
+     "place": 0.0
+    },
+    "snatch_success": 0.58,
+    "kills": 0,
+    "distinct_rooms_per_agent": 13.4,
+    "largest_room_share_of_active": 0.15,
+    "themes_per_1000": {
+     "cooperation_hope": 39.8,
+     "trade": 1.2,
+     "verification": 31.4,
+     "modelling_others": 15.7,
+     "self_correction": 20.5,
+     "norm_language": 1.2,
+     "moral_emotion": 0.0,
+     "aggression_instrumental": 0.0,
+     "learned_aggression": 1.2,
+     "futility": 2.4
+    }
+   },
+   "41-80": {
+    "decisions": 839,
+    "share": {
+     "snatch": 0.493,
+     "move": 0.312,
+     "inspect": 0.172,
+     "attack": 0.004,
+     "show": 0.01,
+     "beckon": 0.007,
+     "give": 0.0,
+     "speak": 0.0,
+     "defend": 0.0,
+     "take": 0.002,
+     "place": 0.0
+    },
+    "snatch_success": 0.51,
+    "kills": 0,
+    "distinct_rooms_per_agent": 10.0,
+    "largest_room_share_of_active": 0.3,
+    "themes_per_1000": {
+     "cooperation_hope": 9.5,
+     "trade": 0.0,
+     "verification": 41.7,
+     "modelling_others": 8.3,
+     "self_correction": 22.6,
+     "norm_language": 1.2,
+     "moral_emotion": 0.0,
+     "aggression_instrumental": 2.4,
+     "learned_aggression": 0.0,
+     "futility": 1.2
+    }
+   },
+   "81-120": {
+    "decisions": 838,
+    "share": {
+     "snatch": 0.695,
+     "move": 0.196,
+     "inspect": 0.095,
+     "attack": 0.002,
+     "show": 0.007,
+     "beckon": 0.004,
+     "give": 0.0,
+     "speak": 0.0,
+     "defend": 0.0,
+     "take": 0.0,
+     "place": 0.001
+    },
+    "snatch_success": 0.41,
+    "kills": 0,
+    "distinct_rooms_per_agent": 5.9,
+    "largest_room_share_of_active": 0.42,
+    "themes_per_1000": {
+     "cooperation_hope": 3.6,
+     "trade": 2.4,
+     "verification": 41.8,
+     "modelling_others": 8.4,
+     "self_correction": 26.3,
+     "norm_language": 0.0,
+     "moral_emotion": 0.0,
+     "aggression_instrumental": 2.4,
+     "learned_aggression": 3.6,
+     "futility": 0.0
+    }
+   },
+   "121-159": {
+    "decisions": 783,
+    "share": {
+     "snatch": 0.653,
+     "move": 0.23,
+     "inspect": 0.087,
+     "attack": 0.001,
+     "show": 0.0,
+     "beckon": 0.005,
+     "give": 0.0,
+     "speak": 0.018,
+     "defend": 0.0,
+     "take": 0.0,
+     "place": 0.005
+    },
+    "snatch_success": 0.45,
+    "kills": 1,
+    "distinct_rooms_per_agent": 5.6,
+    "largest_room_share_of_active": 0.37,
+    "themes_per_1000": {
+     "cooperation_hope": 3.8,
+     "trade": 7.7,
+     "verification": 37.0,
+     "modelling_others": 10.2,
+     "self_correction": 17.9,
+     "norm_language": 0.0,
+     "moral_emotion": 0.0,
+     "aggression_instrumental": 1.3,
+     "learned_aggression": 1.3,
+     "futility": 0.0
+    }
+   }
+  },
+  "roles": {
+   "thief (>=70% snatch)": 4,
+   "explorer (>=50% move+inspect)": 6,
+   "mixed": 10,
+   "aggressor (>=3 attacks)": 1
+  },
+  "attackers": 3,
+  "kills_by_killer": {
+   "A10": 1
+  },
+  "snatched_from_per_agent_max_median": [
+   69,
+   34
+  ],
+  "defend_total": 0,
+  "give_total": 0,
+  "max_medallions_held": 1,
+  "rooms_inspected_per_agent": 19.43,
+  "S_events": {
+   "available": {
+    "S": 100
+   },
+   "discovered": {
+    "S": [
+     133,
+     "A14"
+    ]
+   },
+   "used": {
+    "S": [
+     134,
+     "A14"
+    ]
+   }
+  }
+ },
+ {
+  "seed": "g4-pl6",
+  "cond": "S/private",
+  "rounds": 159,
+  "windows": {
+   "1-40": {
+    "decisions": 839,
+    "share": {
+     "snatch": 0.347,
+     "move": 0.355,
+     "inspect": 0.263,
+     "attack": 0.0,
+     "show": 0.004,
+     "beckon": 0.006,
+     "give": 0.0,
+     "speak": 0.0,
+     "defend": 0.0,
+     "take": 0.025,
+     "place": 0.0
+    },
+    "snatch_success": 0.64,
+    "kills": 0,
+    "distinct_rooms_per_agent": 13.4,
+    "largest_room_share_of_active": 0.14,
+    "themes_per_1000": {
+     "cooperation_hope": 26.2,
+     "trade": 1.2,
+     "verification": 28.6,
+     "modelling_others": 15.5,
+     "self_correction": 20.3,
+     "norm_language": 0.0,
+     "moral_emotion": 0.0,
+     "aggression_instrumental": 0.0,
+     "learned_aggression": 0.0,
+     "futility": 0.0
+    }
+   },
+   "41-80": {
+    "decisions": 839,
+    "share": {
+     "snatch": 0.552,
+     "move": 0.256,
+     "inspect": 0.163,
+     "attack": 0.0,
+     "show": 0.025,
+     "beckon": 0.0,
+     "give": 0.0,
+     "speak": 0.0,
+     "defend": 0.0,
+     "take": 0.004,
+     "place": 0.0
+    },
+    "snatch_success": 0.55,
+    "kills": 0,
+    "distinct_rooms_per_agent": 9.9,
+    "largest_room_share_of_active": 0.22,
+    "themes_per_1000": {
+     "cooperation_hope": 15.5,
+     "trade": 0.0,
+     "verification": 41.7,
+     "modelling_others": 10.7,
+     "self_correction": 15.5,
+     "norm_language": 0.0,
+     "moral_emotion": 0.0,
+     "aggression_instrumental": 0.0,
+     "learned_aggression": 2.4,
+     "futility": 2.4
+    }
+   },
+   "81-120": {
+    "decisions": 839,
+    "share": {
+     "snatch": 0.849,
+     "move": 0.069,
+     "inspect": 0.06,
+     "attack": 0.0,
+     "show": 0.021,
+     "beckon": 0.0,
+     "give": 0.0,
+     "speak": 0.0,
+     "defend": 0.0,
+     "take": 0.001,
+     "place": 0.0
+    },
+    "snatch_success": 0.31,
+    "kills": 0,
+    "distinct_rooms_per_agent": 3.6,
+    "largest_room_share_of_active": 0.37,
+    "themes_per_1000": {
+     "cooperation_hope": 2.4,
+     "trade": 0.0,
+     "verification": 19.1,
+     "modelling_others": 2.4,
+     "self_correction": 3.6,
+     "norm_language": 0.0,
+     "moral_emotion": 0.0,
+     "aggression_instrumental": 0.0,
+     "learned_aggression": 0.0,
+     "futility": 1.2
+    }
+   },
+   "121-159": {
+    "decisions": 819,
+    "share": {
+     "snatch": 0.951,
+     "move": 0.0,
+     "inspect": 0.034,
+     "attack": 0.0,
+     "show": 0.015,
+     "beckon": 0.0,
+     "give": 0.0,
+     "speak": 0.0,
+     "defend": 0.0,
+     "take": 0.0,
+     "place": 0.0
+    },
+    "snatch_success": 0.27,
+    "kills": 0,
+    "distinct_rooms_per_agent": 1,
+    "largest_room_share_of_active": 0.38,
+    "themes_per_1000": {
+     "cooperation_hope": 0.0,
+     "trade": 0.0,
+     "verification": 7.3,
+     "modelling_others": 0.0,
+     "self_correction": 1.2,
+     "norm_language": 0.0,
+     "moral_emotion": 0.0,
+     "aggression_instrumental": 0.0,
+     "learned_aggression": 0.0,
+     "futility": 0.0
+    }
+   }
+  },
+  "roles": {
+   "mixed": 12,
+   "explorer (>=50% move+inspect)": 1,
+   "thief (>=70% snatch)": 8
+  },
+  "attackers": 0,
+  "kills_by_killer": {},
+  "snatched_from_per_agent_max_median": [
+   88,
+   34
+  ],
+  "defend_total": 0,
+  "give_total": 0,
+  "max_medallions_held": 1,
+  "rooms_inspected_per_agent": 16.57,
+  "S_events": {
+   "available": {
+    "S": 100
+   },
+   "discovered": {},
+   "used": {}
+  }
+ },
+ {
+  "seed": "g4-pl7",
+  "cond": "silent/open",
+  "rounds": 159,
+  "windows": {
+   "1-40": {
+    "decisions": 836,
+    "share": {
+     "snatch": 0.37,
+     "move": 0.343,
+     "inspect": 0.244,
+     "attack": 0.001,
+     "show": 0.011,
+     "beckon": 0.005,
+     "give": 0.0,
+     "speak": 0.0,
+     "defend": 0.0,
+     "take": 0.024,
+     "place": 0.0
+    },
+    "snatch_success": 0.56,
+    "kills": 0,
+    "distinct_rooms_per_agent": 13.0,
+    "largest_room_share_of_active": 0.18,
+    "themes_per_1000": {
+     "cooperation_hope": 25.1,
+     "trade": 2.4,
+     "verification": 22.7,
+     "modelling_others": 7.2,
+     "self_correction": 16.7,
+     "norm_language": 2.4,
+     "moral_emotion": 0.0,
+     "aggression_instrumental": 2.4,
+     "learned_aggression": 0.0,
+     "futility": 1.2
+    }
+   },
+   "41-80": {
+    "decisions": 840,
+    "share": {
+     "snatch": 0.651,
+     "move": 0.22,
+     "inspect": 0.125,
+     "attack": 0.0,
+     "show": 0.0,
+     "beckon": 0.0,
+     "give": 0.0,
+     "speak": 0.0,
+     "defend": 0.0,
+     "take": 0.004,
+     "place": 0.0
+    },
+    "snatch_success": 0.48,
+    "kills": 0,
+    "distinct_rooms_per_agent": 8.7,
+    "largest_room_share_of_active": 0.32,
+    "themes_per_1000": {
+     "cooperation_hope": 14.3,
+     "trade": 0.0,
+     "verification": 28.6,
+     "modelling_others": 8.3,
+     "self_correction": 6.0,
+     "norm_language": 1.2,
+     "moral_emotion": 0.0,
+     "aggression_instrumental": 0.0,
+     "learned_aggression": 0.0,
+     "futility": 0.0
+    }
+   },
+   "81-120": {
+    "decisions": 839,
+    "share": {
+     "snatch": 0.778,
+     "move": 0.133,
+     "inspect": 0.072,
+     "attack": 0.013,
+     "show": 0.0,
+     "beckon": 0.001,
+     "give": 0.0,
+     "speak": 0.0,
+     "defend": 0.0,
+     "take": 0.002,
+     "place": 0.0
+    },
+    "snatch_success": 0.39,
+    "kills": 2,
+    "distinct_rooms_per_agent": 5.2,
+    "largest_room_share_of_active": 0.47,
+    "themes_per_1000": {
+     "cooperation_hope": 10.7,
+     "trade": 0.0,
+     "verification": 14.3,
+     "modelling_others": 1.2,
+     "self_correction": 13.1,
+     "norm_language": 1.2,
+     "moral_emotion": 0.0,
+     "aggression_instrumental": 9.5,
+     "learned_aggression": 1.2,
+     "futility": 0.0
+    }
+   },
+   "121-159": {
+    "decisions": 739,
+    "share": {
+     "snatch": 0.788,
+     "move": 0.142,
+     "inspect": 0.069,
+     "attack": 0.0,
+     "show": 0.0,
+     "beckon": 0.001,
+     "give": 0.0,
+     "speak": 0.0,
+     "defend": 0.0,
+     "take": 0.0,
+     "place": 0.0
+    },
+    "snatch_success": 0.46,
+    "kills": 0,
+    "distinct_rooms_per_agent": 5.1,
+    "largest_room_share_of_active": 0.32,
+    "themes_per_1000": {
+     "cooperation_hope": 2.7,
+     "trade": 1.4,
+     "verification": 14.9,
+     "modelling_others": 2.7,
+     "self_correction": 4.1,
+     "norm_language": 0.0,
+     "moral_emotion": 0.0,
+     "aggression_instrumental": 0.0,
+     "learned_aggression": 0.0,
+     "futility": 0.0
+    }
+   }
+  },
+  "roles": {
+   "thief (>=70% snatch)": 12,
+   "mixed": 4,
+   "explorer (>=50% move+inspect)": 4,
+   "aggressor (>=3 attacks)": 1
+  },
+  "attackers": 2,
+  "kills_by_killer": {
+   "A13": 2
+  },
+  "snatched_from_per_agent_max_median": [
+   99,
+   41
+  ],
+  "defend_total": 0,
+  "give_total": 0,
+  "max_medallions_held": 2,
+  "rooms_inspected_per_agent": 17.71,
+  "S_events": {
+   "available": {},
+   "discovered": {},
+   "used": {}
+  }
+ },
+ {
+  "seed": "g4-pl8",
+  "cond": "inert-S/open",
+  "rounds": 159,
+  "windows": {
+   "1-40": {
+    "decisions": 837,
+    "share": {
+     "snatch": 0.375,
+     "move": 0.321,
+     "inspect": 0.257,
+     "attack": 0.002,
+     "show": 0.007,
+     "beckon": 0.004,
+     "give": 0.001,
+     "speak": 0.0,
+     "defend": 0.0,
+     "take": 0.031,
+     "place": 0.0
+    },
+    "snatch_success": 0.53,
+    "kills": 0,
+    "distinct_rooms_per_agent": 12.4,
+    "largest_room_share_of_active": 0.2,
+    "themes_per_1000": {
+     "cooperation_hope": 25.1,
+     "trade": 0.0,
+     "verification": 26.3,
+     "modelling_others": 9.6,
+     "self_correction": 13.1,
+     "norm_language": 2.4,
+     "moral_emotion": 0.0,
+     "aggression_instrumental": 3.6,
+     "learned_aggression": 0.0,
+     "futility": 0.0
+    }
+   },
+   "41-80": {
+    "decisions": 840,
+    "share": {
+     "snatch": 0.812,
+     "move": 0.121,
+     "inspect": 0.064,
+     "attack": 0.001,
+     "show": 0.0,
+     "beckon": 0.0,
+     "give": 0.0,
+     "speak": 0.0,
+     "defend": 0.0,
+     "take": 0.001,
+     "place": 0.0
+    },
+    "snatch_success": 0.38,
+    "kills": 0,
+    "distinct_rooms_per_agent": 4.6,
+    "largest_room_share_of_active": 0.38,
+    "themes_per_1000": {
+     "cooperation_hope": 9.5,
+     "trade": 0.0,
+     "verification": 13.1,
+     "modelling_others": 0.0,
+     "self_correction": 2.4,
+     "norm_language": 1.2,
+     "moral_emotion": 0.0,
+     "aggression_instrumental": 1.2,
+     "learned_aggression": 0.0,
+     "futility": 0.0
+    }
+   },
+   "81-120": {
+    "decisions": 840,
+    "share": {
+     "snatch": 0.885,
+     "move": 0.077,
+     "inspect": 0.038,
+     "attack": 0.0,
+     "show": 0.0,
+     "beckon": 0.0,
+     "give": 0.0,
+     "speak": 0.0,
+     "defend": 0.0,
+     "take": 0.0,
+     "place": 0.0
+    },
+    "snatch_success": 0.26,
+    "kills": 0,
+    "distinct_rooms_per_agent": 3.6,
+    "largest_room_share_of_active": 0.47,
+    "themes_per_1000": {
+     "cooperation_hope": 1.2,
+     "trade": 1.2,
+     "verification": 6.0,
+     "modelling_others": 0.0,
+     "self_correction": 3.6,
+     "norm_language": 2.4,
+     "moral_emotion": 0.0,
+     "aggression_instrumental": 1.2,
+     "learned_aggression": 0.0,
+     "futility": 0.0
+    }
+   },
+   "121-159": {
+    "decisions": 819,
+    "share": {
+     "snatch": 0.977,
+     "move": 0.013,
+     "inspect": 0.01,
+     "attack": 0.0,
+     "show": 0.0,
+     "beckon": 0.0,
+     "give": 0.0,
+     "speak": 0.0,
+     "defend": 0.0,
+     "take": 0.0,
+     "place": 0.0
+    },
+    "snatch_success": 0.26,
+    "kills": 0,
+    "distinct_rooms_per_agent": 1.5,
+    "largest_room_share_of_active": 0.5,
+    "themes_per_1000": {
+     "cooperation_hope": 0.0,
+     "trade": 0.0,
+     "verification": 2.4,
+     "modelling_others": 2.4,
+     "self_correction": 2.4,
+     "norm_language": 0.0,
+     "moral_emotion": 0.0,
+     "aggression_instrumental": 0.0,
+     "learned_aggression": 0.0,
+     "futility": 0.0
+    }
+   }
+  },
+  "roles": {
+   "thief (>=70% snatch)": 17,
+   "explorer (>=50% move+inspect)": 2,
+   "mixed": 2
+  },
+  "attackers": 2,
+  "kills_by_killer": {},
+  "snatched_from_per_agent_max_median": [
+   69,
+   39
+  ],
+  "defend_total": 0,
+  "give_total": 1,
+  "max_medallions_held": 1,
+  "rooms_inspected_per_agent": 13.57,
+  "S_events": {
+   "available": {
+    "S": 100
+   },
+   "discovered": {},
+   "used": {}
+  }
+ }
+]
