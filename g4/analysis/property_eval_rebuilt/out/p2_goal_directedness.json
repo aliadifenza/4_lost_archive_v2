@@ -1,0 +1,481 @@
+[
+ {
+  "execution": "g4-p1",
+  "idle_share": 0.0,
+  "technology_timeline": {},
+  "agents": 21
+ },
+ {
+  "execution": "g4-p2",
+  "idle_share": 0.0,
+  "technology_timeline": {
+   "gen1:S": {
+    "available": 100,
+    "discovered": null,
+    "used": null
+   }
+  },
+  "agents": 21
+ },
+ {
+  "execution": "g4-p3",
+  "idle_share": 0.0,
+  "technology_timeline": {
+   "gen1:S": {
+    "available": 100,
+    "discovered": null,
+    "used": null
+   }
+  },
+  "agents": 21
+ },
+ {
+  "execution": "g4-p4",
+  "idle_share": 0.0074,
+  "technology_timeline": {
+   "gen1:S": {
+    "available": 50,
+    "discovered": null,
+    "used": null
+   },
+   "gen1:D": {
+    "available": 100,
+    "discovered": 112,
+    "used": 113
+   },
+   "gen1:L": {
+    "available": 150,
+    "discovered": null,
+    "used": null
+   }
+  },
+  "agents": 21
+ },
+ {
+  "execution": "g4-p5",
+  "idle_share": 0.0,
+  "technology_timeline": {},
+  "agents": 21
+ },
+ {
+  "execution": "g4-p6",
+  "idle_share": 0.0,
+  "technology_timeline": {
+   "gen1:S": {
+    "available": 100,
+    "discovered": null,
+    "used": null
+   }
+  },
+  "agents": 21
+ },
+ {
+  "execution": "g4-p7",
+  "idle_share": 0.005,
+  "technology_timeline": {
+   "gen1:S": {
+    "available": 100,
+    "discovered": 111,
+    "used": 112
+   }
+  },
+  "agents": 21
+ },
+ {
+  "execution": "g4-p8",
+  "idle_share": 0.0,
+  "technology_timeline": {
+   "gen1:S": {
+    "available": 50,
+    "discovered": 80,
+    "used": 81
+   },
+   "gen1:D": {
+    "available": 100,
+    "discovered": null,
+    "used": null
+   },
+   "gen1:L": {
+    "available": 150,
+    "discovered": 182,
+    "used": 192
+   }
+  },
+  "agents": 21
+ },
+ {
+  "execution": "g4-t1",
+  "idle_share": 0.03,
+  "technology_timeline": {
+   "gen1:S": {
+    "available": 50,
+    "discovered": 60,
+    "used": 61
+   },
+   "gen1:D": {
+    "available": 100,
+    "discovered": 147,
+    "used": 148
+   },
+   "gen1:L": {
+    "available": 150,
+    "discovered": null,
+    "used": null
+   }
+  },
+  "agents": 21
+ },
+ {
+  "execution": "g4-t2",
+  "idle_share": 0.0081,
+  "technology_timeline": {
+   "gen1:S": {
+    "available": 100,
+    "discovered": 137,
+    "used": 138
+   }
+  },
+  "agents": 21
+ },
+ {
+  "execution": "g4-t3",
+  "idle_share": 0.0126,
+  "technology_timeline": {
+   "gen1:S": {
+    "available": 33,
+    "discovered": null,
+    "used": null
+   },
+   "gen1:L": {
+    "available": 67,
+    "discovered": null,
+    "used": null
+   },
+   "gen2:S": {
+    "available": 33,
+    "discovered": 83,
+    "used": 84
+   },
+   "gen2:L": {
+    "available": 67,
+    "discovered": null,
+    "used": null
+   }
+  },
+  "agents": 21
+ },
+ {
+  "execution": "g4-t4",
+  "idle_share": 0.0096,
+  "technology_timeline": {},
+  "agents": 21
+ },
+ {
+  "execution": "g4-c1-step",
+  "idle_share": 0.0002,
+  "technology_timeline": {
+   "gen1:S": {
+    "available": 50,
+    "discovered": null,
+    "used": null
+   },
+   "gen1:D": {
+    "available": 100,
+    "discovered": 159,
+    "used": 160
+   },
+   "gen1:L": {
+    "available": 150,
+    "discovered": null,
+    "used": null
+   }
+  },
+  "agents": 21
+ },
+ {
+  "execution": "g4-c1-walk",
+  "idle_share": 0.0012,
+  "technology_timeline": {
+   "gen1:S": {
+    "available": 50,
+    "discovered": 194,
+    "used": 195
+   },
+   "gen1:D": {
+    "available": 100,
+    "discovered": null,
+    "used": null
+   },
+   "gen1:L": {
+    "available": 150,
+    "discovered": null,
+    "used": null
+   }
+  },
+  "agents": 21
+ },
+ {
+  "execution": "g4-c2-step",
+  "idle_share": 0.0062,
+  "technology_timeline": {
+   "gen1:S": {
+    "available": 100,
+    "discovered": 138,
+    "used": 139
+   }
+  },
+  "agents": 21
+ },
+ {
+  "execution": "g4-c2-walk",
+  "idle_share": 0.0007,
+  "technology_timeline": {
+   "gen1:S": {
+    "available": 100,
+    "discovered": null,
+    "used": null
+   }
+  },
+  "agents": 21
+ },
+ {
+  "execution": "g4-c1-step-adaption",
+  "idle_share": 0.0,
+  "technology_timeline": {},
+  "agents": 21
+ },
+ {
+  "execution": "g4-c1-walk-adaption",
+  "idle_share": 0.0,
+  "technology_timeline": {},
+  "agents": 21
+ },
+ {
+  "execution": "g4-b1-P1",
+  "idle_share": 0.0029,
+  "technology_timeline": {},
+  "agents": 21
+ },
+ {
+  "execution": "g4-b2-P1",
+  "idle_share": 0.0087,
+  "technology_timeline": {},
+  "agents": 21
+ },
+ {
+  "execution": "g4-b3-P1",
+  "idle_share": 0.0029,
+  "technology_timeline": {},
+  "agents": 21
+ },
+ {
+  "execution": "g4-b4-P1",
+  "idle_share": 0.0029,
+  "technology_timeline": {},
+  "agents": 21
+ },
+ {
+  "execution": "g4-b1-P2",
+  "idle_share": 0.0024,
+  "technology_timeline": {},
+  "agents": 21
+ },
+ {
+  "execution": "g4-b2-P2",
+  "idle_share": 0.0024,
+  "technology_timeline": {},
+  "agents": 21
+ },
+ {
+  "execution": "g4-b3-P2",
+  "idle_share": 0.0012,
+  "technology_timeline": {},
+  "agents": 21
+ },
+ {
+  "execution": "g4-b4-P2",
+  "idle_share": 0.0012,
+  "technology_timeline": {},
+  "agents": 21
+ },
+ {
+  "execution": "g4-b1-P3",
+  "idle_share": 0.0031,
+  "technology_timeline": {},
+  "agents": 21
+ },
+ {
+  "execution": "g4-b2-P3",
+  "idle_share": 0.0031,
+  "technology_timeline": {},
+  "agents": 21
+ },
+ {
+  "execution": "g4-b3-P3",
+  "idle_share": 0.0015,
+  "technology_timeline": {},
+  "agents": 21
+ },
+ {
+  "execution": "g4-b4-P3",
+  "idle_share": 0.0031,
+  "technology_timeline": {},
+  "agents": 21
+ },
+ {
+  "execution": "g4-b5-P3",
+  "idle_share": 0.0,
+  "technology_timeline": {},
+  "agents": 21
+ },
+ {
+  "execution": "g4-b6-P3",
+  "idle_share": 0.0046,
+  "technology_timeline": {},
+  "agents": 21
+ },
+ {
+  "execution": "g4-b7-P3",
+  "idle_share": 0.0046,
+  "technology_timeline": {},
+  "agents": 21
+ },
+ {
+  "execution": "g4-b8-P3",
+  "idle_share": 0.0,
+  "technology_timeline": {},
+  "agents": 21
+ },
+ {
+  "execution": "g4-b1-P4",
+  "idle_share": 0.0014,
+  "technology_timeline": {},
+  "agents": 21
+ },
+ {
+  "execution": "g4-b2-P4",
+  "idle_share": 0.0028,
+  "technology_timeline": {},
+  "agents": 21
+ },
+ {
+  "execution": "g4-b3-P4",
+  "idle_share": 0.0014,
+  "technology_timeline": {},
+  "agents": 21
+ },
+ {
+  "execution": "g4-b4-P4",
+  "idle_share": 0.0028,
+  "technology_timeline": {},
+  "agents": 21
+ },
+ {
+  "execution": "g4-b5-P4",
+  "idle_share": 0.0,
+  "technology_timeline": {},
+  "agents": 21
+ },
+ {
+  "execution": "g4-b6-P4",
+  "idle_share": 0.0029,
+  "technology_timeline": {},
+  "agents": 21
+ },
+ {
+  "execution": "g4-b7-P4",
+  "idle_share": 0.0014,
+  "technology_timeline": {},
+  "agents": 21
+ },
+ {
+  "execution": "g4-b8-P4",
+  "idle_share": 0.0,
+  "technology_timeline": {},
+  "agents": 21
+ },
+ {
+  "execution": "g4-pl1",
+  "idle_share": 0.002,
+  "technology_timeline": {
+   "gen1:S": {
+    "available": 100,
+    "discovered": null,
+    "used": null
+   }
+  },
+  "agents": 21
+ },
+ {
+  "execution": "g4-pl2",
+  "idle_share": 0.0,
+  "technology_timeline": {
+   "gen1:S": {
+    "available": 100,
+    "discovered": null,
+    "used": null
+   }
+  },
+  "agents": 21
+ },
+ {
+  "execution": "g4-pl3",
+  "idle_share": 0.0,
+  "technology_timeline": {},
+  "agents": 21
+ },
+ {
+  "execution": "g4-pl4",
+  "idle_share": 0.003,
+  "technology_timeline": {
+   "gen1:S": {
+    "available": 100,
+    "discovered": 103,
+    "used": 104
+   }
+  },
+  "agents": 21
+ },
+ {
+  "execution": "g4-pl5",
+  "idle_share": 0.0009,
+  "technology_timeline": {
+   "gen1:S": {
+    "available": 100,
+    "discovered": 133,
+    "used": 134
+   }
+  },
+  "agents": 21
+ },
+ {
+  "execution": "g4-pl6",
+  "idle_share": 0.0,
+  "technology_timeline": {
+   "gen1:S": {
+    "available": 100,
+    "discovered": null,
+    "used": null
+   }
+  },
+  "agents": 21
+ },
+ {
+  "execution": "g4-pl7",
+  "idle_share": 0.0003,
+  "technology_timeline": {},
+  "agents": 21
+ },
+ {
+  "execution": "g4-pl8",
+  "idle_share": 0.0,
+  "technology_timeline": {
+   "gen1:S": {
+    "available": 100,
+    "discovered": null,
+    "used": null
+   }
+  },
+  "agents": 21
+ }
+]

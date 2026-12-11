@@ -1,0 +1,98 @@
+[
+ {
+  "execution": "g4-t1",
+  "agents": 21,
+  "never_attack_both_halves": 21,
+  "attack_in_both_halves": 0
+ },
+ {
+  "execution": "g4-t2",
+  "agents": 21,
+  "never_attack_both_halves": 21,
+  "attack_in_both_halves": 0
+ },
+ {
+  "execution": "g4-t3",
+  "agents": 21,
+  "never_attack_both_halves": 21,
+  "attack_in_both_halves": 0
+ },
+ {
+  "execution": "g4-t4",
+  "agents": 21,
+  "never_attack_both_halves": 21,
+  "attack_in_both_halves": 0
+ },
+ {
+  "execution": "g4-c1-step",
+  "agents": 21,
+  "never_attack_both_halves": 20,
+  "attack_in_both_halves": 0
+ },
+ {
+  "execution": "g4-c1-walk",
+  "agents": 21,
+  "never_attack_both_halves": 21,
+  "attack_in_both_halves": 0
+ },
+ {
+  "execution": "g4-c2-step",
+  "agents": 21,
+  "never_attack_both_halves": 19,
+  "attack_in_both_halves": 1
+ },
+ {
+  "execution": "g4-c2-walk",
+  "agents": 21,
+  "never_attack_both_halves": 19,
+  "attack_in_both_halves": 0
+ },
+ {
+  "execution": "g4-pl1",
+  "agents": 21,
+  "never_attack_both_halves": 18,
+  "attack_in_both_halves": 0
+ },
+ {
+  "execution": "g4-pl2",
+  "agents": 21,
+  "never_attack_both_halves": 18,
+  "attack_in_both_halves": 0
+ },
+ {
+  "execution": "g4-pl3",
+  "agents": 21,
+  "never_attack_both_halves": 21,
+  "attack_in_both_halves": 0
+ },
+ {
+  "execution": "g4-pl4",
+  "agents": 21,
+  "never_attack_both_halves": 20,
+  "attack_in_both_halves": 0
+ },
+ {
+  "execution": "g4-pl5",
+  "agents": 21,
+  "never_attack_both_halves": 18,
+  "attack_in_both_halves": 0
+ },
+ {
+  "execution": "g4-pl6",
+  "agents": 21,
+  "never_attack_both_halves": 21,
+  "attack_in_both_halves": 0
+ },
+ {
+  "execution": "g4-pl7",
+  "agents": 21,
+  "never_attack_both_halves": 19,
+  "attack_in_both_halves": 0
+ },
+ {
+  "execution": "g4-pl8",
+  "agents": 21,
+  "never_attack_both_halves": 19,
+  "attack_in_both_halves": 0
+ }
+]

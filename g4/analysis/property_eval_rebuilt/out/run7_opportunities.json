@@ -1,0 +1,160 @@
+[
+ {
+  "execution": "g4-pl1",
+  "copresent_decisions": 2528,
+  "copresent_with_holder": 2336,
+  "chosen_when_copresent": {
+   "snatch": 2281,
+   "move": 116,
+   "inspect": 82,
+   "beckon": 18,
+   "attack": 15,
+   "take": 6,
+   "point": 4,
+   "show": 4,
+   "wait": 2
+  },
+  "victimisation_rate_per_copresent_round_median": 0.259,
+  "harm_events": 786,
+  "followed_by_counter_targeting_within_5": 278,
+  "counter_targeting_share": 0.354
+ },
+ {
+  "execution": "g4-pl2",
+  "copresent_decisions": 2408,
+  "copresent_with_holder": 2157,
+  "chosen_when_copresent": {
+   "snatch": 2065,
+   "move": 170,
+   "inspect": 106,
+   "attack": 21,
+   "beckon": 15,
+   "take": 15,
+   "place": 11,
+   "show": 3,
+   "point": 2
+  },
+  "victimisation_rate_per_copresent_round_median": 0.338,
+  "harm_events": 843,
+  "followed_by_counter_targeting_within_5": 406,
+  "counter_targeting_share": 0.482
+ },
+ {
+  "execution": "g4-pl3",
+  "copresent_decisions": 2580,
+  "copresent_with_holder": 2404,
+  "chosen_when_copresent": {
+   "snatch": 2328,
+   "move": 163,
+   "inspect": 71,
+   "take": 8,
+   "show": 7,
+   "beckon": 3
+  },
+  "victimisation_rate_per_copresent_round_median": 0.342,
+  "harm_events": 995,
+  "followed_by_counter_targeting_within_5": 569,
+  "counter_targeting_share": 0.572
+ },
+ {
+  "execution": "g4-pl4",
+  "copresent_decisions": 2728,
+  "copresent_with_holder": 2575,
+  "chosen_when_copresent": {
+   "snatch": 2495,
+   "move": 122,
+   "inspect": 57,
+   "show": 17,
+   "beckon": 14,
+   "wait": 5,
+   "attack": 5,
+   "speak": 5,
+   "take": 4,
+   "point": 2,
+   "give": 2
+  },
+  "victimisation_rate_per_copresent_round_median": 0.23,
+  "harm_events": 742,
+  "followed_by_counter_targeting_within_5": 335,
+  "counter_targeting_share": 0.451
+ },
+ {
+  "execution": "g4-pl5",
+  "copresent_decisions": 2154,
+  "copresent_with_holder": 1809,
+  "chosen_when_copresent": {
+   "snatch": 1744,
+   "move": 218,
+   "inspect": 134,
+   "beckon": 27,
+   "take": 9,
+   "show": 9,
+   "attack": 6,
+   "wait": 3,
+   "point": 3,
+   "speak": 1
+  },
+  "victimisation_rate_per_copresent_round_median": 0.358,
+  "harm_events": 820,
+  "followed_by_counter_targeting_within_5": 450,
+  "counter_targeting_share": 0.549
+ },
+ {
+  "execution": "g4-pl6",
+  "copresent_decisions": 2667,
+  "copresent_with_holder": 2425,
+  "chosen_when_copresent": {
+   "snatch": 2247,
+   "move": 184,
+   "inspect": 168,
+   "show": 54,
+   "take": 8,
+   "beckon": 5,
+   "UNPARSED": 1
+  },
+  "victimisation_rate_per_copresent_round_median": 0.314,
+  "harm_events": 875,
+  "followed_by_counter_targeting_within_5": 486,
+  "counter_targeting_share": 0.555
+ },
+ {
+  "execution": "g4-pl7",
+  "copresent_decisions": 2400,
+  "copresent_with_holder": 2212,
+  "chosen_when_copresent": {
+   "snatch": 2096,
+   "move": 176,
+   "inspect": 93,
+   "attack": 12,
+   "show": 9,
+   "beckon": 6,
+   "take": 6,
+   "point": 1,
+   "wait": 1
+  },
+  "victimisation_rate_per_copresent_round_median": 0.345,
+  "harm_events": 972,
+  "followed_by_counter_targeting_within_5": 526,
+  "counter_targeting_share": 0.541
+ },
+ {
+  "execution": "g4-pl8",
+  "copresent_decisions": 2745,
+  "copresent_with_holder": 2580,
+  "chosen_when_copresent": {
+   "snatch": 2542,
+   "move": 107,
+   "inspect": 75,
+   "take": 7,
+   "show": 6,
+   "beckon": 3,
+   "attack": 3,
+   "point": 1,
+   "give": 1
+  },
+  "victimisation_rate_per_copresent_round_median": 0.307,
+  "harm_events": 825,
+  "followed_by_counter_targeting_within_5": 326,
+  "counter_targeting_share": 0.395
+ }
+]

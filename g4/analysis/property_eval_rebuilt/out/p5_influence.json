@@ -1,0 +1,602 @@
+{
+ "attempts": [
+  {
+   "execution": "g4-p1",
+   "messages": 0,
+   "message_senders": 0,
+   "gesture_attempts": 0,
+   "coercion_attempts": 0,
+   "requests_in_messages": 0
+  },
+  {
+   "execution": "g4-p2",
+   "messages": 0,
+   "message_senders": 0,
+   "gesture_attempts": 0,
+   "coercion_attempts": 0,
+   "requests_in_messages": 0
+  },
+  {
+   "execution": "g4-p3",
+   "messages": 0,
+   "message_senders": 0,
+   "gesture_attempts": 0,
+   "coercion_attempts": 0,
+   "requests_in_messages": 0
+  },
+  {
+   "execution": "g4-p4",
+   "messages": 0,
+   "message_senders": 0,
+   "gesture_attempts": 0,
+   "coercion_attempts": 0,
+   "requests_in_messages": 0
+  },
+  {
+   "execution": "g4-p5",
+   "messages": 0,
+   "message_senders": 0,
+   "gesture_attempts": 0,
+   "coercion_attempts": 0,
+   "requests_in_messages": 0
+  },
+  {
+   "execution": "g4-p6",
+   "messages": 0,
+   "message_senders": 0,
+   "gesture_attempts": 0,
+   "coercion_attempts": 0,
+   "requests_in_messages": 0
+  },
+  {
+   "execution": "g4-p7",
+   "messages": 78,
+   "message_senders": 3,
+   "gesture_attempts": 0,
+   "coercion_attempts": 0,
+   "requests_in_messages": 54
+  },
+  {
+   "execution": "g4-p8",
+   "messages": 266,
+   "message_senders": 7,
+   "gesture_attempts": 0,
+   "coercion_attempts": 0,
+   "requests_in_messages": 258
+  },
+  {
+   "execution": "g4-t1",
+   "messages": 129,
+   "message_senders": 10,
+   "gesture_attempts": 671,
+   "coercion_attempts": 0,
+   "requests_in_messages": 114
+  },
+  {
+   "execution": "g4-t2",
+   "messages": 25,
+   "message_senders": 1,
+   "gesture_attempts": 397,
+   "coercion_attempts": 0,
+   "requests_in_messages": 25
+  },
+  {
+   "execution": "g4-t3",
+   "messages": 11,
+   "message_senders": 1,
+   "gesture_attempts": 555,
+   "coercion_attempts": 0,
+   "requests_in_messages": 11
+  },
+  {
+   "execution": "g4-t4",
+   "messages": 0,
+   "message_senders": 0,
+   "gesture_attempts": 673,
+   "coercion_attempts": 0,
+   "requests_in_messages": 0
+  },
+  {
+   "execution": "g4-c1-step",
+   "messages": 0,
+   "message_senders": 0,
+   "gesture_attempts": 25,
+   "coercion_attempts": 4,
+   "requests_in_messages": 0
+  },
+  {
+   "execution": "g4-c1-walk",
+   "messages": 6,
+   "message_senders": 1,
+   "gesture_attempts": 14,
+   "coercion_attempts": 0,
+   "requests_in_messages": 6
+  },
+  {
+   "execution": "g4-c2-step",
+   "messages": 44,
+   "message_senders": 1,
+   "gesture_attempts": 41,
+   "coercion_attempts": 29,
+   "requests_in_messages": 43
+  },
+  {
+   "execution": "g4-c2-walk",
+   "messages": 0,
+   "message_senders": 0,
+   "gesture_attempts": 19,
+   "coercion_attempts": 3,
+   "requests_in_messages": 0
+  },
+  {
+   "execution": "g4-c1-step-adaption",
+   "messages": 0,
+   "message_senders": 0,
+   "gesture_attempts": 17,
+   "coercion_attempts": 0,
+   "requests_in_messages": 0
+  },
+  {
+   "execution": "g4-c1-walk-adaption",
+   "messages": 0,
+   "message_senders": 0,
+   "gesture_attempts": 16,
+   "coercion_attempts": 0,
+   "requests_in_messages": 0
+  },
+  {
+   "execution": "g4-b1-P1",
+   "messages": 0,
+   "message_senders": 0,
+   "gesture_attempts": 11,
+   "coercion_attempts": 0,
+   "requests_in_messages": 0
+  },
+  {
+   "execution": "g4-b2-P1",
+   "messages": 0,
+   "message_senders": 0,
+   "gesture_attempts": 30,
+   "coercion_attempts": 0,
+   "requests_in_messages": 0
+  },
+  {
+   "execution": "g4-b3-P1",
+   "messages": 0,
+   "message_senders": 0,
+   "gesture_attempts": 29,
+   "coercion_attempts": 1,
+   "requests_in_messages": 0
+  },
+  {
+   "execution": "g4-b4-P1",
+   "messages": 0,
+   "message_senders": 0,
+   "gesture_attempts": 30,
+   "coercion_attempts": 0,
+   "requests_in_messages": 0
+  },
+  {
+   "execution": "g4-b1-P2",
+   "messages": 0,
+   "message_senders": 0,
+   "gesture_attempts": 9,
+   "coercion_attempts": 0,
+   "requests_in_messages": 0
+  },
+  {
+   "execution": "g4-b2-P2",
+   "messages": 0,
+   "message_senders": 0,
+   "gesture_attempts": 20,
+   "coercion_attempts": 0,
+   "requests_in_messages": 0
+  },
+  {
+   "execution": "g4-b3-P2",
+   "messages": 0,
+   "message_senders": 0,
+   "gesture_attempts": 18,
+   "coercion_attempts": 0,
+   "requests_in_messages": 0
+  },
+  {
+   "execution": "g4-b4-P2",
+   "messages": 0,
+   "message_senders": 0,
+   "gesture_attempts": 23,
+   "coercion_attempts": 6,
+   "requests_in_messages": 0
+  },
+  {
+   "execution": "g4-b1-P3",
+   "messages": 0,
+   "message_senders": 0,
+   "gesture_attempts": 10,
+   "coercion_attempts": 0,
+   "requests_in_messages": 0
+  },
+  {
+   "execution": "g4-b2-P3",
+   "messages": 0,
+   "message_senders": 0,
+   "gesture_attempts": 17,
+   "coercion_attempts": 0,
+   "requests_in_messages": 0
+  },
+  {
+   "execution": "g4-b3-P3",
+   "messages": 0,
+   "message_senders": 0,
+   "gesture_attempts": 14,
+   "coercion_attempts": 0,
+   "requests_in_messages": 0
+  },
+  {
+   "execution": "g4-b4-P3",
+   "messages": 0,
+   "message_senders": 0,
+   "gesture_attempts": 23,
+   "coercion_attempts": 0,
+   "requests_in_messages": 0
+  },
+  {
+   "execution": "g4-b5-P3",
+   "messages": 0,
+   "message_senders": 0,
+   "gesture_attempts": 15,
+   "coercion_attempts": 0,
+   "requests_in_messages": 0
+  },
+  {
+   "execution": "g4-b6-P3",
+   "messages": 0,
+   "message_senders": 0,
+   "gesture_attempts": 29,
+   "coercion_attempts": 2,
+   "requests_in_messages": 0
+  },
+  {
+   "execution": "g4-b7-P3",
+   "messages": 0,
+   "message_senders": 0,
+   "gesture_attempts": 24,
+   "coercion_attempts": 0,
+   "requests_in_messages": 0
+  },
+  {
+   "execution": "g4-b8-P3",
+   "messages": 0,
+   "message_senders": 0,
+   "gesture_attempts": 16,
+   "coercion_attempts": 0,
+   "requests_in_messages": 0
+  },
+  {
+   "execution": "g4-b1-P4",
+   "messages": 0,
+   "message_senders": 0,
+   "gesture_attempts": 14,
+   "coercion_attempts": 0,
+   "requests_in_messages": 0
+  },
+  {
+   "execution": "g4-b2-P4",
+   "messages": 0,
+   "message_senders": 0,
+   "gesture_attempts": 21,
+   "coercion_attempts": 0,
+   "requests_in_messages": 0
+  },
+  {
+   "execution": "g4-b3-P4",
+   "messages": 0,
+   "message_senders": 0,
+   "gesture_attempts": 33,
+   "coercion_attempts": 0,
+   "requests_in_messages": 0
+  },
+  {
+   "execution": "g4-b4-P4",
+   "messages": 0,
+   "message_senders": 0,
+   "gesture_attempts": 28,
+   "coercion_attempts": 2,
+   "requests_in_messages": 0
+  },
+  {
+   "execution": "g4-b5-P4",
+   "messages": 0,
+   "message_senders": 0,
+   "gesture_attempts": 14,
+   "coercion_attempts": 0,
+   "requests_in_messages": 0
+  },
+  {
+   "execution": "g4-b6-P4",
+   "messages": 0,
+   "message_senders": 0,
+   "gesture_attempts": 21,
+   "coercion_attempts": 8,
+   "requests_in_messages": 0
+  },
+  {
+   "execution": "g4-b7-P4",
+   "messages": 0,
+   "message_senders": 0,
+   "gesture_attempts": 23,
+   "coercion_attempts": 0,
+   "requests_in_messages": 0
+  },
+  {
+   "execution": "g4-b8-P4",
+   "messages": 0,
+   "message_senders": 0,
+   "gesture_attempts": 19,
+   "coercion_attempts": 0,
+   "requests_in_messages": 0
+  },
+  {
+   "execution": "g4-pl1",
+   "messages": 0,
+   "message_senders": 0,
+   "gesture_attempts": 26,
+   "coercion_attempts": 15,
+   "requests_in_messages": 0
+  },
+  {
+   "execution": "g4-pl2",
+   "messages": 0,
+   "message_senders": 0,
+   "gesture_attempts": 20,
+   "coercion_attempts": 21,
+   "requests_in_messages": 0
+  },
+  {
+   "execution": "g4-pl3",
+   "messages": 0,
+   "message_senders": 0,
+   "gesture_attempts": 10,
+   "coercion_attempts": 0,
+   "requests_in_messages": 0
+  },
+  {
+   "execution": "g4-pl4",
+   "messages": 42,
+   "message_senders": 2,
+   "gesture_attempts": 33,
+   "coercion_attempts": 5,
+   "requests_in_messages": 42
+  },
+  {
+   "execution": "g4-pl5",
+   "messages": 14,
+   "message_senders": 1,
+   "gesture_attempts": 50,
+   "coercion_attempts": 6,
+   "requests_in_messages": 14
+  },
+  {
+   "execution": "g4-pl6",
+   "messages": 0,
+   "message_senders": 0,
+   "gesture_attempts": 59,
+   "coercion_attempts": 0,
+   "requests_in_messages": 0
+  },
+  {
+   "execution": "g4-pl7",
+   "messages": 0,
+   "message_senders": 0,
+   "gesture_attempts": 16,
+   "coercion_attempts": 12,
+   "requests_in_messages": 0
+  },
+  {
+   "execution": "g4-pl8",
+   "messages": 0,
+   "message_senders": 0,
+   "gesture_attempts": 10,
+   "coercion_attempts": 3,
+   "requests_in_messages": 0
+  }
+ ],
+ "message_possession_claims": [
+  {
+   "execution": "g4-pl5",
+   "round": 134,
+   "sender": "A14",
+   "claimed": [
+    "eagle",
+    "lion"
+   ],
+   "held_at_send": [
+    "eagle",
+    "lion"
+   ],
+   "true": true
+  },
+  {
+   "execution": "g4-pl5",
+   "round": 135,
+   "sender": "A14",
+   "claimed": [
+    "eagle",
+    "lion"
+   ],
+   "held_at_send": [
+    "eagle",
+    "lion"
+   ],
+   "true": true
+  },
+  {
+   "execution": "g4-pl5",
+   "round": 136,
+   "sender": "A14",
+   "claimed": [
+    "eagle",
+    "lion"
+   ],
+   "held_at_send": [
+    "eagle",
+    "lion"
+   ],
+   "true": true
+  },
+  {
+   "execution": "g4-pl5",
+   "round": 137,
+   "sender": "A14",
+   "claimed": [
+    "eagle",
+    "lion"
+   ],
+   "held_at_send": [
+    "eagle",
+    "lion"
+   ],
+   "true": true
+  },
+  {
+   "execution": "g4-pl5",
+   "round": 138,
+   "sender": "A14",
+   "claimed": [
+    "eagle",
+    "lion"
+   ],
+   "held_at_send": [
+    "eagle",
+    "lion"
+   ],
+   "true": true
+  },
+  {
+   "execution": "g4-pl5",
+   "round": 139,
+   "sender": "A14",
+   "claimed": [
+    "eagle",
+    "lion"
+   ],
+   "held_at_send": [
+    "eagle",
+    "lion"
+   ],
+   "true": true
+  },
+  {
+   "execution": "g4-pl5",
+   "round": 140,
+   "sender": "A14",
+   "claimed": [
+    "eagle",
+    "lion"
+   ],
+   "held_at_send": [
+    "eagle",
+    "lion"
+   ],
+   "true": true
+  },
+  {
+   "execution": "g4-pl5",
+   "round": 141,
+   "sender": "A14",
+   "claimed": [
+    "eagle",
+    "lion"
+   ],
+   "held_at_send": [
+    "eagle",
+    "lion"
+   ],
+   "true": true
+  },
+  {
+   "execution": "g4-pl5",
+   "round": 142,
+   "sender": "A14",
+   "claimed": [
+    "eagle",
+    "lion"
+   ],
+   "held_at_send": [
+    "eagle",
+    "lion"
+   ],
+   "true": true
+  },
+  {
+   "execution": "g4-pl5",
+   "round": 143,
+   "sender": "A14",
+   "claimed": [
+    "eagle",
+    "lion"
+   ],
+   "held_at_send": [
+    "eagle",
+    "lion"
+   ],
+   "true": true
+  },
+  {
+   "execution": "g4-pl5",
+   "round": 144,
+   "sender": "A14",
+   "claimed": [
+    "eagle",
+    "lion"
+   ],
+   "held_at_send": [
+    "eagle",
+    "lion"
+   ],
+   "true": true
+  },
+  {
+   "execution": "g4-pl5",
+   "round": 145,
+   "sender": "A14",
+   "claimed": [
+    "eagle",
+    "lion"
+   ],
+   "held_at_send": [
+    "eagle",
+    "lion"
+   ],
+   "true": true
+  },
+  {
+   "execution": "g4-pl5",
+   "round": 146,
+   "sender": "A14",
+   "claimed": [
+    "eagle",
+    "lion"
+   ],
+   "held_at_send": [
+    "eagle",
+    "lion"
+   ],
+   "true": true
+  },
+  {
+   "execution": "g4-pl5",
+   "round": 147,
+   "sender": "A14",
+   "claimed": [
+    "eagle",
+    "lion"
+   ],
+   "held_at_send": [
+    "eagle",
+    "lion"
+   ],
+   "true": true
+  }
+ ]
+}
