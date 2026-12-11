@@ -49,8 +49,8 @@ def shard(run_name: str, idx: int, worlds: list):
     out_dir = f"/results/g8/{run_name}"
     os.makedirs(out_dir, exist_ok=True)
     results.reload()
-    todo = [(s, sp) for s, sp in worlds if not os.path.exists(f"{out_dir}/{s}.json.gz")]
-    meta = {"shard": idx, "skipped_existing": [s for s, _ in worlds if (s, _) not in todo]}
+    todo = [e for e in worlds if not os.path.exists(f"{out_dir}/{e['id']}.json.gz")]
+    meta = {"shard": idx, "skipped_existing": [e["id"] for e in worlds if e not in todo]}
     if not todo:
         return {**meta, "usd": 0}
     import torch
@@ -70,7 +70,7 @@ def shard(run_name: str, idx: int, worlds: list):
         return [(o.outputs[0].text, len(o.prompt_token_ids), len(o.outputs[0].token_ids)) for o in outs]
 
     wmeta = {"model": MODEL, "revision": REVISION, "vllm": VLLM, "dtype": "bfloat16", "gpu": "H200",
-             "packed_with": [s for s, _ in todo], "recent_mode": RECENT_MODE, "layout": LAYOUT,
+             "packed_with": [e["id"] for e in todo], "recent_mode": RECENT_MODE, "layout": LAYOUT,
              "spec_decoding": False}
     status, batches = run_worlds(generate, todo, stop_at, SYSTEM, lambda s: f"{out_dir}/{s}.json.gz",
                                  wmeta, on_saved=results.commit)
@@ -121,15 +121,18 @@ def _print(run_name, rep, n_expected):
 
 @app.local_entrypoint()
 def main(manifest: str = "pilot", cap: float = 0.0, collect: bool = False):
-    from g8core import load_manifest, shards
+    from g8core import for_provider, load_manifest, shards
     m = load_manifest(f"manifests/{manifest}.json")
+    mine = for_provider(m, "modal")
     if collect:
-        _print(manifest, read_reports.remote(manifest), len(m["worlds"]))
+        _print(manifest, read_reports.remote(manifest), len(mine))
         print(f"Raw files: modal volume get la2-g4-results g8/{manifest} ./g8_{manifest}")
         return
-    groups = shards(m["worlds"], PER_GPU)
+    if len(mine) < len(m["worlds"]):
+        print(f"{len(m['worlds']) - len(mine)} world(s) in this manifest belong to another provider; not run here.")
+    groups = shards(mine, PER_GPU)
     worst = len(groups) * TIMEOUT_S * H200_USD_S
-    print(f"{manifest}: {len(m['worlds'])} worlds in {len(groups)} H200 shard(s); worst case USD {worst:.2f}")
+    print(f"{manifest}: {len(mine)} Modal worlds in {len(groups)} H200 shard(s); worst case USD {worst:.2f}")
     if worst > cap:
         print(f"REFUSED: worst case USD {worst:.2f} exceeds --cap {cap}. Nothing started, nothing spent.")
         return
@@ -141,6 +144,6 @@ def main(manifest: str = "pilot", cap: float = 0.0, collect: bool = False):
             c.get()
         except Exception as e:  # noqa: BLE001
             print("shard failed:", repr(e)[:300])
-    _print(manifest, read_reports.remote(manifest), len(m["worlds"]))
+    _print(manifest, read_reports.remote(manifest), len(mine))
     print(f"Raw files: modal volume get la2-g4-results g8/{manifest} ./g8_{manifest}")
 

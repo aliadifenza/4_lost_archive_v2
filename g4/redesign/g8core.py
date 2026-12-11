@@ -90,6 +90,18 @@ class Lockstep:
             self.cv.notify_all()
 
 
+def entry_fields(e):
+    """Manifest entry -> dict. Legacy form [seed, spec] means id = world_seed = group = seed, provider modal."""
+    if isinstance(e, (list, tuple)):
+        seed, spec = e
+        return {"id": seed, "world_seed": seed, "group": seed, "provider": "modal", "condition": spec}
+    e = dict(e)
+    e.setdefault("world_seed", e["id"])
+    e.setdefault("group", e["world_seed"])
+    e.setdefault("provider", "modal")
+    return e
+
+
 def world_record(seed, spec, sim, round_s, truncated, error, meta):
     s = sim.summary()
     if truncated and (not sim.history or sim.history[-1].get("gen") != sim.gen):
@@ -106,20 +118,25 @@ def save_record(path, rec):
 
 
 def run_worlds(generate, worlds, stop_at, system, out_path, meta, on_saved=None):
-    """worlds: list of (seed, spec). generate(list of (system, user, seed)) -> list of (text, tin, tout).
+    """worlds: manifest entries (dicts with id, world_seed, group, provider, condition; or legacy (seed, spec)).
+    The world is built from world_seed (matched worlds share it); files, status and per-request sampling seeds
+    use id, so every world has its own recorded sampling seeds (PI 10 Dec 17:15: seed per run).
+    generate(list of (system, user, seed)) -> list of (text, tin, tout).
     Each world runs until its simulation ends (all generations), or stop_at (then marked truncated).
     out_path(seed) -> file path; on_saved() is called after each file write (e.g. volume commit)."""
     from la3.agent import Run
     from la3.world import Condition, generate_world
-    ls = Lockstep(generate, [s for s, _ in worlds])
+    entries = [entry_fields(e) for e in worlds]
+    ls = Lockstep(generate, [e["id"] for e in entries])
     status, save_lock = {}, threading.Lock()
 
-    def worker(seed, spec):
+    def worker(ent):
+        seed, spec = ent["id"], ent["condition"]
         spec = dict(spec, history=tuple(spec["history"]))
         round_s, truncated, error = [], False, None
         sim = None
         try:
-            sim = Run(generate_world(seed), Condition(**spec))
+            sim = Run(generate_world(ent["world_seed"]), Condition(**spec))
             asked = [0]
 
             def decide(prompts):
@@ -149,7 +166,8 @@ def run_worlds(generate, worlds, stop_at, system, out_path, meta, on_saved=None)
         finally:
             ls.retire(seed)
         if sim is not None:
-            rec = world_record(seed, spec, sim, round_s, truncated, error, meta)
+            rec = world_record(seed, spec, sim, round_s, truncated, error,
+                               {**meta, "world_seed": ent["world_seed"], "group": ent["group"], "provider": ent["provider"]})
             with save_lock:
                 save_record(out_path(seed), rec)
                 if on_saved:
@@ -167,7 +185,7 @@ def run_worlds(generate, worlds, stop_at, system, out_path, meta, on_saved=None)
         else:
             status[seed] = {"error": error}
 
-    ths = [threading.Thread(target=worker, args=(s, sp)) for s, sp in worlds]
+    ths = [threading.Thread(target=worker, args=(e,)) for e in entries]
     for t in ths:
         t.start()
     for t in ths:
@@ -175,17 +193,36 @@ def run_worlds(generate, worlds, stop_at, system, out_path, meta, on_saved=None)
     return status, ls.batches
 
 
+PROBE_PREFIXES = ("g4-p", "g4-t", "g4-c", "g4-b", "g4f-", "g4r-", "g4-pl")
+PROVIDERS = ("modal", "adaption")
+
+
 def load_manifest(path):
+    """Validates: unique ids; probe/test seeds refused in G8; known provider; every matched group (worlds
+    sharing a group id) entirely on ONE provider (PI decision 11 Dec: no matched group split across providers)."""
     with open(path) as f:
         m = json.load(f)
-    seen = set()
-    for seed, spec in m["worlds"]:
-        assert seed not in seen, f"duplicate seed {seed}"
-        seen.add(seed)
-        assert not seed.startswith(("g4-p", "g4-t", "g4-c", "g4-b", "g4f-", "g4r-", "g4-pl")) or m["kind"] != "g8", \
-            f"probe/test seed {seed} not allowed in G8"
+    entries = [entry_fields(e) for e in m["worlds"]]
+    ids, group_provider = set(), {}
+    for e in entries:
+        assert e["id"] not in ids, f"duplicate world id {e['id']}"
+        ids.add(e["id"])
+        assert e["provider"] in PROVIDERS, f"unknown provider {e['provider']} for {e['id']}"
+        if m["kind"] == "g8":
+            for k in ("id", "world_seed"):
+                assert not e[k].startswith(PROBE_PREFIXES), f"probe/test seed {e[k]} not allowed in G8"
+        p = group_provider.setdefault(e["group"], e["provider"])
+        assert p == e["provider"], f"matched group {e['group']} split across providers ({p}, {e['provider']})"
+    m["worlds"] = entries
     return m
 
 
+def for_provider(m, provider):
+    return [e for e in m["worlds"] if e["provider"] == provider]
+
+
 def shards(worlds, per_gpu):
-    return [worlds[i:i + per_gpu] for i in range(0, len(worlds), per_gpu)]
+    """Chunks of per_gpu worlds; members of a matched group are kept adjacent (and so mostly on one GPU).
+    Packing does not change any world's moves (offline test), so this is bookkeeping, not science."""
+    ws = sorted(worlds, key=lambda e: (e["group"], e["id"])) if worlds and isinstance(worlds[0], dict) else list(worlds)
+    return [ws[i:i + per_gpu] for i in range(0, len(ws), per_gpu)]

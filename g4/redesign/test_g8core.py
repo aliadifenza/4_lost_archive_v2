@@ -44,7 +44,9 @@ def run(worlds, stop_in=600):
     d = tempfile.mkdtemp()
     path = lambda s: os.path.join(d, f"{s}.json.gz")
     status, batches = run_worlds(fake_generate, worlds, time.time() + stop_in, SYSTEM, path, {"test": True})
-    recs = {s: json.load(gzip.open(path(s), "rt")) for s, _ in worlds if os.path.exists(path(s))}
+    from g8core import entry_fields
+    ids = [entry_fields(w)["id"] for w in worlds]
+    recs = {s: json.load(gzip.open(path(s), "rt")) for s in ids if os.path.exists(path(s))}
     return status, batches, recs
 
 
@@ -94,6 +96,30 @@ def main():
     c6 &= [len(x) for x in shards(list(range(19)), 8)] == [8, 8, 3]
     print(f"[{'PASS' if c6 else 'FAIL'}] probe seeds refused in G8 manifest; sharding")
     ok &= c6
+    # 7. matched groups: same world_seed across conditions -> same starting world, own ids and sampling seeds
+    mg = [{"id": "m-1-S", "world_seed": "m-1", "group": "m-1", "condition": spec(horizon=6)},
+          {"id": "m-1-silent", "world_seed": "m-1", "group": "m-1", "condition": spec(history=[], horizon=6)}]
+    _, _, rc = run(mg)
+    a, b = rc["m-1-S"], rc["m-1-silent"]
+    c7 = (a["world_seed"] == b["world_seed"] == "m-1" and a["log"][0] == b["log"][0]
+          and {c["req_seed"] for c in a["calls"]} != {c["req_seed"] for c in b["calls"]})
+    print(f"[{'PASS' if c7 else 'FAIL'}] matched group: same start world, own sampling seeds")
+    ok &= c7
+    # 8. a matched group split across providers is refused; provider filter
+    json.dump({"kind": "g8", "worlds": [dict(mg[0], provider="modal"), dict(mg[1], provider="adaption")]}, open(p, "w"))
+    try:
+        load_manifest(p)
+        c8 = False
+    except AssertionError as e:
+        c8 = "split across providers" in str(e)
+    json.dump({"kind": "g8", "worlds": [dict(mg[0], provider="adaption"), dict(mg[1], provider="adaption"),
+                                        {"id": "m-2", "condition": spec()}]}, open(p, "w"))
+    from g8core import for_provider
+    m = load_manifest(p)
+    c8 &= [e["id"] for e in for_provider(m, "adaption")] == ["m-1-S", "m-1-silent"] and \
+        [e["id"] for e in for_provider(m, "modal")] == ["m-2"]
+    print(f"[{'PASS' if c8 else 'FAIL'}] split group refused; worlds routed by provider")
+    ok &= c8
     print("ALL PASS" if ok else "SOME FAILED")
 
 
