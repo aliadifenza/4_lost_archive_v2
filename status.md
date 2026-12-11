@@ -612,3 +612,9 @@ Request (Qualam via PI, 18:13): pack several worlds per GPU, speculative decodin
 - Change in `la3/agent.py`: RECENT_MODE = "chunk" — prisoners now see their last 20–39 rounds (window grows to 39, then drops back to 20 every 20 rounds) instead of exactly the last 20. Memory layout unchanged ("table"); "log" variant kept in code, off.
 - Note for the paper/G5 freeze: recent-memory window is 20–39 rounds, not 20.
 - Tests: la3 fixtures 16/16, walk 10/10, packed = alone identical. Expected saving ~1.3–1.6× on top of packing [LOW]; to be confirmed in the pilot.
+
+### 2026-12-11 08:35 — G8 runner BUILT and tested offline (Claude); pilot READY, not run
+- `g4/redesign/run_g8.py` + `g8core.py`: 8 worlds per H200 in lockstep, T 1.0 / top_p 0.95 / top_k 64 with per-request recorded seeds, full raw record per world (every call + engine log) saved to Modal volume `la2-g4-results/g8/<manifest>/` the moment it ends, resume-safe, `--detach`, refuses to start if worst case > `--cap`. Records per-batch token stats (diagnoses the 6.8→28 s growth). Speculative decoding off (PI decision pending).
+- Offline tests (`test_g8core.py`, fake model): all pass — packed = alone identical (4/4), request seeds on every call, broken world isolated, stop guard saves truncated worlds, probe seeds refused in G8 manifests. la3 fixtures 16/16.
+- Pilot manifest `manifests/pilot.json`: 8 worlds g4-pl1..8 (probe-only, excluded from G8), generation 1, 200 rounds: S open, S private, silent, inert S, ×2. Worst case USD 8.73 (one H200, 100-min stop). Needs PI authorization.
+- Open for PI: star wording (draft offered: "The {m} medallion belongs in the {s} socket of the Archive door."), pack-bench JSON for diagnosis.
