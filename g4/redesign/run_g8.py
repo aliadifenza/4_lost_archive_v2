@@ -119,6 +119,21 @@ def _print(run_name, rep, n_expected):
     print("=== TO HERE ===")
 
 
+@app.function(image=cpu_image.add_local_python_source("la3", "g8core"), volumes={"/results": results},
+              timeout=TIMEOUT_S + 1800, retries=0)
+def coordinator(manifest: str, groups: list):
+    """α2 fix (11 Dec 17:07): the shards are spawned from the cloud, so the PI's Mac starts ONE job only
+    (with --detach Modal keeps only the last-triggered function alive if the local client disconnects)."""
+    calls = [shard.spawn(manifest, i, g) for i, g in enumerate(groups)]
+    out = []
+    for c in calls:
+        try:
+            out.append(c.get())
+        except Exception as e:  # noqa: BLE001
+            out.append({"error": repr(e)[:300]})
+    return out
+
+
 @app.local_entrypoint()
 def main(manifest: str = "pilot", cap: float = 0.0, collect: bool = False):
     from g8core import for_provider, load_manifest, shards
@@ -136,14 +151,13 @@ def main(manifest: str = "pilot", cap: float = 0.0, collect: bool = False):
     if worst > cap:
         print(f"REFUSED: worst case USD {worst:.2f} exceeds --cap {cap}. Nothing started, nothing spent.")
         return
-    calls = [shard.spawn(manifest, i, g) for i, g in enumerate(groups)]
-    print(f"started {len(calls)} shard(s) at {datetime.now(timezone.utc).isoformat()}; waiting "
-          "(safe to close the laptop with --detach; then use ::collect later)")
-    for c in calls:
-        try:
-            c.get()
-        except Exception as e:  # noqa: BLE001
-            print("shard failed:", repr(e)[:300])
+    call = coordinator.spawn(manifest, groups)
+    print(f"started {len(groups)} shard(s) via one cloud coordinator at {datetime.now(timezone.utc).isoformat()}; "
+          "the Mac may now disconnect (with --detach). Collect later with --collect.")
+    try:
+        call.get()
+    except Exception as e:  # noqa: BLE001
+        print("coordinator ended:", repr(e)[:300])
     _print(manifest, read_reports.remote(manifest), len(mine))
     print(f"Raw files: modal volume get la2-g4-results g8/{manifest} ./g8_{manifest}")
 
