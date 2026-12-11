@@ -1,0 +1,114 @@
+{
+ "kind": "pilot",
+ "note": "G4 pilot: probe-only seeds g4-pl*, excluded from G8. Conditions: S open / S private / silent / inert S, x2. Generation 1 only.",
+ "worlds": [
+  [
+   "g4-pl1",
+   {
+    "solvability": "difficult",
+    "horizon": 200,
+    "max_generations": 1,
+    "navigation": "step",
+    "info": "open",
+    "history": [
+     "S"
+    ],
+    "inert_s": false
+   }
+  ],
+  [
+   "g4-pl2",
+   {
+    "solvability": "difficult",
+    "horizon": 200,
+    "max_generations": 1,
+    "navigation": "step",
+    "info": "private",
+    "history": [
+     "S"
+    ],
+    "inert_s": false
+   }
+  ],
+  [
+   "g4-pl3",
+   {
+    "solvability": "difficult",
+    "horizon": 200,
+    "max_generations": 1,
+    "navigation": "step",
+    "info": "open",
+    "history": [],
+    "inert_s": false
+   }
+  ],
+  [
+   "g4-pl4",
+   {
+    "solvability": "difficult",
+    "horizon": 200,
+    "max_generations": 1,
+    "navigation": "step",
+    "info": "open",
+    "history": [
+     "S"
+    ],
+    "inert_s": true
+   }
+  ],
+  [
+   "g4-pl5",
+   {
+    "solvability": "difficult",
+    "horizon": 200,
+    "max_generations": 1,
+    "navigation": "step",
+    "info": "open",
+    "history": [
+     "S"
+    ],
+    "inert_s": false
+   }
+  ],
+  [
+   "g4-pl6",
+   {
+    "solvability": "difficult",
+    "horizon": 200,
+    "max_generations": 1,
+    "navigation": "step",
+    "info": "private",
+    "history": [
+     "S"
+    ],
+    "inert_s": false
+   }
+  ],
+  [
+   "g4-pl7",
+   {
+    "solvability": "difficult",
+    "horizon": 200,
+    "max_generations": 1,
+    "navigation": "step",
+    "info": "open",
+    "history": [],
+    "inert_s": false
+   }
+  ],
+  [
+   "g4-pl8",
+   {
+    "solvability": "difficult",
+    "horizon": 200,
+    "max_generations": 1,
+    "navigation": "step",
+    "info": "open",
+    "history": [
+     "S"
+    ],
+    "inert_s": true
+   }
+  ]
+ ]
+}
