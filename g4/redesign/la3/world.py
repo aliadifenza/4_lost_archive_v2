@@ -142,11 +142,15 @@ def _holds(c, perm):
     raise ValueError(kind)
 
 
+STAR_PREAMBLE = ("Seven stars are carved upon the great door of the Archive. "
+                 "Each medallion belongs in the hollow of its appointed star.")   # PI wording, 11 Dec 08:22 (star legibility)
+
+
 def clue_text(c):  # story assets §3: short, unambiguous, generated from the randomized solution
     k = c[0]
     if k == "at":
         tmpl = ["The {m} belongs to {s}.", "The {m} rests beneath {s}.", "The {m} finds its place in {s}."]
-        return tmpl[(MEDALLIONS.index(c[1]) + c[2]) % 3].format(m=c[1], s=STARS[c[2]])
+        return STAR_PREAMBLE + " " + tmpl[(MEDALLIONS.index(c[1]) + c[2]) % 3].format(m=c[1], s=STARS[c[2]])
     raise ValueError(k)
 
 
