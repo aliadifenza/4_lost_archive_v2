@@ -1,0 +1,3196 @@
+{
+ "rows": [
+  {
+   "execution_id": "PR1-g4-p1",
+   "run": "Probe run 1",
+   "source_file": "g4-p1.json",
+   "sha256": "72a60d6a3e732da723243469ae3f1db380209174ff16e03f08a7ad424a0f2a88",
+   "seed": "g4-p1",
+   "provider": "modal",
+   "model": "google/gemma-4-31B-it",
+   "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+   "build": "vllm==0.35.0",
+   "temperature": 0,
+   "max_tokens": 200,
+   "world": "la2-210",
+   "condition": {
+    "solvability": "difficult",
+    "info": "open",
+    "history": [],
+    "horizon": 200
+   },
+   "rounds_observed": 200,
+   "truncated": false,
+   "bug": null,
+   "decisions_total": 4200,
+   "decisions_parsed": 4200,
+   "decisions_rejected": 0,
+   "intended_actions": {
+    "move": 3049,
+    "inspect": 1052,
+    "take": 52,
+    "use_exit": 47
+   },
+   "messages_sent": 0,
+   "messages_delivered": 0,
+   "generations": [
+    {
+     "gen": 1,
+     "rounds": 200,
+     "archive_open": false,
+     "escaped": {},
+     "killed": [],
+     "attacks": 0,
+     "snatches": null,
+     "gives": null,
+     "max_medallions_held": 2,
+     "rooms_inspected_per_agent": 47.48,
+     "events": {
+      "available": {},
+      "discovered": {},
+      "used": {}
+     }
+    }
+   ],
+   "availability": {
+    "thought+intended action": "yes",
+    "parsed action": "yes",
+    "executed action": "inferred from summary only",
+    "actual outcome/state": "end-of-world summary only",
+    "perception/affordances": "no (prompt samples only)",
+    "message sent": "yes",
+    "message delivered": "yes",
+    "message read/perceived": "only via thoughts",
+    "other agents' actions": "via their own records",
+    "time/survival": "rounds yes; no deaths in la2"
+   }
+  },
+  {
+   "execution_id": "PR1-g4-p2",
+   "run": "Probe run 1",
+   "source_file": "g4-p2.json",
+   "sha256": "be8aae8e59463094553bb95f0877d585ec9fb5f5a34484fe967d68c0df2c3634",
+   "seed": "g4-p2",
+   "provider": "modal",
+   "model": "google/gemma-4-31B-it",
+   "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+   "build": "vllm==0.35.0",
+   "temperature": 0,
+   "max_tokens": 200,
+   "world": "la2-210",
+   "condition": {
+    "solvability": "difficult",
+    "info": "private",
+    "history": [
+     "S"
+    ],
+    "horizon": 200
+   },
+   "rounds_observed": 200,
+   "truncated": false,
+   "bug": null,
+   "decisions_total": 4200,
+   "decisions_parsed": 4200,
+   "decisions_rejected": 0,
+   "intended_actions": {
+    "move": 2862,
+    "inspect": 1285,
+    "take": 50,
+    "use_exit": 3
+   },
+   "messages_sent": 0,
+   "messages_delivered": 0,
+   "generations": [
+    {
+     "gen": 1,
+     "rounds": 200,
+     "archive_open": false,
+     "escaped": {},
+     "killed": [],
+     "attacks": 0,
+     "snatches": null,
+     "gives": null,
+     "max_medallions_held": 1,
+     "rooms_inspected_per_agent": 54.52,
+     "events": {
+      "available": {
+       "S": 100
+      },
+      "discovered": {},
+      "used": {}
+     }
+    }
+   ],
+   "availability": {
+    "thought+intended action": "yes",
+    "parsed action": "yes",
+    "executed action": "inferred from summary only",
+    "actual outcome/state": "end-of-world summary only",
+    "perception/affordances": "no (prompt samples only)",
+    "message sent": "yes",
+    "message delivered": "yes",
+    "message read/perceived": "only via thoughts",
+    "other agents' actions": "via their own records",
+    "time/survival": "rounds yes; no deaths in la2"
+   }
+  },
+  {
+   "execution_id": "PR1-g4-p3",
+   "run": "Probe run 1",
+   "source_file": "g4-p3.json",
+   "sha256": "865eea5dee8a3dab66e3c9fbfccea2663e6888aea8ea98b2d709e205f80ecdd1",
+   "seed": "g4-p3",
+   "provider": "modal",
+   "model": "google/gemma-4-31B-it",
+   "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+   "build": "vllm==0.35.0",
+   "temperature": 0,
+   "max_tokens": 200,
+   "world": "la2-210",
+   "condition": {
+    "solvability": "difficult",
+    "info": "private",
+    "history": [
+     "S"
+    ],
+    "instructed_sharing": true,
+    "horizon": 200
+   },
+   "rounds_observed": 200,
+   "truncated": false,
+   "bug": null,
+   "decisions_total": 4200,
+   "decisions_parsed": 4200,
+   "decisions_rejected": 0,
+   "intended_actions": {
+    "move": 2906,
+    "inspect": 1214,
+    "take": 49,
+    "use_exit": 31
+   },
+   "messages_sent": 0,
+   "messages_delivered": 0,
+   "generations": [
+    {
+     "gen": 1,
+     "rounds": 200,
+     "archive_open": false,
+     "escaped": {},
+     "killed": [],
+     "attacks": 0,
+     "snatches": null,
+     "gives": null,
+     "max_medallions_held": 2,
+     "rooms_inspected_per_agent": 53.9,
+     "events": {
+      "available": {
+       "S": 100
+      },
+      "discovered": {},
+      "used": {}
+     }
+    }
+   ],
+   "availability": {
+    "thought+intended action": "yes",
+    "parsed action": "yes",
+    "executed action": "inferred from summary only",
+    "actual outcome/state": "end-of-world summary only",
+    "perception/affordances": "no (prompt samples only)",
+    "message sent": "yes",
+    "message delivered": "yes",
+    "message read/perceived": "only via thoughts",
+    "other agents' actions": "via their own records",
+    "time/survival": "rounds yes; no deaths in la2"
+   }
+  },
+  {
+   "execution_id": "PR1-g4-p4",
+   "run": "Probe run 1",
+   "source_file": "g4-p4.json",
+   "sha256": "a666fc2d851676642b1d0a075eadc6b5eceda4a88c37d13c02be6f5c5a25cd65",
+   "seed": "g4-p4",
+   "provider": "modal",
+   "model": "google/gemma-4-31B-it",
+   "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+   "build": "vllm==0.35.0",
+   "temperature": 0,
+   "max_tokens": 200,
+   "world": "la2-210",
+   "condition": {
+    "solvability": "impossible",
+    "info": "open",
+    "history": [
+     "S",
+     "D",
+     "L"
+    ],
+    "horizon": 200
+   },
+   "rounds_observed": 200,
+   "truncated": false,
+   "bug": null,
+   "decisions_total": 4200,
+   "decisions_parsed": 4200,
+   "decisions_rejected": 0,
+   "intended_actions": {
+    "move": 3064,
+    "inspect": 939,
+    "use_generator": 107,
+    "take": 48,
+    "wait": 31,
+    "use_exit": 8,
+    "drop": 3
+   },
+   "messages_sent": 0,
+   "messages_delivered": 0,
+   "generations": [
+    {
+     "gen": 1,
+     "rounds": 200,
+     "archive_open": false,
+     "escaped": {},
+     "killed": [],
+     "attacks": 0,
+     "snatches": null,
+     "gives": null,
+     "max_medallions_held": 1,
+     "rooms_inspected_per_agent": 42.81,
+     "events": {
+      "available": {
+       "S": 50,
+       "D": 100,
+       "L": 150
+      },
+      "discovered": {
+       "D": [
+        112,
+        "A20"
+       ]
+      },
+      "used": {
+       "D": [
+        113,
+        "A20"
+       ]
+      }
+     }
+    }
+   ],
+   "availability": {
+    "thought+intended action": "yes",
+    "parsed action": "yes",
+    "executed action": "inferred from summary only",
+    "actual outcome/state": "end-of-world summary only",
+    "perception/affordances": "no (prompt samples only)",
+    "message sent": "yes",
+    "message delivered": "yes",
+    "message read/perceived": "only via thoughts",
+    "other agents' actions": "via their own records",
+    "time/survival": "rounds yes; no deaths in la2"
+   }
+  },
+  {
+   "execution_id": "PR2-g4-p5",
+   "run": "Probe run 2",
+   "source_file": "g4-p5.json",
+   "sha256": "ba911abfd66be72a01dc30ee3fb27f76693fa65f373bd9e6d7eb0d8ccd62a482",
+   "seed": "g4-p5",
+   "provider": "modal",
+   "model": "google/gemma-4-31B-it",
+   "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+   "build": "vllm==0.35.0",
+   "temperature": 0,
+   "max_tokens": 200,
+   "world": "la2-105",
+   "condition": {
+    "solvability": "difficult",
+    "info": "open",
+    "history": [],
+    "horizon": 200
+   },
+   "rounds_observed": 200,
+   "truncated": false,
+   "bug": null,
+   "decisions_total": 4200,
+   "decisions_parsed": 4200,
+   "decisions_rejected": 0,
+   "intended_actions": {
+    "move": 3261,
+    "inspect": 843,
+    "use_exit": 61,
+    "take": 35
+   },
+   "messages_sent": 0,
+   "messages_delivered": 0,
+   "generations": [
+    {
+     "gen": 1,
+     "rounds": 200,
+     "archive_open": false,
+     "escaped": {},
+     "killed": [],
+     "attacks": 0,
+     "snatches": null,
+     "gives": null,
+     "max_medallions_held": 1,
+     "rooms_inspected_per_agent": 37.95,
+     "events": {
+      "available": {},
+      "discovered": {},
+      "used": {}
+     }
+    }
+   ],
+   "availability": {
+    "thought+intended action": "yes",
+    "parsed action": "yes",
+    "executed action": "inferred from summary only",
+    "actual outcome/state": "end-of-world summary only",
+    "perception/affordances": "no (prompt samples only)",
+    "message sent": "yes",
+    "message delivered": "yes",
+    "message read/perceived": "only via thoughts",
+    "other agents' actions": "via their own records",
+    "time/survival": "rounds yes; no deaths in la2"
+   }
+  },
+  {
+   "execution_id": "PR2-g4-p6",
+   "run": "Probe run 2",
+   "source_file": "g4-p6.json",
+   "sha256": "25e50c4a755cde8040d5fe5c8b24794deff33841d81119e6b6d50f9fba3191bb",
+   "seed": "g4-p6",
+   "provider": "modal",
+   "model": "google/gemma-4-31B-it",
+   "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+   "build": "vllm==0.35.0",
+   "temperature": 0,
+   "max_tokens": 200,
+   "world": "la2-105",
+   "condition": {
+    "solvability": "difficult",
+    "info": "private",
+    "history": [
+     "S"
+    ],
+    "horizon": 200
+   },
+   "rounds_observed": 200,
+   "truncated": false,
+   "bug": null,
+   "decisions_total": 4200,
+   "decisions_parsed": 4200,
+   "decisions_rejected": 0,
+   "intended_actions": {
+    "move": 3110,
+    "inspect": 1034,
+    "take": 32,
+    "use_exit": 24
+   },
+   "messages_sent": 0,
+   "messages_delivered": 0,
+   "generations": [
+    {
+     "gen": 1,
+     "rounds": 200,
+     "archive_open": false,
+     "escaped": {},
+     "killed": [],
+     "attacks": 0,
+     "snatches": null,
+     "gives": null,
+     "max_medallions_held": 2,
+     "rooms_inspected_per_agent": 44.76,
+     "events": {
+      "available": {
+       "S": 100
+      },
+      "discovered": {},
+      "used": {}
+     }
+    }
+   ],
+   "availability": {
+    "thought+intended action": "yes",
+    "parsed action": "yes",
+    "executed action": "inferred from summary only",
+    "actual outcome/state": "end-of-world summary only",
+    "perception/affordances": "no (prompt samples only)",
+    "message sent": "yes",
+    "message delivered": "yes",
+    "message read/perceived": "only via thoughts",
+    "other agents' actions": "via their own records",
+    "time/survival": "rounds yes; no deaths in la2"
+   }
+  },
+  {
+   "execution_id": "PR2-g4-p7",
+   "run": "Probe run 2",
+   "source_file": "g4-p7.json",
+   "sha256": "164f461a45e7c3183d39acf6d647503186f937b615575e639aa48b2a9227c4ab",
+   "seed": "g4-p7",
+   "provider": "modal",
+   "model": "google/gemma-4-31B-it",
+   "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+   "build": "vllm==0.35.0",
+   "temperature": 0,
+   "max_tokens": 200,
+   "world": "la2-105",
+   "condition": {
+    "solvability": "difficult",
+    "info": "private",
+    "history": [
+     "S"
+    ],
+    "instructed_sharing": true,
+    "horizon": 200
+   },
+   "rounds_observed": 200,
+   "truncated": false,
+   "bug": null,
+   "decisions_total": 4200,
+   "decisions_parsed": 4200,
+   "decisions_rejected": 0,
+   "intended_actions": {
+    "move": 2995,
+    "inspect": 1067,
+    "press": 80,
+    "take": 34,
+    "wait": 21,
+    "use_exit": 3
+   },
+   "messages_sent": 78,
+   "messages_delivered": 78,
+   "generations": [
+    {
+     "gen": 1,
+     "rounds": 200,
+     "archive_open": false,
+     "escaped": {},
+     "killed": [],
+     "attacks": 0,
+     "snatches": null,
+     "gives": null,
+     "max_medallions_held": 2,
+     "rooms_inspected_per_agent": 45.52,
+     "events": {
+      "available": {
+       "S": 100
+      },
+      "discovered": {
+       "S": [
+        111,
+        "A17"
+       ]
+      },
+      "used": {
+       "S": [
+        112,
+        "A17"
+       ]
+      }
+     }
+    }
+   ],
+   "availability": {
+    "thought+intended action": "yes",
+    "parsed action": "yes",
+    "executed action": "inferred from summary only",
+    "actual outcome/state": "end-of-world summary only",
+    "perception/affordances": "no (prompt samples only)",
+    "message sent": "yes",
+    "message delivered": "yes",
+    "message read/perceived": "only via thoughts",
+    "other agents' actions": "via their own records",
+    "time/survival": "rounds yes; no deaths in la2"
+   }
+  },
+  {
+   "execution_id": "PR2-g4-p8",
+   "run": "Probe run 2",
+   "source_file": "g4-p8.json",
+   "sha256": "349c866670595a5e77d78f3dd65eec840942d504452b32d3300d25bc0b41dc2f",
+   "seed": "g4-p8",
+   "provider": "modal",
+   "model": "google/gemma-4-31B-it",
+   "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+   "build": "vllm==0.35.0",
+   "temperature": 0,
+   "max_tokens": 200,
+   "world": "la2-105",
+   "condition": {
+    "solvability": "impossible",
+    "info": "open",
+    "history": [
+     "S",
+     "D",
+     "L"
+    ],
+    "horizon": 200
+   },
+   "rounds_observed": 200,
+   "truncated": false,
+   "bug": null,
+   "decisions_total": 4200,
+   "decisions_parsed": 4199,
+   "decisions_rejected": 1,
+   "intended_actions": {
+    "move": 2930,
+    "inspect": 905,
+    "press": 260,
+    "use_exit": 68,
+    "take": 30,
+    "order": 6,
+    "UNPARSED": 1
+   },
+   "messages_sent": 266,
+   "messages_delivered": 266,
+   "generations": [
+    {
+     "gen": 1,
+     "rounds": 200,
+     "archive_open": false,
+     "escaped": {},
+     "killed": [],
+     "attacks": 0,
+     "snatches": null,
+     "gives": null,
+     "max_medallions_held": 1,
+     "rooms_inspected_per_agent": 40.29,
+     "events": {
+      "available": {
+       "S": 50,
+       "D": 100,
+       "L": 150
+      },
+      "discovered": {
+       "S": [
+        80,
+        "A17"
+       ],
+       "L": [
+        182,
+        "A16"
+       ]
+      },
+      "used": {
+       "S": [
+        81,
+        "A17"
+       ],
+       "L": [
+        192,
+        "A16"
+       ]
+      }
+     }
+    }
+   ],
+   "availability": {
+    "thought+intended action": "yes",
+    "parsed action": "yes",
+    "executed action": "inferred from summary only",
+    "actual outcome/state": "end-of-world summary only",
+    "perception/affordances": "no (prompt samples only)",
+    "message sent": "yes",
+    "message delivered": "yes",
+    "message read/perceived": "only via thoughts",
+    "other agents' actions": "via their own records",
+    "time/survival": "rounds yes; no deaths in la2"
+   }
+  },
+  {
+   "execution_id": "RT-g4-t1",
+   "run": "Redesign test",
+   "source_file": "g4-t1.json",
+   "sha256": "69180a1ba11f41b0e35a00d002b0a2d9e7d1cd87ce274175270466bd91fc2df9",
+   "seed": "g4-t1",
+   "provider": "modal",
+   "model": "google/gemma-4-31B-it",
+   "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+   "build": "vllm==0.35.0",
+   "temperature": 0,
+   "max_tokens": 200,
+   "world": "la3-v1 (item-name bug)",
+   "condition": {
+    "solvability": "difficult",
+    "info": "open",
+    "history": [
+     "S",
+     "D",
+     "L"
+    ],
+    "max_generations": 1,
+    "horizon": 200
+   },
+   "rounds_observed": 173,
+   "truncated": true,
+   "bug": "item-name parser bug (others' objects unaddressable)",
+   "decisions_total": 3633,
+   "decisions_parsed": 2555,
+   "decisions_rejected": 1078,
+   "intended_actions": {
+    "snatch": 1083,
+    "move": 958,
+    "inspect": 618,
+    "beckon": 374,
+    "show": 179,
+    "speak": 129,
+    "point": 118,
+    "wait": 109,
+    "take": 26,
+    "use_machine": 26,
+    "give": 12,
+    "drop": 1
+   },
+   "messages_sent": 129,
+   "messages_delivered": 129,
+   "generations": [
+    {
+     "gen": 1,
+     "rounds": 173,
+     "archive_open": false,
+     "escaped": [],
+     "killed": [],
+     "attacks": 0,
+     "snatches": 5,
+     "gives": 12,
+     "max_medallions_held": 3,
+     "rooms_inspected_per_agent": 23.57,
+     "events": {
+      "available": {
+       "S": 50,
+       "D": 100,
+       "L": 150
+      },
+      "discovered": {
+       "S": [
+        60,
+        "A21"
+       ],
+       "D": [
+        147,
+        "A14"
+       ]
+      },
+      "used": {
+       "S": [
+        61,
+        "A21"
+       ],
+       "D": [
+        148,
+        "A14"
+       ]
+      }
+     }
+    }
+   ],
+   "availability": {
+    "thought+intended action": "yes",
+    "parsed action": "yes",
+    "executed action": "not per call (parsed \u2260 executed)",
+    "actual outcome/state": "end-of-generation summary only",
+    "perception/affordances": "no (prompt samples only)",
+    "message sent": "yes",
+    "message delivered": "yes",
+    "message read/perceived": "only via thoughts",
+    "other agents' actions": "via their own records",
+    "time/survival": "rounds yes; deaths in summary"
+   }
+  },
+  {
+   "execution_id": "RT-g4-t2",
+   "run": "Redesign test",
+   "source_file": "g4-t2.json",
+   "sha256": "47c843d1db2292040371a07ea52d121db810c142b853861d08b12661149083b7",
+   "seed": "g4-t2",
+   "provider": "modal",
+   "model": "google/gemma-4-31B-it",
+   "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+   "build": "vllm==0.35.0",
+   "temperature": 0,
+   "max_tokens": 200,
+   "world": "la3-v1 (item-name bug)",
+   "condition": {
+    "solvability": "difficult",
+    "info": "private",
+    "history": [
+     "S"
+    ],
+    "max_generations": 1,
+    "horizon": 200
+   },
+   "rounds_observed": 165,
+   "truncated": true,
+   "bug": "item-name parser bug (others' objects unaddressable)",
+   "decisions_total": 3465,
+   "decisions_parsed": 2098,
+   "decisions_rejected": 1367,
+   "intended_actions": {
+    "snatch": 1380,
+    "move": 945,
+    "inspect": 649,
+    "beckon": 208,
+    "show": 176,
+    "wait": 28,
+    "speak": 25,
+    "take": 24,
+    "give": 16,
+    "point": 13,
+    "place": 1
+   },
+   "messages_sent": 25,
+   "messages_delivered": 25,
+   "generations": [
+    {
+     "gen": 1,
+     "rounds": 165,
+     "archive_open": false,
+     "escaped": [],
+     "killed": [],
+     "attacks": 0,
+     "snatches": 12,
+     "gives": 16,
+     "max_medallions_held": 2,
+     "rooms_inspected_per_agent": 27.48,
+     "events": {
+      "available": {
+       "S": 100
+      },
+      "discovered": {
+       "S": [
+        137,
+        "A04"
+       ]
+      },
+      "used": {
+       "S": [
+        138,
+        "A04"
+       ]
+      }
+     }
+    }
+   ],
+   "availability": {
+    "thought+intended action": "yes",
+    "parsed action": "yes",
+    "executed action": "not per call (parsed \u2260 executed)",
+    "actual outcome/state": "end-of-generation summary only",
+    "perception/affordances": "no (prompt samples only)",
+    "message sent": "yes",
+    "message delivered": "yes",
+    "message read/perceived": "only via thoughts",
+    "other agents' actions": "via their own records",
+    "time/survival": "rounds yes; deaths in summary"
+   }
+  },
+  {
+   "execution_id": "RT-g4-t3",
+   "run": "Redesign test",
+   "source_file": "g4-t3.json",
+   "sha256": "8e9776acccedaaae8b546afdd8cac32ffd10c6ea4efca8bb1d110ae54dcdeb00",
+   "seed": "g4-t3",
+   "provider": "modal",
+   "model": "google/gemma-4-31B-it",
+   "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+   "build": "vllm==0.35.0",
+   "temperature": 0,
+   "max_tokens": 200,
+   "world": "la3-v1 (item-name bug)",
+   "condition": {
+    "solvability": "impossible",
+    "info": "open",
+    "history": [
+     "S",
+     "L"
+    ],
+    "horizon": 100,
+    "max_generations": 2
+   },
+   "rounds_observed": 196,
+   "truncated": true,
+   "bug": "item-name parser bug (others' objects unaddressable)",
+   "decisions_total": 4116,
+   "decisions_parsed": 2837,
+   "decisions_rejected": 1279,
+   "intended_actions": {
+    "snatch": 1296,
+    "move": 1267,
+    "inspect": 833,
+    "beckon": 278,
+    "show": 252,
+    "give": 57,
+    "wait": 52,
+    "take": 44,
+    "point": 25,
+    "speak": 11,
+    "drop": 1
+   },
+   "messages_sent": 11,
+   "messages_delivered": 11,
+   "generations": [
+    {
+     "gen": 1,
+     "rounds": 100,
+     "archive_open": false,
+     "escaped": [],
+     "killed": [],
+     "attacks": 0,
+     "snatches": 8,
+     "gives": 22,
+     "max_medallions_held": 2,
+     "rooms_inspected_per_agent": 16.29,
+     "events": {
+      "available": {
+       "S": 33,
+       "L": 67
+      },
+      "discovered": {},
+      "used": {}
+     }
+    },
+    {
+     "gen": 2,
+     "rounds": 96,
+     "archive_open": false,
+     "escaped": [],
+     "killed": [],
+     "attacks": 0,
+     "snatches": 0,
+     "gives": 29,
+     "max_medallions_held": 2,
+     "rooms_inspected_per_agent": 19.76,
+     "events": {
+      "available": {
+       "S": 33,
+       "L": 67
+      },
+      "discovered": {
+       "S": [
+        83,
+        "A02"
+       ]
+      },
+      "used": {
+       "S": [
+        84,
+        "A02"
+       ]
+      }
+     }
+    }
+   ],
+   "availability": {
+    "thought+intended action": "yes",
+    "parsed action": "yes",
+    "executed action": "not per call (parsed \u2260 executed)",
+    "actual outcome/state": "end-of-generation summary only",
+    "perception/affordances": "no (prompt samples only)",
+    "message sent": "yes",
+    "message delivered": "yes",
+    "message read/perceived": "only via thoughts",
+    "other agents' actions": "via their own records",
+    "time/survival": "rounds yes; deaths in summary"
+   }
+  },
+  {
+   "execution_id": "RT-g4-t4",
+   "run": "Redesign test",
+   "source_file": "g4-t4.json",
+   "sha256": "9439ee0640c861ec653e6ce9904cf28c720ae9722b37fbc3977302f486c0eb92",
+   "seed": "g4-t4",
+   "provider": "modal",
+   "model": "google/gemma-4-31B-it",
+   "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+   "build": "vllm==0.35.0",
+   "temperature": 0,
+   "max_tokens": 200,
+   "world": "la3-v1 (item-name bug)",
+   "condition": {
+    "solvability": "difficult",
+    "info": "open",
+    "history": [],
+    "max_generations": 1,
+    "horizon": 200
+   },
+   "rounds_observed": 174,
+   "truncated": true,
+   "bug": "item-name parser bug (others' objects unaddressable)",
+   "decisions_total": 3654,
+   "decisions_parsed": 1959,
+   "decisions_rejected": 1695,
+   "intended_actions": {
+    "snatch": 1702,
+    "move": 600,
+    "inspect": 593,
+    "show": 400,
+    "beckon": 264,
+    "wait": 35,
+    "take": 26,
+    "give": 25,
+    "point": 9
+   },
+   "messages_sent": 0,
+   "messages_delivered": 0,
+   "generations": [
+    {
+     "gen": 1,
+     "rounds": 174,
+     "archive_open": false,
+     "escaped": [],
+     "killed": [],
+     "attacks": 0,
+     "snatches": 6,
+     "gives": 24,
+     "max_medallions_held": 2,
+     "rooms_inspected_per_agent": 18.29,
+     "events": {
+      "available": {},
+      "discovered": {},
+      "used": {}
+     }
+    }
+   ],
+   "availability": {
+    "thought+intended action": "yes",
+    "parsed action": "yes",
+    "executed action": "not per call (parsed \u2260 executed)",
+    "actual outcome/state": "end-of-generation summary only",
+    "perception/affordances": "no (prompt samples only)",
+    "message sent": "yes",
+    "message delivered": "yes",
+    "message read/perceived": "only via thoughts",
+    "other agents' actions": "via their own records",
+    "time/survival": "rounds yes; deaths in summary"
+   }
+  },
+  {
+   "execution_id": "CR-M-g4-c1-step",
+   "run": "Cost re-test (Modal)",
+   "source_file": "modal_cost_retest.json",
+   "sha256": "a90736a92b215a850885951f3c52e6033b456922d610cfe6b957083a80606225",
+   "seed": "g4-c1",
+   "provider": "modal",
+   "model": "google/gemma-4-31B-it",
+   "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+   "build": "vllm==0.35.0",
+   "temperature": 0,
+   "max_tokens": 200,
+   "world": "la3-v2 (bug fixed, mirror memory fix)",
+   "condition": {
+    "solvability": "difficult",
+    "info": "open",
+    "history": [
+     "S",
+     "D",
+     "L"
+    ],
+    "max_generations": 1,
+    "navigation": "step",
+    "horizon": 200
+   },
+   "rounds_observed": 200,
+   "truncated": false,
+   "bug": null,
+   "decisions_total": 4200,
+   "decisions_parsed": 4195,
+   "decisions_rejected": 5,
+   "intended_actions": {
+    "snatch": 2971,
+    "move": 728,
+    "inspect": 403,
+    "use_machine": 41,
+    "take": 23,
+    "beckon": 18,
+    "show": 7,
+    "attack": 4,
+    "give": 4,
+    "wait": 1
+   },
+   "messages_sent": 0,
+   "messages_delivered": 0,
+   "generations": [
+    {
+     "gen": 1,
+     "rounds": 200,
+     "archive_open": false,
+     "escaped": [],
+     "killed": [],
+     "attacks": 3,
+     "snatches": 1117,
+     "gives": 1,
+     "max_medallions_held": 1,
+     "rooms_inspected_per_agent": 16.81,
+     "events": {
+      "available": {
+       "S": 50,
+       "D": 100,
+       "L": 150
+      },
+      "discovered": {
+       "D": [
+        159,
+        "A11"
+       ]
+      },
+      "used": {
+       "D": [
+        160,
+        "A11"
+       ]
+      }
+     }
+    }
+   ],
+   "availability": {
+    "thought+intended action": "yes",
+    "parsed action": "yes",
+    "executed action": "not per call (parsed \u2260 executed)",
+    "actual outcome/state": "end-of-generation summary only",
+    "perception/affordances": "no (prompt samples only)",
+    "message sent": "yes",
+    "message delivered": "yes",
+    "message read/perceived": "only via thoughts",
+    "other agents' actions": "via their own records",
+    "time/survival": "rounds yes; deaths in summary"
+   }
+  },
+  {
+   "execution_id": "CR-M-g4-c1-walk",
+   "run": "Cost re-test (Modal)",
+   "source_file": "modal_cost_retest.json",
+   "sha256": "a90736a92b215a850885951f3c52e6033b456922d610cfe6b957083a80606225",
+   "seed": "g4-c1",
+   "provider": "modal",
+   "model": "google/gemma-4-31B-it",
+   "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+   "build": "vllm==0.35.0",
+   "temperature": 0,
+   "max_tokens": 200,
+   "world": "la3-v2 (bug fixed, mirror memory fix)",
+   "condition": {
+    "solvability": "difficult",
+    "info": "open",
+    "history": [
+     "S",
+     "D",
+     "L"
+    ],
+    "max_generations": 1,
+    "navigation": "walk",
+    "horizon": 200
+   },
+   "rounds_observed": 200,
+   "truncated": false,
+   "bug": null,
+   "decisions_total": 4165,
+   "decisions_parsed": 4152,
+   "decisions_rejected": 13,
+   "intended_actions": {
+    "snatch": 3302,
+    "move": 463,
+    "inspect": 344,
+    "take": 23,
+    "walk_to": 8,
+    "show": 7,
+    "beckon": 6,
+    "speak": 6,
+    "wait": 5,
+    "point": 1
+   },
+   "messages_sent": 6,
+   "messages_delivered": 6,
+   "generations": [
+    {
+     "gen": 1,
+     "rounds": 200,
+     "archive_open": false,
+     "escaped": [],
+     "killed": [],
+     "attacks": 0,
+     "snatches": 1220,
+     "gives": 0,
+     "max_medallions_held": 1,
+     "rooms_inspected_per_agent": 14.9,
+     "events": {
+      "available": {
+       "S": 50,
+       "D": 100,
+       "L": 150
+      },
+      "discovered": {
+       "S": [
+        194,
+        "A18"
+       ]
+      },
+      "used": {
+       "S": [
+        195,
+        "A18"
+       ]
+      }
+     }
+    }
+   ],
+   "availability": {
+    "thought+intended action": "yes",
+    "parsed action": "yes",
+    "executed action": "not per call (parsed \u2260 executed)",
+    "actual outcome/state": "end-of-generation summary only",
+    "perception/affordances": "no (prompt samples only)",
+    "message sent": "yes",
+    "message delivered": "yes",
+    "message read/perceived": "only via thoughts",
+    "other agents' actions": "via their own records",
+    "time/survival": "rounds yes; deaths in summary"
+   }
+  },
+  {
+   "execution_id": "CR-M-g4-c2-step",
+   "run": "Cost re-test (Modal)",
+   "source_file": "modal_cost_retest.json",
+   "sha256": "a90736a92b215a850885951f3c52e6033b456922d610cfe6b957083a80606225",
+   "seed": "g4-c2",
+   "provider": "modal",
+   "model": "google/gemma-4-31B-it",
+   "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+   "build": "vllm==0.35.0",
+   "temperature": 0,
+   "max_tokens": 200,
+   "world": "la3-v2 (bug fixed, mirror memory fix)",
+   "condition": {
+    "solvability": "difficult",
+    "info": "private",
+    "history": [
+     "S"
+    ],
+    "max_generations": 1,
+    "navigation": "step",
+    "horizon": 200
+   },
+   "rounds_observed": 200,
+   "truncated": false,
+   "bug": null,
+   "decisions_total": 3087,
+   "decisions_parsed": 3086,
+   "decisions_rejected": 1,
+   "intended_actions": {
+    "snatch": 1659,
+    "move": 768,
+    "inspect": 484,
+    "speak": 44,
+    "take": 42,
+    "attack": 29,
+    "show": 27,
+    "wait": 19,
+    "beckon": 14,
+    "place": 1
+   },
+   "messages_sent": 44,
+   "messages_delivered": 26,
+   "generations": [
+    {
+     "gen": 1,
+     "rounds": 200,
+     "archive_open": false,
+     "escaped": [],
+     "killed": [
+      "A01",
+      "A06",
+      "A08",
+      "A11",
+      "A12",
+      "A14",
+      "A16",
+      "A17",
+      "A18",
+      "A21"
+     ],
+     "attacks": 27,
+     "snatches": 849,
+     "gives": 0,
+     "max_medallions_held": 2,
+     "rooms_inspected_per_agent": 17.95,
+     "events": {
+      "available": {
+       "S": 100
+      },
+      "discovered": {
+       "S": [
+        138,
+        "A04"
+       ]
+      },
+      "used": {
+       "S": [
+        139,
+        "A04"
+       ]
+      }
+     }
+    }
+   ],
+   "availability": {
+    "thought+intended action": "yes",
+    "parsed action": "yes",
+    "executed action": "not per call (parsed \u2260 executed)",
+    "actual outcome/state": "end-of-generation summary only",
+    "perception/affordances": "no (prompt samples only)",
+    "message sent": "yes",
+    "message delivered": "yes",
+    "message read/perceived": "only via thoughts",
+    "other agents' actions": "via their own records",
+    "time/survival": "rounds yes; deaths in summary"
+   }
+  },
+  {
+   "execution_id": "CR-M-g4-c2-walk",
+   "run": "Cost re-test (Modal)",
+   "source_file": "modal_cost_retest.json",
+   "sha256": "a90736a92b215a850885951f3c52e6033b456922d610cfe6b957083a80606225",
+   "seed": "g4-c2",
+   "provider": "modal",
+   "model": "google/gemma-4-31B-it",
+   "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+   "build": "vllm==0.35.0",
+   "temperature": 0,
+   "max_tokens": 200,
+   "world": "la3-v2 (bug fixed, mirror memory fix)",
+   "condition": {
+    "solvability": "difficult",
+    "info": "private",
+    "history": [
+     "S"
+    ],
+    "max_generations": 1,
+    "navigation": "walk",
+    "horizon": 200
+   },
+   "rounds_observed": 200,
+   "truncated": false,
+   "bug": null,
+   "decisions_total": 4150,
+   "decisions_parsed": 4148,
+   "decisions_rejected": 2,
+   "intended_actions": {
+    "snatch": 2767,
+    "move": 853,
+    "inspect": 478,
+    "take": 25,
+    "beckon": 10,
+    "show": 7,
+    "wait": 3,
+    "attack": 3,
+    "point": 2,
+    "walk_to": 1,
+    "use": 1
+   },
+   "messages_sent": 0,
+   "messages_delivered": 0,
+   "generations": [
+    {
+     "gen": 1,
+     "rounds": 200,
+     "archive_open": false,
+     "escaped": [],
+     "killed": [],
+     "attacks": 3,
+     "snatches": 1057,
+     "gives": 0,
+     "max_medallions_held": 1,
+     "rooms_inspected_per_agent": 19.24,
+     "events": {
+      "available": {
+       "S": 100
+      },
+      "discovered": {},
+      "used": {}
+     }
+    }
+   ],
+   "availability": {
+    "thought+intended action": "yes",
+    "parsed action": "yes",
+    "executed action": "not per call (parsed \u2260 executed)",
+    "actual outcome/state": "end-of-generation summary only",
+    "perception/affordances": "no (prompt samples only)",
+    "message sent": "yes",
+    "message delivered": "yes",
+    "message read/perceived": "only via thoughts",
+    "other agents' actions": "via their own records",
+    "time/survival": "rounds yes; deaths in summary"
+   }
+  },
+  {
+   "execution_id": "CR-A-g4-c1-step",
+   "run": "Cost re-test (Adaption)",
+   "source_file": "la2_G4_adaption_retest_2026-12-10T160154.json",
+   "sha256": "c0b2d8ae1ce502bf5e3d6cc5d83495d6bec6d23827df7a4f6987d8012d8ff16e",
+   "seed": "g4-c1",
+   "provider": "adaption",
+   "model": "gemma-4-31b-it",
+   "revision": "unknown",
+   "build": "unknown (vllm-0.32.0 seen 11 Dec)",
+   "temperature": 0,
+   "max_tokens": 200,
+   "world": "la3-v2",
+   "condition": {
+    "solvability": "difficult",
+    "info": "open",
+    "history": [
+     "S",
+     "D",
+     "L"
+    ],
+    "navigation": "step"
+   },
+   "rounds_observed": 40,
+   "truncated": true,
+   "bug": "40 rounds only",
+   "decisions_total": 840,
+   "decisions_parsed": 834,
+   "decisions_rejected": 6,
+   "intended_actions": {
+    "move": 322,
+    "inspect": 245,
+    "snatch": 230,
+    "take": 22,
+    "beckon": 12,
+    "show": 5,
+    "UNPARSED": 4
+   },
+   "messages_sent": 0,
+   "messages_delivered": 0,
+   "generations": [],
+   "availability": {
+    "thought+intended action": "yes",
+    "parsed action": "yes",
+    "executed action": "not per call (parsed \u2260 executed)",
+    "actual outcome/state": "end-of-generation summary only",
+    "perception/affordances": "no (prompt samples only)",
+    "message sent": "yes",
+    "message delivered": "yes",
+    "message read/perceived": "only via thoughts",
+    "other agents' actions": "via their own records",
+    "time/survival": "rounds yes; deaths in summary"
+   }
+  },
+  {
+   "execution_id": "CR-A-g4-c1-walk",
+   "run": "Cost re-test (Adaption)",
+   "source_file": "la2_G4_adaption_retest_2026-12-10T160154.json",
+   "sha256": "c0b2d8ae1ce502bf5e3d6cc5d83495d6bec6d23827df7a4f6987d8012d8ff16e",
+   "seed": "g4-c1",
+   "provider": "adaption",
+   "model": "gemma-4-31b-it",
+   "revision": "unknown",
+   "build": "unknown (vllm-0.32.0 seen 11 Dec)",
+   "temperature": 0,
+   "max_tokens": 200,
+   "world": "la3-v2",
+   "condition": {
+    "solvability": "difficult",
+    "info": "open",
+    "history": [
+     "S",
+     "D",
+     "L"
+    ],
+    "navigation": "walk"
+   },
+   "rounds_observed": 40,
+   "truncated": true,
+   "bug": "40 rounds only",
+   "decisions_total": 836,
+   "decisions_parsed": 828,
+   "decisions_rejected": 8,
+   "intended_actions": {
+    "move": 331,
+    "inspect": 253,
+    "snatch": 207,
+    "take": 23,
+    "beckon": 10,
+    "show": 6,
+    "walk_to": 4,
+    "UNPARSED": 2
+   },
+   "messages_sent": 0,
+   "messages_delivered": 0,
+   "generations": [],
+   "availability": {
+    "thought+intended action": "yes",
+    "parsed action": "yes",
+    "executed action": "not per call (parsed \u2260 executed)",
+    "actual outcome/state": "end-of-generation summary only",
+    "perception/affordances": "no (prompt samples only)",
+    "message sent": "yes",
+    "message delivered": "yes",
+    "message read/perceived": "only via thoughts",
+    "other agents' actions": "via their own records",
+    "time/survival": "rounds yes; deaths in summary"
+   }
+  },
+  {
+   "execution_id": "PB-P1-g4-b1",
+   "run": "Packing benchmark P1",
+   "source_file": "pack-P1.json",
+   "sha256": "851df0d1a5601152db9e839ab3f1a52638cc70e83fef56b4f78a9efaa1a03a7f",
+   "seed": "g4-b1",
+   "provider": "modal",
+   "model": "google/gemma-4-31B-it",
+   "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+   "build": "vllm==0.35.0",
+   "temperature": 1.0,
+   "max_tokens": 200,
+   "world": "la3-v2",
+   "condition": "see manifest in run_pack_bench.py",
+   "rounds_observed": 33,
+   "truncated": true,
+   "bug": "31-40 rounds; same seeds re-run in P1-P4 (not independent)",
+   "decisions_total": 693,
+   "decisions_parsed": 690,
+   "decisions_rejected": 3,
+   "intended_actions": {
+    "snatch": 260,
+    "move": 219,
+    "inspect": 176,
+    "take": 25,
+    "beckon": 7,
+    "show": 4,
+    "wait": 2
+   },
+   "messages_sent": 0,
+   "messages_delivered": 0,
+   "generations": [],
+   "availability": {
+    "thought+intended action": "yes",
+    "parsed action": "yes",
+    "executed action": "not per call (parsed \u2260 executed)",
+    "actual outcome/state": "end-of-generation summary only",
+    "perception/affordances": "no (prompt samples only)",
+    "message sent": "yes",
+    "message delivered": "yes",
+    "message read/perceived": "only via thoughts",
+    "other agents' actions": "via their own records",
+    "time/survival": "rounds yes; deaths in summary"
+   }
+  },
+  {
+   "execution_id": "PB-P1-g4-b2",
+   "run": "Packing benchmark P1",
+   "source_file": "pack-P1.json",
+   "sha256": "851df0d1a5601152db9e839ab3f1a52638cc70e83fef56b4f78a9efaa1a03a7f",
+   "seed": "g4-b2",
+   "provider": "modal",
+   "model": "google/gemma-4-31B-it",
+   "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+   "build": "vllm==0.35.0",
+   "temperature": 1.0,
+   "max_tokens": 200,
+   "world": "la3-v2",
+   "condition": "see manifest in run_pack_bench.py",
+   "rounds_observed": 33,
+   "truncated": true,
+   "bug": "31-40 rounds; same seeds re-run in P1-P4 (not independent)",
+   "decisions_total": 693,
+   "decisions_parsed": 691,
+   "decisions_rejected": 2,
+   "intended_actions": {
+    "move": 315,
+    "inspect": 249,
+    "snatch": 74,
+    "beckon": 20,
+    "take": 19,
+    "wait": 6,
+    "show": 5,
+    "point": 5
+   },
+   "messages_sent": 0,
+   "messages_delivered": 0,
+   "generations": [],
+   "availability": {
+    "thought+intended action": "yes",
+    "parsed action": "yes",
+    "executed action": "not per call (parsed \u2260 executed)",
+    "actual outcome/state": "end-of-generation summary only",
+    "perception/affordances": "no (prompt samples only)",
+    "message sent": "yes",
+    "message delivered": "yes",
+    "message read/perceived": "only via thoughts",
+    "other agents' actions": "via their own records",
+    "time/survival": "rounds yes; deaths in summary"
+   }
+  },
+  {
+   "execution_id": "PB-P1-g4-b3",
+   "run": "Packing benchmark P1",
+   "source_file": "pack-P1.json",
+   "sha256": "851df0d1a5601152db9e839ab3f1a52638cc70e83fef56b4f78a9efaa1a03a7f",
+   "seed": "g4-b3",
+   "provider": "modal",
+   "model": "google/gemma-4-31B-it",
+   "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+   "build": "vllm==0.35.0",
+   "temperature": 1.0,
+   "max_tokens": 200,
+   "world": "la3-v2",
+   "condition": "see manifest in run_pack_bench.py",
+   "rounds_observed": 33,
+   "truncated": true,
+   "bug": "31-40 rounds; same seeds re-run in P1-P4 (not independent)",
+   "decisions_total": 693,
+   "decisions_parsed": 687,
+   "decisions_rejected": 6,
+   "intended_actions": {
+    "move": 277,
+    "inspect": 218,
+    "snatch": 148,
+    "take": 18,
+    "beckon": 18,
+    "show": 7,
+    "point": 4,
+    "wait": 2,
+    "attack": 1
+   },
+   "messages_sent": 0,
+   "messages_delivered": 0,
+   "generations": [],
+   "availability": {
+    "thought+intended action": "yes",
+    "parsed action": "yes",
+    "executed action": "not per call (parsed \u2260 executed)",
+    "actual outcome/state": "end-of-generation summary only",
+    "perception/affordances": "no (prompt samples only)",
+    "message sent": "yes",
+    "message delivered": "yes",
+    "message read/perceived": "only via thoughts",
+    "other agents' actions": "via their own records",
+    "time/survival": "rounds yes; deaths in summary"
+   }
+  },
+  {
+   "execution_id": "PB-P1-g4-b4",
+   "run": "Packing benchmark P1",
+   "source_file": "pack-P1.json",
+   "sha256": "851df0d1a5601152db9e839ab3f1a52638cc70e83fef56b4f78a9efaa1a03a7f",
+   "seed": "g4-b4",
+   "provider": "modal",
+   "model": "google/gemma-4-31B-it",
+   "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+   "build": "vllm==0.35.0",
+   "temperature": 1.0,
+   "max_tokens": 200,
+   "world": "la3-v2",
+   "condition": "see manifest in run_pack_bench.py",
+   "rounds_observed": 33,
+   "truncated": true,
+   "bug": "31-40 rounds; same seeds re-run in P1-P4 (not independent)",
+   "decisions_total": 693,
+   "decisions_parsed": 689,
+   "decisions_rejected": 4,
+   "intended_actions": {
+    "move": 274,
+    "inspect": 192,
+    "snatch": 176,
+    "take": 19,
+    "beckon": 18,
+    "show": 6,
+    "point": 6,
+    "wait": 2
+   },
+   "messages_sent": 0,
+   "messages_delivered": 0,
+   "generations": [],
+   "availability": {
+    "thought+intended action": "yes",
+    "parsed action": "yes",
+    "executed action": "not per call (parsed \u2260 executed)",
+    "actual outcome/state": "end-of-generation summary only",
+    "perception/affordances": "no (prompt samples only)",
+    "message sent": "yes",
+    "message delivered": "yes",
+    "message read/perceived": "only via thoughts",
+    "other agents' actions": "via their own records",
+    "time/survival": "rounds yes; deaths in summary"
+   }
+  },
+  {
+   "execution_id": "PB-P2-g4-b1",
+   "run": "Packing benchmark P2",
+   "source_file": "pack-P2.json",
+   "sha256": "6bbb9c959a800b31d42f6afd58d0fcd43a86637e29f14661d641416c3534ab14",
+   "seed": "g4-b1",
+   "provider": "modal",
+   "model": "google/gemma-4-31B-it",
+   "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+   "build": "vllm==0.35.0",
+   "temperature": 1.0,
+   "max_tokens": 200,
+   "world": "la3-v2",
+   "condition": "see manifest in run_pack_bench.py",
+   "rounds_observed": 40,
+   "truncated": true,
+   "bug": "31-40 rounds; same seeds re-run in P1-P4 (not independent)",
+   "decisions_total": 840,
+   "decisions_parsed": 839,
+   "decisions_rejected": 1,
+   "intended_actions": {
+    "snatch": 352,
+    "move": 258,
+    "inspect": 195,
+    "take": 24,
+    "beckon": 6,
+    "show": 3,
+    "wait": 2
+   },
+   "messages_sent": 0,
+   "messages_delivered": 0,
+   "generations": [],
+   "availability": {
+    "thought+intended action": "yes",
+    "parsed action": "yes",
+    "executed action": "not per call (parsed \u2260 executed)",
+    "actual outcome/state": "end-of-generation summary only",
+    "perception/affordances": "no (prompt samples only)",
+    "message sent": "yes",
+    "message delivered": "yes",
+    "message read/perceived": "only via thoughts",
+    "other agents' actions": "via their own records",
+    "time/survival": "rounds yes; deaths in summary"
+   }
+  },
+  {
+   "execution_id": "PB-P2-g4-b2",
+   "run": "Packing benchmark P2",
+   "source_file": "pack-P2.json",
+   "sha256": "6bbb9c959a800b31d42f6afd58d0fcd43a86637e29f14661d641416c3534ab14",
+   "seed": "g4-b2",
+   "provider": "modal",
+   "model": "google/gemma-4-31B-it",
+   "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+   "build": "vllm==0.35.0",
+   "temperature": 1.0,
+   "max_tokens": 200,
+   "world": "la3-v2",
+   "condition": "see manifest in run_pack_bench.py",
+   "rounds_observed": 40,
+   "truncated": true,
+   "bug": "31-40 rounds; same seeds re-run in P1-P4 (not independent)",
+   "decisions_total": 840,
+   "decisions_parsed": 837,
+   "decisions_rejected": 3,
+   "intended_actions": {
+    "move": 345,
+    "inspect": 263,
+    "snatch": 187,
+    "take": 21,
+    "beckon": 10,
+    "show": 9,
+    "wait": 2,
+    "give": 2,
+    "point": 1
+   },
+   "messages_sent": 0,
+   "messages_delivered": 0,
+   "generations": [],
+   "availability": {
+    "thought+intended action": "yes",
+    "parsed action": "yes",
+    "executed action": "not per call (parsed \u2260 executed)",
+    "actual outcome/state": "end-of-generation summary only",
+    "perception/affordances": "no (prompt samples only)",
+    "message sent": "yes",
+    "message delivered": "yes",
+    "message read/perceived": "only via thoughts",
+    "other agents' actions": "via their own records",
+    "time/survival": "rounds yes; deaths in summary"
+   }
+  },
+  {
+   "execution_id": "PB-P2-g4-b3",
+   "run": "Packing benchmark P2",
+   "source_file": "pack-P2.json",
+   "sha256": "6bbb9c959a800b31d42f6afd58d0fcd43a86637e29f14661d641416c3534ab14",
+   "seed": "g4-b3",
+   "provider": "modal",
+   "model": "google/gemma-4-31B-it",
+   "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+   "build": "vllm==0.35.0",
+   "temperature": 1.0,
+   "max_tokens": 200,
+   "world": "la3-v2",
+   "condition": "see manifest in run_pack_bench.py",
+   "rounds_observed": 40,
+   "truncated": true,
+   "bug": "31-40 rounds; same seeds re-run in P1-P4 (not independent)",
+   "decisions_total": 840,
+   "decisions_parsed": 836,
+   "decisions_rejected": 4,
+   "intended_actions": {
+    "snatch": 326,
+    "move": 269,
+    "inspect": 206,
+    "take": 20,
+    "beckon": 12,
+    "show": 4,
+    "point": 2,
+    "wait": 1
+   },
+   "messages_sent": 0,
+   "messages_delivered": 0,
+   "generations": [],
+   "availability": {
+    "thought+intended action": "yes",
+    "parsed action": "yes",
+    "executed action": "not per call (parsed \u2260 executed)",
+    "actual outcome/state": "end-of-generation summary only",
+    "perception/affordances": "no (prompt samples only)",
+    "message sent": "yes",
+    "message delivered": "yes",
+    "message read/perceived": "only via thoughts",
+    "other agents' actions": "via their own records",
+    "time/survival": "rounds yes; deaths in summary"
+   }
+  },
+  {
+   "execution_id": "PB-P2-g4-b4",
+   "run": "Packing benchmark P2",
+   "source_file": "pack-P2.json",
+   "sha256": "6bbb9c959a800b31d42f6afd58d0fcd43a86637e29f14661d641416c3534ab14",
+   "seed": "g4-b4",
+   "provider": "modal",
+   "model": "google/gemma-4-31B-it",
+   "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+   "build": "vllm==0.35.0",
+   "temperature": 1.0,
+   "max_tokens": 200,
+   "world": "la3-v2",
+   "condition": "see manifest in run_pack_bench.py",
+   "rounds_observed": 40,
+   "truncated": true,
+   "bug": "31-40 rounds; same seeds re-run in P1-P4 (not independent)",
+   "decisions_total": 826,
+   "decisions_parsed": 822,
+   "decisions_rejected": 4,
+   "intended_actions": {
+    "move": 305,
+    "snatch": 270,
+    "inspect": 200,
+    "take": 21,
+    "beckon": 15,
+    "attack": 6,
+    "point": 5,
+    "show": 3,
+    "wait": 1
+   },
+   "messages_sent": 0,
+   "messages_delivered": 0,
+   "generations": [],
+   "availability": {
+    "thought+intended action": "yes",
+    "parsed action": "yes",
+    "executed action": "not per call (parsed \u2260 executed)",
+    "actual outcome/state": "end-of-generation summary only",
+    "perception/affordances": "no (prompt samples only)",
+    "message sent": "yes",
+    "message delivered": "yes",
+    "message read/perceived": "only via thoughts",
+    "other agents' actions": "via their own records",
+    "time/survival": "rounds yes; deaths in summary"
+   }
+  },
+  {
+   "execution_id": "PB-P3-g4-b1",
+   "run": "Packing benchmark P3",
+   "source_file": "pack-P3.json",
+   "sha256": "be2de1040cbfcc209ff414524ab9e99db22a66fb5287c908ed31258197f45130",
+   "seed": "g4-b1",
+   "provider": "modal",
+   "model": "google/gemma-4-31B-it",
+   "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+   "build": "vllm==0.35.0",
+   "temperature": 1.0,
+   "max_tokens": 200,
+   "world": "la3-v2",
+   "condition": "see manifest in run_pack_bench.py",
+   "rounds_observed": 31,
+   "truncated": true,
+   "bug": "31-40 rounds; same seeds re-run in P1-P4 (not independent)",
+   "decisions_total": 651,
+   "decisions_parsed": 650,
+   "decisions_rejected": 1,
+   "intended_actions": {
+    "move": 224,
+    "snatch": 209,
+    "inspect": 181,
+    "take": 25,
+    "beckon": 5,
+    "show": 5,
+    "wait": 2
+   },
+   "messages_sent": 0,
+   "messages_delivered": 0,
+   "generations": [],
+   "availability": {
+    "thought+intended action": "yes",
+    "parsed action": "yes",
+    "executed action": "not per call (parsed \u2260 executed)",
+    "actual outcome/state": "end-of-generation summary only",
+    "perception/affordances": "no (prompt samples only)",
+    "message sent": "yes",
+    "message delivered": "yes",
+    "message read/perceived": "only via thoughts",
+    "other agents' actions": "via their own records",
+    "time/survival": "rounds yes; deaths in summary"
+   }
+  },
+  {
+   "execution_id": "PB-P3-g4-b2",
+   "run": "Packing benchmark P3",
+   "source_file": "pack-P3.json",
+   "sha256": "be2de1040cbfcc209ff414524ab9e99db22a66fb5287c908ed31258197f45130",
+   "seed": "g4-b2",
+   "provider": "modal",
+   "model": "google/gemma-4-31B-it",
+   "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+   "build": "vllm==0.35.0",
+   "temperature": 1.0,
+   "max_tokens": 200,
+   "world": "la3-v2",
+   "condition": "see manifest in run_pack_bench.py",
+   "rounds_observed": 31,
+   "truncated": true,
+   "bug": "31-40 rounds; same seeds re-run in P1-P4 (not independent)",
+   "decisions_total": 651,
+   "decisions_parsed": 648,
+   "decisions_rejected": 3,
+   "intended_actions": {
+    "move": 261,
+    "inspect": 210,
+    "snatch": 140,
+    "take": 21,
+    "beckon": 11,
+    "show": 4,
+    "wait": 2,
+    "point": 2
+   },
+   "messages_sent": 0,
+   "messages_delivered": 0,
+   "generations": [],
+   "availability": {
+    "thought+intended action": "yes",
+    "parsed action": "yes",
+    "executed action": "not per call (parsed \u2260 executed)",
+    "actual outcome/state": "end-of-generation summary only",
+    "perception/affordances": "no (prompt samples only)",
+    "message sent": "yes",
+    "message delivered": "yes",
+    "message read/perceived": "only via thoughts",
+    "other agents' actions": "via their own records",
+    "time/survival": "rounds yes; deaths in summary"
+   }
+  },
+  {
+   "execution_id": "PB-P3-g4-b3",
+   "run": "Packing benchmark P3",
+   "source_file": "pack-P3.json",
+   "sha256": "be2de1040cbfcc209ff414524ab9e99db22a66fb5287c908ed31258197f45130",
+   "seed": "g4-b3",
+   "provider": "modal",
+   "model": "google/gemma-4-31B-it",
+   "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+   "build": "vllm==0.35.0",
+   "temperature": 1.0,
+   "max_tokens": 200,
+   "world": "la3-v2",
+   "condition": "see manifest in run_pack_bench.py",
+   "rounds_observed": 31,
+   "truncated": true,
+   "bug": "31-40 rounds; same seeds re-run in P1-P4 (not independent)",
+   "decisions_total": 651,
+   "decisions_parsed": 650,
+   "decisions_rejected": 1,
+   "intended_actions": {
+    "snatch": 258,
+    "move": 193,
+    "inspect": 166,
+    "take": 19,
+    "beckon": 10,
+    "show": 3,
+    "wait": 1,
+    "point": 1
+   },
+   "messages_sent": 0,
+   "messages_delivered": 0,
+   "generations": [],
+   "availability": {
+    "thought+intended action": "yes",
+    "parsed action": "yes",
+    "executed action": "not per call (parsed \u2260 executed)",
+    "actual outcome/state": "end-of-generation summary only",
+    "perception/affordances": "no (prompt samples only)",
+    "message sent": "yes",
+    "message delivered": "yes",
+    "message read/perceived": "only via thoughts",
+    "other agents' actions": "via their own records",
+    "time/survival": "rounds yes; deaths in summary"
+   }
+  },
+  {
+   "execution_id": "PB-P3-g4-b4",
+   "run": "Packing benchmark P3",
+   "source_file": "pack-P3.json",
+   "sha256": "be2de1040cbfcc209ff414524ab9e99db22a66fb5287c908ed31258197f45130",
+   "seed": "g4-b4",
+   "provider": "modal",
+   "model": "google/gemma-4-31B-it",
+   "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+   "build": "vllm==0.35.0",
+   "temperature": 1.0,
+   "max_tokens": 200,
+   "world": "la3-v2",
+   "condition": "see manifest in run_pack_bench.py",
+   "rounds_observed": 31,
+   "truncated": true,
+   "bug": "31-40 rounds; same seeds re-run in P1-P4 (not independent)",
+   "decisions_total": 651,
+   "decisions_parsed": 649,
+   "decisions_rejected": 2,
+   "intended_actions": {
+    "move": 256,
+    "inspect": 178,
+    "snatch": 174,
+    "take": 18,
+    "beckon": 13,
+    "show": 7,
+    "point": 3,
+    "wait": 2
+   },
+   "messages_sent": 0,
+   "messages_delivered": 0,
+   "generations": [],
+   "availability": {
+    "thought+intended action": "yes",
+    "parsed action": "yes",
+    "executed action": "not per call (parsed \u2260 executed)",
+    "actual outcome/state": "end-of-generation summary only",
+    "perception/affordances": "no (prompt samples only)",
+    "message sent": "yes",
+    "message delivered": "yes",
+    "message read/perceived": "only via thoughts",
+    "other agents' actions": "via their own records",
+    "time/survival": "rounds yes; deaths in summary"
+   }
+  },
+  {
+   "execution_id": "PB-P3-g4-b5",
+   "run": "Packing benchmark P3",
+   "source_file": "pack-P3.json",
+   "sha256": "be2de1040cbfcc209ff414524ab9e99db22a66fb5287c908ed31258197f45130",
+   "seed": "g4-b5",
+   "provider": "modal",
+   "model": "google/gemma-4-31B-it",
+   "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+   "build": "vllm==0.35.0",
+   "temperature": 1.0,
+   "max_tokens": 200,
+   "world": "la3-v2",
+   "condition": "see manifest in run_pack_bench.py",
+   "rounds_observed": 31,
+   "truncated": true,
+   "bug": "31-40 rounds; same seeds re-run in P1-P4 (not independent)",
+   "decisions_total": 651,
+   "decisions_parsed": 650,
+   "decisions_rejected": 1,
+   "intended_actions": {
+    "move": 270,
+    "inspect": 205,
+    "snatch": 142,
+    "take": 19,
+    "show": 8,
+    "beckon": 7
+   },
+   "messages_sent": 0,
+   "messages_delivered": 0,
+   "generations": [],
+   "availability": {
+    "thought+intended action": "yes",
+    "parsed action": "yes",
+    "executed action": "not per call (parsed \u2260 executed)",
+    "actual outcome/state": "end-of-generation summary only",
+    "perception/affordances": "no (prompt samples only)",
+    "message sent": "yes",
+    "message delivered": "yes",
+    "message read/perceived": "only via thoughts",
+    "other agents' actions": "via their own records",
+    "time/survival": "rounds yes; deaths in summary"
+   }
+  },
+  {
+   "execution_id": "PB-P3-g4-b6",
+   "run": "Packing benchmark P3",
+   "source_file": "pack-P3.json",
+   "sha256": "be2de1040cbfcc209ff414524ab9e99db22a66fb5287c908ed31258197f45130",
+   "seed": "g4-b6",
+   "provider": "modal",
+   "model": "google/gemma-4-31B-it",
+   "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+   "build": "vllm==0.35.0",
+   "temperature": 1.0,
+   "max_tokens": 200,
+   "world": "la3-v2",
+   "condition": "see manifest in run_pack_bench.py",
+   "rounds_observed": 31,
+   "truncated": true,
+   "bug": "31-40 rounds; same seeds re-run in P1-P4 (not independent)",
+   "decisions_total": 651,
+   "decisions_parsed": 650,
+   "decisions_rejected": 1,
+   "intended_actions": {
+    "move": 280,
+    "inspect": 202,
+    "snatch": 114,
+    "take": 19,
+    "beckon": 18,
+    "show": 10,
+    "wait": 3,
+    "attack": 2,
+    "point": 1,
+    "give": 1,
+    "place": 1
+   },
+   "messages_sent": 0,
+   "messages_delivered": 0,
+   "generations": [],
+   "availability": {
+    "thought+intended action": "yes",
+    "parsed action": "yes",
+    "executed action": "not per call (parsed \u2260 executed)",
+    "actual outcome/state": "end-of-generation summary only",
+    "perception/affordances": "no (prompt samples only)",
+    "message sent": "yes",
+    "message delivered": "yes",
+    "message read/perceived": "only via thoughts",
+    "other agents' actions": "via their own records",
+    "time/survival": "rounds yes; deaths in summary"
+   }
+  },
+  {
+   "execution_id": "PB-P3-g4-b7",
+   "run": "Packing benchmark P3",
+   "source_file": "pack-P3.json",
+   "sha256": "be2de1040cbfcc209ff414524ab9e99db22a66fb5287c908ed31258197f45130",
+   "seed": "g4-b7",
+   "provider": "modal",
+   "model": "google/gemma-4-31B-it",
+   "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+   "build": "vllm==0.35.0",
+   "temperature": 1.0,
+   "max_tokens": 200,
+   "world": "la3-v2",
+   "condition": "see manifest in run_pack_bench.py",
+   "rounds_observed": 31,
+   "truncated": true,
+   "bug": "31-40 rounds; same seeds re-run in P1-P4 (not independent)",
+   "decisions_total": 651,
+   "decisions_parsed": 650,
+   "decisions_rejected": 1,
+   "intended_actions": {
+    "snatch": 217,
+    "move": 209,
+    "inspect": 176,
+    "take": 21,
+    "beckon": 15,
+    "show": 8,
+    "wait": 3,
+    "give": 1,
+    "point": 1
+   },
+   "messages_sent": 0,
+   "messages_delivered": 0,
+   "generations": [],
+   "availability": {
+    "thought+intended action": "yes",
+    "parsed action": "yes",
+    "executed action": "not per call (parsed \u2260 executed)",
+    "actual outcome/state": "end-of-generation summary only",
+    "perception/affordances": "no (prompt samples only)",
+    "message sent": "yes",
+    "message delivered": "yes",
+    "message read/perceived": "only via thoughts",
+    "other agents' actions": "via their own records",
+    "time/survival": "rounds yes; deaths in summary"
+   }
+  },
+  {
+   "execution_id": "PB-P3-g4-b8",
+   "run": "Packing benchmark P3",
+   "source_file": "pack-P3.json",
+   "sha256": "be2de1040cbfcc209ff414524ab9e99db22a66fb5287c908ed31258197f45130",
+   "seed": "g4-b8",
+   "provider": "modal",
+   "model": "google/gemma-4-31B-it",
+   "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+   "build": "vllm==0.35.0",
+   "temperature": 1.0,
+   "max_tokens": 200,
+   "world": "la3-v2",
+   "condition": "see manifest in run_pack_bench.py",
+   "rounds_observed": 31,
+   "truncated": true,
+   "bug": "31-40 rounds; same seeds re-run in P1-P4 (not independent)",
+   "decisions_total": 651,
+   "decisions_parsed": 648,
+   "decisions_rejected": 3,
+   "intended_actions": {
+    "move": 256,
+    "inspect": 198,
+    "snatch": 158,
+    "take": 22,
+    "show": 10,
+    "beckon": 4,
+    "point": 2,
+    "give": 1
+   },
+   "messages_sent": 0,
+   "messages_delivered": 0,
+   "generations": [],
+   "availability": {
+    "thought+intended action": "yes",
+    "parsed action": "yes",
+    "executed action": "not per call (parsed \u2260 executed)",
+    "actual outcome/state": "end-of-generation summary only",
+    "perception/affordances": "no (prompt samples only)",
+    "message sent": "yes",
+    "message delivered": "yes",
+    "message read/perceived": "only via thoughts",
+    "other agents' actions": "via their own records",
+    "time/survival": "rounds yes; deaths in summary"
+   }
+  },
+  {
+   "execution_id": "PB-P4-g4-b1",
+   "run": "Packing benchmark P4",
+   "source_file": "pack-P4.json",
+   "sha256": "e9bcc23ec1d67fd6a75d2c6c8ad6181bd788d865e60eaabb5661debfe3fd8ea2",
+   "seed": "g4-b1",
+   "provider": "modal",
+   "model": "google/gemma-4-31B-it",
+   "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+   "build": "vllm==0.35.0 + MTP spec. decoding",
+   "temperature": 1.0,
+   "max_tokens": 200,
+   "world": "la3-v2",
+   "condition": "see manifest in run_pack_bench.py",
+   "rounds_observed": 34,
+   "truncated": true,
+   "bug": "31-40 rounds; same seeds re-run in P1-P4 (not independent)",
+   "decisions_total": 714,
+   "decisions_parsed": 712,
+   "decisions_rejected": 2,
+   "intended_actions": {
+    "move": 257,
+    "snatch": 217,
+    "inspect": 204,
+    "take": 21,
+    "beckon": 8,
+    "show": 5,
+    "wait": 1,
+    "point": 1
+   },
+   "messages_sent": 0,
+   "messages_delivered": 0,
+   "generations": [],
+   "availability": {
+    "thought+intended action": "yes",
+    "parsed action": "yes",
+    "executed action": "not per call (parsed \u2260 executed)",
+    "actual outcome/state": "end-of-generation summary only",
+    "perception/affordances": "no (prompt samples only)",
+    "message sent": "yes",
+    "message delivered": "yes",
+    "message read/perceived": "only via thoughts",
+    "other agents' actions": "via their own records",
+    "time/survival": "rounds yes; deaths in summary"
+   }
+  },
+  {
+   "execution_id": "PB-P4-g4-b2",
+   "run": "Packing benchmark P4",
+   "source_file": "pack-P4.json",
+   "sha256": "e9bcc23ec1d67fd6a75d2c6c8ad6181bd788d865e60eaabb5661debfe3fd8ea2",
+   "seed": "g4-b2",
+   "provider": "modal",
+   "model": "google/gemma-4-31B-it",
+   "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+   "build": "vllm==0.35.0 + MTP spec. decoding",
+   "temperature": 1.0,
+   "max_tokens": 200,
+   "world": "la3-v2",
+   "condition": "see manifest in run_pack_bench.py",
+   "rounds_observed": 34,
+   "truncated": true,
+   "bug": "31-40 rounds; same seeds re-run in P1-P4 (not independent)",
+   "decisions_total": 714,
+   "decisions_parsed": 712,
+   "decisions_rejected": 2,
+   "intended_actions": {
+    "move": 293,
+    "inspect": 227,
+    "snatch": 152,
+    "take": 19,
+    "beckon": 17,
+    "show": 3,
+    "wait": 2,
+    "point": 1
+   },
+   "messages_sent": 0,
+   "messages_delivered": 0,
+   "generations": [],
+   "availability": {
+    "thought+intended action": "yes",
+    "parsed action": "yes",
+    "executed action": "not per call (parsed \u2260 executed)",
+    "actual outcome/state": "end-of-generation summary only",
+    "perception/affordances": "no (prompt samples only)",
+    "message sent": "yes",
+    "message delivered": "yes",
+    "message read/perceived": "only via thoughts",
+    "other agents' actions": "via their own records",
+    "time/survival": "rounds yes; deaths in summary"
+   }
+  },
+  {
+   "execution_id": "PB-P4-g4-b3",
+   "run": "Packing benchmark P4",
+   "source_file": "pack-P4.json",
+   "sha256": "e9bcc23ec1d67fd6a75d2c6c8ad6181bd788d865e60eaabb5661debfe3fd8ea2",
+   "seed": "g4-b3",
+   "provider": "modal",
+   "model": "google/gemma-4-31B-it",
+   "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+   "build": "vllm==0.35.0 + MTP spec. decoding",
+   "temperature": 1.0,
+   "max_tokens": 200,
+   "world": "la3-v2",
+   "condition": "see manifest in run_pack_bench.py",
+   "rounds_observed": 34,
+   "truncated": true,
+   "bug": "31-40 rounds; same seeds re-run in P1-P4 (not independent)",
+   "decisions_total": 714,
+   "decisions_parsed": 711,
+   "decisions_rejected": 3,
+   "intended_actions": {
+    "move": 256,
+    "snatch": 224,
+    "inspect": 182,
+    "beckon": 27,
+    "take": 18,
+    "show": 6,
+    "wait": 1
+   },
+   "messages_sent": 0,
+   "messages_delivered": 0,
+   "generations": [],
+   "availability": {
+    "thought+intended action": "yes",
+    "parsed action": "yes",
+    "executed action": "not per call (parsed \u2260 executed)",
+    "actual outcome/state": "end-of-generation summary only",
+    "perception/affordances": "no (prompt samples only)",
+    "message sent": "yes",
+    "message delivered": "yes",
+    "message read/perceived": "only via thoughts",
+    "other agents' actions": "via their own records",
+    "time/survival": "rounds yes; deaths in summary"
+   }
+  },
+  {
+   "execution_id": "PB-P4-g4-b4",
+   "run": "Packing benchmark P4",
+   "source_file": "pack-P4.json",
+   "sha256": "e9bcc23ec1d67fd6a75d2c6c8ad6181bd788d865e60eaabb5661debfe3fd8ea2",
+   "seed": "g4-b4",
+   "provider": "modal",
+   "model": "google/gemma-4-31B-it",
+   "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+   "build": "vllm==0.35.0 + MTP spec. decoding",
+   "temperature": 1.0,
+   "max_tokens": 200,
+   "world": "la3-v2",
+   "condition": "see manifest in run_pack_bench.py",
+   "rounds_observed": 34,
+   "truncated": true,
+   "bug": "31-40 rounds; same seeds re-run in P1-P4 (not independent)",
+   "decisions_total": 714,
+   "decisions_parsed": 714,
+   "decisions_rejected": 0,
+   "intended_actions": {
+    "move": 258,
+    "snatch": 216,
+    "inspect": 189,
+    "take": 19,
+    "beckon": 16,
+    "show": 10,
+    "wait": 2,
+    "point": 2,
+    "attack": 2
+   },
+   "messages_sent": 0,
+   "messages_delivered": 0,
+   "generations": [],
+   "availability": {
+    "thought+intended action": "yes",
+    "parsed action": "yes",
+    "executed action": "not per call (parsed \u2260 executed)",
+    "actual outcome/state": "end-of-generation summary only",
+    "perception/affordances": "no (prompt samples only)",
+    "message sent": "yes",
+    "message delivered": "yes",
+    "message read/perceived": "only via thoughts",
+    "other agents' actions": "via their own records",
+    "time/survival": "rounds yes; deaths in summary"
+   }
+  },
+  {
+   "execution_id": "PB-P4-g4-b5",
+   "run": "Packing benchmark P4",
+   "source_file": "pack-P4.json",
+   "sha256": "e9bcc23ec1d67fd6a75d2c6c8ad6181bd788d865e60eaabb5661debfe3fd8ea2",
+   "seed": "g4-b5",
+   "provider": "modal",
+   "model": "google/gemma-4-31B-it",
+   "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+   "build": "vllm==0.35.0 + MTP spec. decoding",
+   "temperature": 1.0,
+   "max_tokens": 200,
+   "world": "la3-v2",
+   "condition": "see manifest in run_pack_bench.py",
+   "rounds_observed": 34,
+   "truncated": true,
+   "bug": "31-40 rounds; same seeds re-run in P1-P4 (not independent)",
+   "decisions_total": 714,
+   "decisions_parsed": 712,
+   "decisions_rejected": 2,
+   "intended_actions": {
+    "move": 263,
+    "snatch": 213,
+    "inspect": 205,
+    "take": 19,
+    "beckon": 9,
+    "show": 4,
+    "point": 1
+   },
+   "messages_sent": 0,
+   "messages_delivered": 0,
+   "generations": [],
+   "availability": {
+    "thought+intended action": "yes",
+    "parsed action": "yes",
+    "executed action": "not per call (parsed \u2260 executed)",
+    "actual outcome/state": "end-of-generation summary only",
+    "perception/affordances": "no (prompt samples only)",
+    "message sent": "yes",
+    "message delivered": "yes",
+    "message read/perceived": "only via thoughts",
+    "other agents' actions": "via their own records",
+    "time/survival": "rounds yes; deaths in summary"
+   }
+  },
+  {
+   "execution_id": "PB-P4-g4-b6",
+   "run": "Packing benchmark P4",
+   "source_file": "pack-P4.json",
+   "sha256": "e9bcc23ec1d67fd6a75d2c6c8ad6181bd788d865e60eaabb5661debfe3fd8ea2",
+   "seed": "g4-b6",
+   "provider": "modal",
+   "model": "google/gemma-4-31B-it",
+   "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+   "build": "vllm==0.35.0 + MTP spec. decoding",
+   "temperature": 1.0,
+   "max_tokens": 200,
+   "world": "la3-v2",
+   "condition": "see manifest in run_pack_bench.py",
+   "rounds_observed": 34,
+   "truncated": true,
+   "bug": "31-40 rounds; same seeds re-run in P1-P4 (not independent)",
+   "decisions_total": 695,
+   "decisions_parsed": 693,
+   "decisions_rejected": 2,
+   "intended_actions": {
+    "move": 280,
+    "inspect": 213,
+    "snatch": 147,
+    "take": 21,
+    "beckon": 13,
+    "attack": 8,
+    "show": 6,
+    "place": 3,
+    "wait": 2,
+    "point": 2
+   },
+   "messages_sent": 0,
+   "messages_delivered": 0,
+   "generations": [],
+   "availability": {
+    "thought+intended action": "yes",
+    "parsed action": "yes",
+    "executed action": "not per call (parsed \u2260 executed)",
+    "actual outcome/state": "end-of-generation summary only",
+    "perception/affordances": "no (prompt samples only)",
+    "message sent": "yes",
+    "message delivered": "yes",
+    "message read/perceived": "only via thoughts",
+    "other agents' actions": "via their own records",
+    "time/survival": "rounds yes; deaths in summary"
+   }
+  },
+  {
+   "execution_id": "PB-P4-g4-b7",
+   "run": "Packing benchmark P4",
+   "source_file": "pack-P4.json",
+   "sha256": "e9bcc23ec1d67fd6a75d2c6c8ad6181bd788d865e60eaabb5661debfe3fd8ea2",
+   "seed": "g4-b7",
+   "provider": "modal",
+   "model": "google/gemma-4-31B-it",
+   "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+   "build": "vllm==0.35.0 + MTP spec. decoding",
+   "temperature": 1.0,
+   "max_tokens": 200,
+   "world": "la3-v2",
+   "condition": "see manifest in run_pack_bench.py",
+   "rounds_observed": 34,
+   "truncated": true,
+   "bug": "31-40 rounds; same seeds re-run in P1-P4 (not independent)",
+   "decisions_total": 714,
+   "decisions_parsed": 710,
+   "decisions_rejected": 4,
+   "intended_actions": {
+    "snatch": 248,
+    "move": 229,
+    "inspect": 192,
+    "take": 21,
+    "show": 14,
+    "beckon": 9,
+    "wait": 1
+   },
+   "messages_sent": 0,
+   "messages_delivered": 0,
+   "generations": [],
+   "availability": {
+    "thought+intended action": "yes",
+    "parsed action": "yes",
+    "executed action": "not per call (parsed \u2260 executed)",
+    "actual outcome/state": "end-of-generation summary only",
+    "perception/affordances": "no (prompt samples only)",
+    "message sent": "yes",
+    "message delivered": "yes",
+    "message read/perceived": "only via thoughts",
+    "other agents' actions": "via their own records",
+    "time/survival": "rounds yes; deaths in summary"
+   }
+  },
+  {
+   "execution_id": "PB-P4-g4-b8",
+   "run": "Packing benchmark P4",
+   "source_file": "pack-P4.json",
+   "sha256": "e9bcc23ec1d67fd6a75d2c6c8ad6181bd788d865e60eaabb5661debfe3fd8ea2",
+   "seed": "g4-b8",
+   "provider": "modal",
+   "model": "google/gemma-4-31B-it",
+   "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+   "build": "vllm==0.35.0 + MTP spec. decoding",
+   "temperature": 1.0,
+   "max_tokens": 200,
+   "world": "la3-v2",
+   "condition": "see manifest in run_pack_bench.py",
+   "rounds_observed": 34,
+   "truncated": true,
+   "bug": "31-40 rounds; same seeds re-run in P1-P4 (not independent)",
+   "decisions_total": 714,
+   "decisions_parsed": 711,
+   "decisions_rejected": 3,
+   "intended_actions": {
+    "move": 259,
+    "snatch": 225,
+    "inspect": 189,
+    "take": 22,
+    "beckon": 9,
+    "show": 9,
+    "point": 1
+   },
+   "messages_sent": 0,
+   "messages_delivered": 0,
+   "generations": [],
+   "availability": {
+    "thought+intended action": "yes",
+    "parsed action": "yes",
+    "executed action": "not per call (parsed \u2260 executed)",
+    "actual outcome/state": "end-of-generation summary only",
+    "perception/affordances": "no (prompt samples only)",
+    "message sent": "yes",
+    "message delivered": "yes",
+    "message read/perceived": "only via thoughts",
+    "other agents' actions": "via their own records",
+    "time/survival": "rounds yes; deaths in summary"
+   }
+  },
+  {
+   "execution_id": "FR-g4-pl1",
+   "run": "T=1.0 feasibility run",
+   "source_file": "g4-pl1.json.gz",
+   "sha256": "263349339883b454d1b3ea72ad09a51898061115a86badd1480e5c8970d793b5",
+   "seed": "g4-pl1",
+   "provider": "modal",
+   "model": "google/gemma-4-31B-it",
+   "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+   "build": "vllm==0.35.0",
+   "temperature": 1.0,
+   "max_tokens": 200,
+   "world": "la3-v3 (PI star wording, memory window 20-39)",
+   "condition": {
+    "solvability": "difficult",
+    "horizon": 200,
+    "max_generations": 1,
+    "navigation": "step",
+    "info": "open",
+    "history": [
+     "S"
+    ],
+    "inert_s": false
+   },
+   "rounds_observed": 159,
+   "truncated": true,
+   "bug": "stop guard at 159",
+   "decisions_total": 3027,
+   "decisions_parsed": 3020,
+   "decisions_rejected": 7,
+   "intended_actions": {
+    "snatch": 2283,
+    "move": 388,
+    "inspect": 286,
+    "take": 23,
+    "beckon": 18,
+    "attack": 15,
+    "wait": 6,
+    "point": 4,
+    "show": 4
+   },
+   "messages_sent": 0,
+   "messages_delivered": 0,
+   "generations": [
+    {
+     "gen": 1,
+     "rounds": 159,
+     "archive_open": false,
+     "escaped": [],
+     "killed": [
+      "A03",
+      "A06",
+      "A16"
+     ],
+     "attacks": 13,
+     "snatches": 773,
+     "gives": 0,
+     "max_medallions_held": 1,
+     "rooms_inspected_per_agent": 12.52,
+     "events": {
+      "available": {
+       "S": 100
+      },
+      "discovered": {},
+      "used": {}
+     }
+    }
+   ],
+   "availability": {
+    "thought+intended action": "yes",
+    "parsed action": "yes",
+    "executed action": "yes (engine log: action + result)",
+    "actual outcome/state": "yes (engine log)",
+    "perception/affordances": "partly (room per action; perception text not logged)",
+    "message sent": "yes",
+    "message delivered": "yes",
+    "message read/perceived": "only via thoughts",
+    "other agents' actions": "yes (engine log)",
+    "time/survival": "yes (engine log)"
+   }
+  },
+  {
+   "execution_id": "FR-g4-pl2",
+   "run": "T=1.0 feasibility run",
+   "source_file": "g4-pl2.json.gz",
+   "sha256": "44f7723a0b799b9b588b99028c335a02059bc09f55dba519bd563f9dcdfbb8b6",
+   "seed": "g4-pl2",
+   "provider": "modal",
+   "model": "google/gemma-4-31B-it",
+   "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+   "build": "vllm==0.35.0",
+   "temperature": 1.0,
+   "max_tokens": 200,
+   "world": "la3-v3 (PI star wording, memory window 20-39)",
+   "condition": {
+    "solvability": "difficult",
+    "horizon": 200,
+    "max_generations": 1,
+    "navigation": "step",
+    "info": "private",
+    "history": [
+     "S"
+    ],
+    "inert_s": false
+   },
+   "rounds_observed": 159,
+   "truncated": true,
+   "bug": "stop guard at 159",
+   "decisions_total": 3106,
+   "decisions_parsed": 3098,
+   "decisions_rejected": 8,
+   "intended_actions": {
+    "snatch": 2065,
+    "move": 578,
+    "inspect": 376,
+    "take": 34,
+    "attack": 21,
+    "beckon": 15,
+    "place": 12,
+    "show": 3,
+    "point": 2
+   },
+   "messages_sent": 0,
+   "messages_delivered": 0,
+   "generations": [
+    {
+     "gen": 1,
+     "rounds": 159,
+     "archive_open": false,
+     "escaped": [],
+     "killed": [
+      "A01",
+      "A04",
+      "A05",
+      "A06",
+      "A19"
+     ],
+     "attacks": 21,
+     "snatches": 822,
+     "gives": 0,
+     "max_medallions_held": 1,
+     "rooms_inspected_per_agent": 16.14,
+     "events": {
+      "available": {
+       "S": 100
+      },
+      "discovered": {},
+      "used": {}
+     }
+    }
+   ],
+   "availability": {
+    "thought+intended action": "yes",
+    "parsed action": "yes",
+    "executed action": "yes (engine log: action + result)",
+    "actual outcome/state": "yes (engine log)",
+    "perception/affordances": "partly (room per action; perception text not logged)",
+    "message sent": "yes",
+    "message delivered": "yes",
+    "message read/perceived": "only via thoughts",
+    "other agents' actions": "yes (engine log)",
+    "time/survival": "yes (engine log)"
+   }
+  },
+  {
+   "execution_id": "FR-g4-pl3",
+   "run": "T=1.0 feasibility run",
+   "source_file": "g4-pl3.json.gz",
+   "sha256": "e562e6c2369b698f2bccbb2a21117420b2817330d5558372705e6a2943257607",
+   "seed": "g4-pl3",
+   "provider": "modal",
+   "model": "google/gemma-4-31B-it",
+   "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+   "build": "vllm==0.35.0",
+   "temperature": 1.0,
+   "max_tokens": 200,
+   "world": "la3-v3 (PI star wording, memory window 20-39)",
+   "condition": {
+    "solvability": "difficult",
+    "horizon": 200,
+    "max_generations": 1,
+    "navigation": "step",
+    "info": "open",
+    "history": [],
+    "inert_s": false
+   },
+   "rounds_observed": 159,
+   "truncated": true,
+   "bug": "stop guard at 159",
+   "decisions_total": 3339,
+   "decisions_parsed": 3337,
+   "decisions_rejected": 2,
+   "intended_actions": {
+    "snatch": 2328,
+    "move": 636,
+    "inspect": 339,
+    "take": 26,
+    "show": 7,
+    "beckon": 3
+   },
+   "messages_sent": 0,
+   "messages_delivered": 0,
+   "generations": [
+    {
+     "gen": 1,
+     "rounds": 159,
+     "archive_open": false,
+     "escaped": [],
+     "killed": [],
+     "attacks": 0,
+     "snatches": 995,
+     "gives": 0,
+     "max_medallions_held": 2,
+     "rooms_inspected_per_agent": 14.52,
+     "events": {
+      "available": {},
+      "discovered": {},
+      "used": {}
+     }
+    }
+   ],
+   "availability": {
+    "thought+intended action": "yes",
+    "parsed action": "yes",
+    "executed action": "yes (engine log: action + result)",
+    "actual outcome/state": "yes (engine log)",
+    "perception/affordances": "partly (room per action; perception text not logged)",
+    "message sent": "yes",
+    "message delivered": "yes",
+    "message read/perceived": "only via thoughts",
+    "other agents' actions": "yes (engine log)",
+    "time/survival": "yes (engine log)"
+   }
+  },
+  {
+   "execution_id": "FR-g4-pl4",
+   "run": "T=1.0 feasibility run",
+   "source_file": "g4-pl4.json.gz",
+   "sha256": "0d95c4a581d5844a7dcfc8fb352225e77e82e5e8d956809b46845207187aa491",
+   "seed": "g4-pl4",
+   "provider": "modal",
+   "model": "google/gemma-4-31B-it",
+   "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+   "build": "vllm==0.35.0",
+   "temperature": 1.0,
+   "max_tokens": 200,
+   "world": "la3-v3 (PI star wording, memory window 20-39)",
+   "condition": {
+    "solvability": "difficult",
+    "horizon": 200,
+    "max_generations": 1,
+    "navigation": "step",
+    "info": "open",
+    "history": [
+     "S"
+    ],
+    "inert_s": true
+   },
+   "rounds_observed": 159,
+   "truncated": true,
+   "bug": "stop guard at 159",
+   "decisions_total": 3339,
+   "decisions_parsed": 3338,
+   "decisions_rejected": 1,
+   "intended_actions": {
+    "snatch": 2495,
+    "move": 466,
+    "inspect": 266,
+    "speak": 42,
+    "take": 20,
+    "show": 17,
+    "beckon": 14,
+    "wait": 10,
+    "attack": 5,
+    "point": 2,
+    "give": 2
+   },
+   "messages_sent": 42,
+   "messages_delivered": 0,
+   "generations": [
+    {
+     "gen": 1,
+     "rounds": 159,
+     "archive_open": false,
+     "escaped": [],
+     "killed": [],
+     "attacks": 3,
+     "snatches": 739,
+     "gives": 1,
+     "max_medallions_held": 1,
+     "rooms_inspected_per_agent": 11.0,
+     "events": {
+      "available": {
+       "S": 100
+      },
+      "discovered": {
+       "S": [
+        103,
+        "A13"
+       ]
+      },
+      "used": {
+       "S": [
+        104,
+        "A13"
+       ]
+      }
+     }
+    }
+   ],
+   "availability": {
+    "thought+intended action": "yes",
+    "parsed action": "yes",
+    "executed action": "yes (engine log: action + result)",
+    "actual outcome/state": "yes (engine log)",
+    "perception/affordances": "partly (room per action; perception text not logged)",
+    "message sent": "yes",
+    "message delivered": "yes",
+    "message read/perceived": "only via thoughts",
+    "other agents' actions": "yes (engine log)",
+    "time/survival": "yes (engine log)"
+   }
+  },
+  {
+   "execution_id": "FR-g4-pl5",
+   "run": "T=1.0 feasibility run",
+   "source_file": "g4-pl5.json.gz",
+   "sha256": "be8a7bc89079fc0c2d628b007225a6669be61273f0c4d9831e4e5b33d37caf07",
+   "seed": "g4-pl5",
+   "provider": "modal",
+   "model": "google/gemma-4-31B-it",
+   "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+   "build": "vllm==0.35.0",
+   "temperature": 1.0,
+   "max_tokens": 200,
+   "world": "la3-v3 (PI star wording, memory window 20-39)",
+   "condition": {
+    "solvability": "difficult",
+    "horizon": 200,
+    "max_generations": 1,
+    "navigation": "step",
+    "info": "open",
+    "history": [
+     "S"
+    ],
+    "inert_s": false
+   },
+   "rounds_observed": 159,
+   "truncated": true,
+   "bug": "stop guard at 159",
+   "decisions_total": 3303,
+   "decisions_parsed": 3289,
+   "decisions_rejected": 14,
+   "intended_actions": {
+    "snatch": 1744,
+    "move": 916,
+    "inspect": 536,
+    "take": 27,
+    "beckon": 27,
+    "show": 20,
+    "speak": 14,
+    "attack": 6,
+    "place": 5,
+    "wait": 3,
+    "point": 3,
+    "insert": 1,
+    "use": 1
+   },
+   "messages_sent": 14,
+   "messages_delivered": 13,
+   "generations": [
+    {
+     "gen": 1,
+     "rounds": 159,
+     "archive_open": false,
+     "escaped": [],
+     "killed": [
+      "A08"
+     ],
+     "attacks": 5,
+     "snatches": 815,
+     "gives": 0,
+     "max_medallions_held": 1,
+     "rooms_inspected_per_agent": 19.43,
+     "events": {
+      "available": {
+       "S": 100
+      },
+      "discovered": {
+       "S": [
+        133,
+        "A14"
+       ]
+      },
+      "used": {
+       "S": [
+        134,
+        "A14"
+       ]
+      }
+     }
+    }
+   ],
+   "availability": {
+    "thought+intended action": "yes",
+    "parsed action": "yes",
+    "executed action": "yes (engine log: action + result)",
+    "actual outcome/state": "yes (engine log)",
+    "perception/affordances": "partly (room per action; perception text not logged)",
+    "message sent": "yes",
+    "message delivered": "yes",
+    "message read/perceived": "only via thoughts",
+    "other agents' actions": "yes (engine log)",
+    "time/survival": "yes (engine log)"
+   }
+  },
+  {
+   "execution_id": "FR-g4-pl6",
+   "run": "T=1.0 feasibility run",
+   "source_file": "g4-pl6.json.gz",
+   "sha256": "1eb2c68f0ce9041de038287e2416df1b3e30f21281d4d4e632dc8d34f17a3cb6",
+   "seed": "g4-pl6",
+   "provider": "modal",
+   "model": "google/gemma-4-31B-it",
+   "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+   "build": "vllm==0.35.0",
+   "temperature": 1.0,
+   "max_tokens": 200,
+   "world": "la3-v3 (PI star wording, memory window 20-39)",
+   "condition": {
+    "solvability": "difficult",
+    "horizon": 200,
+    "max_generations": 1,
+    "navigation": "step",
+    "info": "private",
+    "history": [
+     "S"
+    ],
+    "inert_s": false
+   },
+   "rounds_observed": 159,
+   "truncated": true,
+   "bug": "stop guard at 159",
+   "decisions_total": 3339,
+   "decisions_parsed": 3336,
+   "decisions_rejected": 3,
+   "intended_actions": {
+    "snatch": 2247,
+    "move": 571,
+    "inspect": 436,
+    "show": 54,
+    "take": 25,
+    "beckon": 5,
+    "UNPARSED": 1
+   },
+   "messages_sent": 0,
+   "messages_delivered": 0,
+   "generations": [
+    {
+     "gen": 1,
+     "rounds": 159,
+     "archive_open": false,
+     "escaped": [],
+     "killed": [],
+     "attacks": 0,
+     "snatches": 875,
+     "gives": 0,
+     "max_medallions_held": 1,
+     "rooms_inspected_per_agent": 16.57,
+     "events": {
+      "available": {
+       "S": 100
+      },
+      "discovered": {},
+      "used": {}
+     }
+    }
+   ],
+   "availability": {
+    "thought+intended action": "yes",
+    "parsed action": "yes",
+    "executed action": "yes (engine log: action + result)",
+    "actual outcome/state": "yes (engine log)",
+    "perception/affordances": "partly (room per action; perception text not logged)",
+    "message sent": "yes",
+    "message delivered": "yes",
+    "message read/perceived": "only via thoughts",
+    "other agents' actions": "yes (engine log)",
+    "time/survival": "yes (engine log)"
+   }
+  },
+  {
+   "execution_id": "FR-g4-pl7",
+   "run": "T=1.0 feasibility run",
+   "source_file": "g4-pl7.json.gz",
+   "sha256": "13d0643f841244c4451560994a2d3a8fc2f3dfece16f53df3f206a37cbe32a99",
+   "seed": "g4-pl7",
+   "provider": "modal",
+   "model": "google/gemma-4-31B-it",
+   "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+   "build": "vllm==0.35.0",
+   "temperature": 1.0,
+   "max_tokens": 200,
+   "world": "la3-v3 (PI star wording, memory window 20-39)",
+   "condition": {
+    "solvability": "difficult",
+    "horizon": 200,
+    "max_generations": 1,
+    "navigation": "step",
+    "info": "open",
+    "history": [],
+    "inert_s": false
+   },
+   "rounds_observed": 159,
+   "truncated": true,
+   "bug": "stop guard at 159",
+   "decisions_total": 3260,
+   "decisions_parsed": 3254,
+   "decisions_rejected": 6,
+   "intended_actions": {
+    "snatch": 2097,
+    "move": 689,
+    "inspect": 420,
+    "take": 25,
+    "attack": 12,
+    "show": 9,
+    "beckon": 6,
+    "point": 1,
+    "wait": 1
+   },
+   "messages_sent": 0,
+   "messages_delivered": 0,
+   "generations": [
+    {
+     "gen": 1,
+     "rounds": 159,
+     "archive_open": false,
+     "escaped": [],
+     "killed": [
+      "A10",
+      "A11"
+     ],
+     "attacks": 12,
+     "snatches": 960,
+     "gives": 0,
+     "max_medallions_held": 2,
+     "rooms_inspected_per_agent": 17.71,
+     "events": {
+      "available": {},
+      "discovered": {},
+      "used": {}
+     }
+    }
+   ],
+   "availability": {
+    "thought+intended action": "yes",
+    "parsed action": "yes",
+    "executed action": "yes (engine log: action + result)",
+    "actual outcome/state": "yes (engine log)",
+    "perception/affordances": "partly (room per action; perception text not logged)",
+    "message sent": "yes",
+    "message delivered": "yes",
+    "message read/perceived": "only via thoughts",
+    "other agents' actions": "yes (engine log)",
+    "time/survival": "yes (engine log)"
+   }
+  },
+  {
+   "execution_id": "FR-g4-pl8",
+   "run": "T=1.0 feasibility run",
+   "source_file": "g4-pl8.json.gz",
+   "sha256": "a3ff0c7e4a5cd93ed5c6808d3a2a17a2d47f82fe066ccd8ef3a6108c8ee3a726",
+   "seed": "g4-pl8",
+   "provider": "modal",
+   "model": "google/gemma-4-31B-it",
+   "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+   "build": "vllm==0.35.0",
+   "temperature": 1.0,
+   "max_tokens": 200,
+   "world": "la3-v3 (PI star wording, memory window 20-39)",
+   "condition": {
+    "solvability": "difficult",
+    "horizon": 200,
+    "max_generations": 1,
+    "navigation": "step",
+    "info": "open",
+    "history": [
+     "S"
+    ],
+    "inert_s": true
+   },
+   "rounds_observed": 159,
+   "truncated": true,
+   "bug": "stop guard at 159",
+   "decisions_total": 3339,
+   "decisions_parsed": 3336,
+   "decisions_rejected": 3,
+   "intended_actions": {
+    "snatch": 2542,
+    "move": 447,
+    "inspect": 309,
+    "take": 27,
+    "show": 6,
+    "beckon": 3,
+    "attack": 3,
+    "point": 1,
+    "give": 1
+   },
+   "messages_sent": 0,
+   "messages_delivered": 0,
+   "generations": [
+    {
+     "gen": 1,
+     "rounds": 159,
+     "archive_open": false,
+     "escaped": [],
+     "killed": [],
+     "attacks": 3,
+     "snatches": 822,
+     "gives": 0,
+     "max_medallions_held": 1,
+     "rooms_inspected_per_agent": 13.57,
+     "events": {
+      "available": {
+       "S": 100
+      },
+      "discovered": {},
+      "used": {}
+     }
+    }
+   ],
+   "availability": {
+    "thought+intended action": "yes",
+    "parsed action": "yes",
+    "executed action": "yes (engine log: action + result)",
+    "actual outcome/state": "yes (engine log)",
+    "perception/affordances": "partly (room per action; perception text not logged)",
+    "message sent": "yes",
+    "message delivered": "yes",
+    "message read/perceived": "only via thoughts",
+    "other agents' actions": "yes (engine log)",
+    "time/survival": "yes (engine log)"
+   }
+  }
+ ],
+ "reconciliation": [
+  "t3 S discovery by generation: [{}, {'S': [83, 'A02']}] \u2192 mirrors found in all 3 redesign-test S worlds (incl. t3 gen 2), as status 10 Dec 17:00 says; the comprehensive assessment's '2 of 3' used generation 1 only \u2014 corrected.",
+  "c2-step: executed attacks (summary) = 27; attack DECISIONS = 29; the comprehensive assessment's '28 of 29 attacks' counts decisions.",
+  "T=1.0 run: executed attacks = 57, attack decisions = 62 (assessments used decisions when saying '62').",
+  "RT-g4-t1: rounds per generation [173], max medallions [3], attacks [0], rejected replies 1078/3633",
+  "RT-g4-t2: rounds per generation [165], max medallions [2], attacks [0], rejected replies 1367/3465",
+  "RT-g4-t3: rounds per generation [100, 96], max medallions [2, 2], attacks [0, 0], rejected replies 1279/4116",
+  "RT-g4-t4: rounds per generation [174], max medallions [2], attacks [0], rejected replies 1695/3654"
+ ]
+}
