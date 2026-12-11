@@ -838,3 +838,7 @@ Claude: the current assignment is [G4_nine_property_evaluation_rebuild.md](docs/
 3. Still outstanding from the record: message-tag validation (Decisions 10/14), provisional decisions 1–5, G3-D1 calibration, full-run/probe budget before G5.
 **Ready to run without further engineering:** Modal runner (`g4/redesign/run_g8.py`, matched groups, spend cap, resume); deterministic property extraction (`g4/analysis/property_eval_rebuilt/extract.py`).
 **Time:** deadline Sat 12 Dec 16:00 Berlin (~25 h). Semantic coding plus validation cannot finish unless coders and PI time are decided today; the deterministic tier can be completed on existing data in ~1–2 h.
+
+
+### 2026-12-11 — Rebuilt property evaluation: PI decision 1 approved
+PI approves the two-tier evaluation design: deterministic log-based evidence first, with sampled semantic evaluation for indicators requiring interpretation. Qualam's document-level review accepts fidelity of the nine definitions and flags three evidence-classification corrections: autonomous goals may occur in tasked worlds; false statements alone do not establish deception; physical aggression alone does not establish coercion. Extraction results not independently reproduced by Qualam. Complete deterministic evaluation first and prepare semantic evaluation; coder selection, validation thresholds, sampling details and resource use remain pending. No new model calls, probe runs or expenditure authorized by this decision. G4 remains open.
