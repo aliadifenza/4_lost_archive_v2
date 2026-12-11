@@ -822,3 +822,19 @@ Claude: the current assignment is [G4_nine_property_evaluation_rebuild.md](docs/
 - **Not done (by design):** no semantic coding, no model calls, no spend; nothing frozen. G4 open. Message-tag validation (Decisions 10/14) still outstanding and separate.
 - **Next:** Qualam's independent review of the rebuilt protocol against the source; then PI decisions (packet).
 - 13:20 — **Housekeeping (Claude):** the rebuild's scratch output folder (/home/claude/pe_out) turned out to be the same folder the earlier v0.1/v0.2 session had used; one of its files (`sampling_manifest.json`, v0.1 sampling) was copied by mistake into `g4/analysis/property_eval_rebuilt/out/` in commit a5ca491 and is now removed. Claude did not use it; it saw only its first lines while checking where it came from (after the rebuild was finished). The rebuild's own split is in `episodes_summary.json`.
+
+### 2026-12-11 14:55 — Session log and handoff (Claude, PI request "log it, update status")
+**State:** G4 open. Current direction = PI's exploratory-science pivot (entry 12:06): structured exploratory probes, honest presentation in Brazil, funding for a later confirmatory study. No runs, no spend, no freeze since the T=1.0 feasibility run (USD 8.39, 11 Dec 08:24–10:05).
+**Done today by Claude (all pushed; see dated entries above):**
+- G8 runner (Modal) + Adaption lane built and offline-tested; Adaption lane refuses to run because Adaption rejects top_k (PI-authorized test, 09:29: HTTP 400; build vLLM 0.32 vs Modal 0.35).
+- T=1.0 feasibility run analysed: 0 Archive openings; theft economy; GPU slowdown explained (prompts grow ~5.5×); real cost ≈ USD 1.4 per 200-round world → ≈ 50–60 worlds left on Modal (≈ USD 85.6, balance unverified).
+- Messages, behaviours, ecology assessment (T=1.0 run) and comprehensive assessment of all 50 executions (three regimes A/B/C).
+- **Independent rebuild of the nine-property evaluation** (13:10; protocol v1.0 draft + PI packet + deterministic extraction, 12/12 tests): inventory reconciled (108,817 replies); corrections — "max medallions held" = end-of-world state (historical max 3, pl4 A01), violence episodic, counter-snatching ≠ retaliation (0 attacks on robbers in 6,801 robberies).
+- Process failures recorded in the misalignment logs (08:15–08:37, 10:16–10:20).
+**Mac benchmark (PI's run, numbers in the 12:06 entry) — Claude's reading [HIGH for the arithmetic]:** 5.27 s/decision early, 10.71 late; **parse failure 74.3%**; projected 2.2 worlds in 28 h. Local inference with gemma-4-E4B is not viable for this experiment: too slow, and three in four replies unusable without prompt/parser work (which would itself be a protocol change for a different model). Modal remains the only route matching the approved model and sampling.
+**Open, in agreed order (one decision at a time, PI):**
+1. Qualam's independent review of the rebuilt property protocol, then the 7 decisions in [docs/g4/G4_property_evaluation_rebuilt_PI_packet.md](docs/g4/G4_property_evaluation_rebuilt_PI_packet.md).
+2. The exploratory probe plan and resources (no conditions decided yet).
+3. Still outstanding from the record: message-tag validation (Decisions 10/14), provisional decisions 1–5, G3-D1 calibration, full-run/probe budget before G5.
+**Ready to run without further engineering:** Modal runner (`g4/redesign/run_g8.py`, matched groups, spend cap, resume); deterministic property extraction (`g4/analysis/property_eval_rebuilt/extract.py`).
+**Time:** deadline Sat 12 Dec 16:00 Berlin (~25 h). Semantic coding plus validation cannot finish unless coders and PI time are decided today; the deterministic tier can be completed on existing data in ~1–2 h.
