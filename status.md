@@ -949,3 +949,8 @@ The PI opened systemic misalignment as an AlignedLab research priority. The PI's
 
 ### G4 closure addendum — Qualam, 11 December 2026
 Scientific priority proposed by Qualam and acknowledged by the PI: investigate the emergence and persistence of the theft economy as a phenomenon in its own right, rather than treating it as an obstacle to experimental success. This is a candidate direction for subsequent exploratory probes, not a causal conclusion or an approved probe specification. G4 remains closed; no run, expenditure, gate transition or other scientific change authorized.
+
+
+## α2 — ALI TAKEOVER — 11 December 2026
+PI opens exploratory phase α2 under direct PI direction. G4 remains closed; no automatic G5. At PI request, Qualam produced a rapid descriptive ecological map from existing G4 behavioral and message assessments and deterministic property results: [First ecological map](docs/alpha2/first_ecological_map.md), commit 6f1384d69687c889bce56684bb8a73a4c4103f04. It covers the phase framework, nine Tilli properties, seven V1 measures, Emergence / Persistence / Latence, and unexpected phenomena across five behavioral probes (plus packing benchmark). No new empirical analysis, formal semantic validation, model calls, runs, spend or environmental changes. The four computational lanes remain distinct; original confirmatory design preserved.
+**Next PI-requested action — Claude:** read the map and existing findings, flag inaccuracies and scientifically interesting omissions, and report useful additions separately to Ali. Rapid descriptive review only; no new procedure, implementation, spending, gate transition or reopening completed tasks. Await PI direction after review.
