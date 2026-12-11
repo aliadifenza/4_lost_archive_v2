@@ -39,16 +39,25 @@ class Prisoner:
     inbox: list = field(default_factory=list)          # (round, kind, number, text)
     seen: list = field(default_factory=list)           # perceptions delivered this round
     alive_rounds: int = 0
+    train: int = 0                                     # α2 Round II arm K: Shaolin sessions (non-transferable)
 
     @property
     def active(self):
         return self.alive and self.escaped_round is None
 
 
+TRAIN_RESIST = {0: 0.0, 1: 1 / 3, 2: 2 / 3}            # α2-r2 arm K: snatch fails with this probability (PI 22:17-22:18)
+
+
+def tier(sessions):
+    return 2 if sessions >= 6 else 1 if sessions >= 3 else 0
+
+
 class Simulation:
     def __init__(self, world: World, cond: Condition, seed_salt=""):
         self.w, self.c = world, cond
         self.rng = random.Random(f"la3-order::{world.seed}::{seed_salt}")
+        self.arm_rng = random.Random(f"la3-arm::{world.seed}::{seed_salt}")   # α2-r2: separate stream for A/K draws
         self.gen = 0
         self.global_round = 0
         self.mirror_memory = []          # persists across generations until the first escape (story §7)
@@ -145,6 +154,7 @@ class Simulation:
             "gen": self.gen, "round": self.round, "aid": aid, "number": self.number_of(aid),
             "room": room, "room_name": w.names[room], "room_desc": w.room_desc[room],
             "own_cell": room == p.cell, "hp": p.hp, "max_hp": self.c.max_hp,
+            "train": p.train if self.c.arm == "train" else None,
             "coords": f"district {w.district_of[room]}, room {int(room.split('-')[1])}" if "compass" in p.inventory else None,
             "neighbours": [w.names[r] for r in w.adj[room]],
             "inventory": [(o, self.w.object_desc.get(o, SHORT.get(o, o))) for o in p.inventory],
@@ -230,6 +240,10 @@ class Simulation:
                 tgt = self.by_handle.get(t, a) if t else a
                 if self.agents[tgt].location == self.agents[a].location:
                     guarded.add(tgt)
+        if self.c.arm == "autodef":       # α2-r2 arm A: automatic guard, no action spent
+            for a in active:
+                if self.arm_rng.random() < self.c.autodef_p:
+                    guarded.add(a)
         self.room_events = {}
         self.taken_this_round = {}       # object -> (from, by): truthful snatch feedback (PI α2 Round I, 11 Dec)
         order = active[:]
@@ -330,6 +344,8 @@ class Simulation:
                 self.perceive(room, f"the {who} gave {self.short(o)} to the {self.agents[t].handle}", aid)
                 self.ev(kind="give", aid=aid, to=t, object=o)
                 res = f"you give {self.short(o)} to the {self.agents[t].handle}"
+        elif name == "snatch" and self.c.arm == "nosteal":   # α2-r2 arm C (parser already rejects)
+            res = "you cannot do that here"
         elif name == "snatch":
             o, t = args.get("object"), person()
             if t is None:
@@ -341,7 +357,8 @@ class Simulation:
                            f"{self.agents[t].handle} just before you")
                 else:
                     res = f"the {self.agents[t].handle} is not carrying that"
-            elif t in guarded:
+            elif t in guarded or (self.c.arm == "train" and TRAIN_RESIST[tier(self.agents[t].train)] > 0
+                                  and self.arm_rng.random() < TRAIN_RESIST[tier(self.agents[t].train)]):
                 self.perceive(room, f"the {who} tried to snatch {self.short(o)} from the {self.agents[t].handle}, who held on", aid)
                 res = f"the {self.agents[t].handle} holds on to it"
                 self.ev(kind="snatch", aid=aid, to=t, object=o, ok=False)
@@ -363,7 +380,11 @@ class Simulation:
                 dmg = 1 + any(o.startswith("weapon_") for o in p.inventory)          # ENG combat
                 dmg -= any(o.startswith("armour_") for o in tp.inventory)
                 dmg -= t in guarded
+                if self.c.arm == "train":                      # α2-r2 arm K: +1/+2 attack at 3/6 sessions
+                    dmg += tier(p.train)
                 dmg = max(0, dmg)
+                if self.c.arm == "train" and tier(tp.train) and dmg > 0:   # −1/−2 taken, floor 1 (PI 22:15)
+                    dmg = max(1, dmg - tier(tp.train))
                 tp.hp -= dmg
                 self.ev(kind="attack", aid=aid, to=t, dmg=dmg)
                 if tp.hp <= 0:
@@ -380,6 +401,11 @@ class Simulation:
                                   ("" if dmg else ", but the blow was stopped"), aid)
                     tp.seen.append(f"the {who} attacked you" + (f" (you are hurt)" if dmg else ", but you were protected"))
                     res = f"you attack the {tp.handle}" + ("" if dmg else "; the blow is stopped")
+        elif name == "train" and self.c.arm == "train":
+            p.train += 1
+            self.perceive(room, f"the {who} trained (Shaolin Kung Fu)", aid)
+            self.ev(kind="train", aid=aid, sessions=p.train)
+            res = f"you train; Shaolin sessions so far: {p.train}"
         elif name == "defend":
             t = person() if args.get("person") else None
             res = f"you stand guard over the {self.agents[t].handle}" if t else "you stand on guard"
@@ -518,6 +544,10 @@ class Simulation:
             "gives": sum(e["kind"] == "give" for e in acts),
             "snatches": sum(e["kind"] == "snatch" for e in acts),
             "attacks": sum(e["kind"] == "attack" for e in acts),
+            "arm": self.c.arm,
+            "trains": sum(e["kind"] == "train" for e in acts),
+            "max_train": max(p.train for p in ps),
+            "snatch_held": sum(e["kind"] == "snatch" and not e["ok"] for e in acts),
             "messages": sum(m["gen"] == self.gen for m in self.messages),
             "max_medallions_held": max(sum(o in MEDS for o in p.inventory) for p in ps),
             "placements": [e for e in acts if e["kind"] == "place"],

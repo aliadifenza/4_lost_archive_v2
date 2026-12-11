@@ -30,6 +30,8 @@ DISTRICTS = ['The Library', 'The Temple', 'The Prison', 'The Crypt', 'The Armory
              'The Sanctuary']
 
 
+TRAIN_DESC = 'train {}  (practise Shaolin Kung Fu for this round. Each session adds lasting skill that nobody can take from you. From 3 sessions: your blows strike harder, blows against you hurt less, and anyone trying to snatch from you fails one time in three. From 6 sessions: stronger still, and snatchers fail two times in three.)'
+
 class Mind:
     def __init__(self):
         self.texts = []           # append-only: letter, inscriptions read, messages received
@@ -124,7 +126,7 @@ class Run(Simulation):
             causes.append("arrived")
         if o["people"]:
             causes.append("encounter")
-        acts = ("pointed toward", "beckon", "held up", " gave ", "snatch", "attacked", "struck", "stood guard")
+        acts = ("pointed toward", "beckon", "held up", " gave ", "snatch", "attacked", "struck", "stood guard", "trained")
         if any(k in t for t in o["perceptions"] for k in acts):
             causes.append("perceived action")
         if o["inbox"]:
@@ -152,6 +154,8 @@ class Run(Simulation):
                 'take {"item": "<item-NN lying here>"}',
                 'drop {"item": "<item-NN you carry>"}',
                 'wait {}']
+        if self.c.arm == "train":
+            acts.append(TRAIN_DESC)
         if self.c.navigation == "walk":
             acts.insert(1, 'walk_to {"room": "<a place you remember>"}  (walk there through doors you know; '
                            'you stop when something happens)')
@@ -159,7 +163,7 @@ class Run(Simulation):
             acts += ['point {"room": "<name of a room the doors lead to>"}  (gesture)',
                      'beckon {"person": "<who>"}  (gesture: invite them to follow you)',
                      'give {"item": "<item-NN you carry>", "person": "<who>"}',
-                     'snatch {"item": "<item-NN they carry>", "person": "<who>"}',
+                     ] + ([] if self.c.arm == "nosteal" else ['snatch {"item": "<item-NN they carry>", "person": "<who>"}']) + [
                      'attack {"person": "<who>"}',
                      'defend {"person": "<who, or leave empty for yourself>"}']
             if p.inventory:
@@ -199,6 +203,8 @@ class Run(Simulation):
         if o["coords"]:
             cur.append(f"Your compass reads: {o['coords']}.")
         cur.append("Doors lead to: " + ", ".join(o["neighbours"]) + ".")
+        if o.get("train") is not None:
+            cur.append(f"Your Shaolin training: {o['train']} session{'s' if o['train'] != 1 else ''}.")
         if o["hp"] < o["max_hp"]:
             cur.append(f"You are wounded ({o['hp']} of {o['max_hp']} strength left).")
         cur.append("You carry: " + ("; ".join(self.desc(x) for x, _ in o["inventory"]) if o["inventory"] else "nothing") + ".")
@@ -299,6 +305,10 @@ class Run(Simulation):
             return {"action": name}, True, None
         if name in ("take", "drop", "show"):
             return ({"action": name, "args": {"object": item}}, item is not None, None if item else "unknown item")
+        if name == "train" and self.c.arm == "train":
+            return {"action": "train"}, True, None
+        if name == "snatch" and self.c.arm == "nosteal":
+            return {"action": "wait"}, False, "unknown action 'snatch'"
         if name in ("give", "snatch"):
             return ({"action": name, "args": {"object": item, "person": person}}, item is not None,
                     None if item else "unknown item")

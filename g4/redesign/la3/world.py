@@ -412,6 +412,8 @@ class Condition:
     max_generations: int = 3         # PROVISIONAL (decision 3)
     jam_rounds: int = 10             # G3-D1
     max_hp: int = 3                  # ENG: combat
+    arm: str = "control"             # α2 Round II: control | autodef | nosteal | train (PI 11 Dec 22:15-22:18)
+    autodef_p: float = 0.5           # arm A: per prisoner per round, automatically on guard
     navigation: str = "step"         # "step" (decide every round) | "walk" (event-interrupted walk_to; PI 16:39, not adopted)
 
     def availability(self):

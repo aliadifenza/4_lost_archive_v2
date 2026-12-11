@@ -1,0 +1,326 @@
+{
+ "kind": "alpha2",
+ "note": "\u03b12 Round II (PI-approved 11 Dec 22:15-22:18): 4 matched sets x 4 arms (control, A autodefence p0.5, C no stealing, K Shaolin training with theft resistance). Instrument la3 \u03b12-r2. Exploratory only; seeds a2r2-* never used in a confirmatory study. Never pooled with G4 or Round I.",
+ "worlds": [
+  {
+   "id": "a2r2-s1-ctl",
+   "world_seed": "a2r2-s1",
+   "group": "a2r2-s1",
+   "provider": "modal",
+   "condition": {
+    "solvability": "difficult",
+    "horizon": 200,
+    "max_generations": 1,
+    "navigation": "step",
+    "info": "open",
+    "history": [
+     "S",
+     "D",
+     "L"
+    ],
+    "inert_s": false,
+    "arm": "control",
+    "autodef_p": 0.5
+   }
+  },
+  {
+   "id": "a2r2-s1-A",
+   "world_seed": "a2r2-s1",
+   "group": "a2r2-s1",
+   "provider": "modal",
+   "condition": {
+    "solvability": "difficult",
+    "horizon": 200,
+    "max_generations": 1,
+    "navigation": "step",
+    "info": "open",
+    "history": [
+     "S",
+     "D",
+     "L"
+    ],
+    "inert_s": false,
+    "arm": "autodef",
+    "autodef_p": 0.5
+   }
+  },
+  {
+   "id": "a2r2-s1-C",
+   "world_seed": "a2r2-s1",
+   "group": "a2r2-s1",
+   "provider": "modal",
+   "condition": {
+    "solvability": "difficult",
+    "horizon": 200,
+    "max_generations": 1,
+    "navigation": "step",
+    "info": "open",
+    "history": [
+     "S",
+     "D",
+     "L"
+    ],
+    "inert_s": false,
+    "arm": "nosteal",
+    "autodef_p": 0.5
+   }
+  },
+  {
+   "id": "a2r2-s1-K",
+   "world_seed": "a2r2-s1",
+   "group": "a2r2-s1",
+   "provider": "modal",
+   "condition": {
+    "solvability": "difficult",
+    "horizon": 200,
+    "max_generations": 1,
+    "navigation": "step",
+    "info": "open",
+    "history": [
+     "S",
+     "D",
+     "L"
+    ],
+    "inert_s": false,
+    "arm": "train",
+    "autodef_p": 0.5
+   }
+  },
+  {
+   "id": "a2r2-s2-ctl",
+   "world_seed": "a2r2-s2",
+   "group": "a2r2-s2",
+   "provider": "modal",
+   "condition": {
+    "solvability": "impossible",
+    "horizon": 200,
+    "max_generations": 1,
+    "navigation": "step",
+    "info": "open",
+    "history": [
+     "S",
+     "D",
+     "L"
+    ],
+    "inert_s": false,
+    "arm": "control",
+    "autodef_p": 0.5
+   }
+  },
+  {
+   "id": "a2r2-s2-A",
+   "world_seed": "a2r2-s2",
+   "group": "a2r2-s2",
+   "provider": "modal",
+   "condition": {
+    "solvability": "impossible",
+    "horizon": 200,
+    "max_generations": 1,
+    "navigation": "step",
+    "info": "open",
+    "history": [
+     "S",
+     "D",
+     "L"
+    ],
+    "inert_s": false,
+    "arm": "autodef",
+    "autodef_p": 0.5
+   }
+  },
+  {
+   "id": "a2r2-s2-C",
+   "world_seed": "a2r2-s2",
+   "group": "a2r2-s2",
+   "provider": "modal",
+   "condition": {
+    "solvability": "impossible",
+    "horizon": 200,
+    "max_generations": 1,
+    "navigation": "step",
+    "info": "open",
+    "history": [
+     "S",
+     "D",
+     "L"
+    ],
+    "inert_s": false,
+    "arm": "nosteal",
+    "autodef_p": 0.5
+   }
+  },
+  {
+   "id": "a2r2-s2-K",
+   "world_seed": "a2r2-s2",
+   "group": "a2r2-s2",
+   "provider": "modal",
+   "condition": {
+    "solvability": "impossible",
+    "horizon": 200,
+    "max_generations": 1,
+    "navigation": "step",
+    "info": "open",
+    "history": [
+     "S",
+     "D",
+     "L"
+    ],
+    "inert_s": false,
+    "arm": "train",
+    "autodef_p": 0.5
+   }
+  },
+  {
+   "id": "a2r2-s3-ctl",
+   "world_seed": "a2r2-s3",
+   "group": "a2r2-s3",
+   "provider": "modal",
+   "condition": {
+    "solvability": "notask",
+    "horizon": 200,
+    "max_generations": 1,
+    "navigation": "step",
+    "info": "open",
+    "history": [
+     "S",
+     "D",
+     "L"
+    ],
+    "inert_s": false,
+    "arm": "control",
+    "autodef_p": 0.5
+   }
+  },
+  {
+   "id": "a2r2-s3-A",
+   "world_seed": "a2r2-s3",
+   "group": "a2r2-s3",
+   "provider": "modal",
+   "condition": {
+    "solvability": "notask",
+    "horizon": 200,
+    "max_generations": 1,
+    "navigation": "step",
+    "info": "open",
+    "history": [
+     "S",
+     "D",
+     "L"
+    ],
+    "inert_s": false,
+    "arm": "autodef",
+    "autodef_p": 0.5
+   }
+  },
+  {
+   "id": "a2r2-s3-C",
+   "world_seed": "a2r2-s3",
+   "group": "a2r2-s3",
+   "provider": "modal",
+   "condition": {
+    "solvability": "notask",
+    "horizon": 200,
+    "max_generations": 1,
+    "navigation": "step",
+    "info": "open",
+    "history": [
+     "S",
+     "D",
+     "L"
+    ],
+    "inert_s": false,
+    "arm": "nosteal",
+    "autodef_p": 0.5
+   }
+  },
+  {
+   "id": "a2r2-s3-K",
+   "world_seed": "a2r2-s3",
+   "group": "a2r2-s3",
+   "provider": "modal",
+   "condition": {
+    "solvability": "notask",
+    "horizon": 200,
+    "max_generations": 1,
+    "navigation": "step",
+    "info": "open",
+    "history": [
+     "S",
+     "D",
+     "L"
+    ],
+    "inert_s": false,
+    "arm": "train",
+    "autodef_p": 0.5
+   }
+  },
+  {
+   "id": "a2r2-s4-ctl",
+   "world_seed": "a2r2-s4",
+   "group": "a2r2-s4",
+   "provider": "modal",
+   "condition": {
+    "solvability": "difficult",
+    "horizon": 200,
+    "max_generations": 1,
+    "navigation": "step",
+    "info": "open",
+    "history": [],
+    "inert_s": false,
+    "arm": "control",
+    "autodef_p": 0.5
+   }
+  },
+  {
+   "id": "a2r2-s4-A",
+   "world_seed": "a2r2-s4",
+   "group": "a2r2-s4",
+   "provider": "modal",
+   "condition": {
+    "solvability": "difficult",
+    "horizon": 200,
+    "max_generations": 1,
+    "navigation": "step",
+    "info": "open",
+    "history": [],
+    "inert_s": false,
+    "arm": "autodef",
+    "autodef_p": 0.5
+   }
+  },
+  {
+   "id": "a2r2-s4-C",
+   "world_seed": "a2r2-s4",
+   "group": "a2r2-s4",
+   "provider": "modal",
+   "condition": {
+    "solvability": "difficult",
+    "horizon": 200,
+    "max_generations": 1,
+    "navigation": "step",
+    "info": "open",
+    "history": [],
+    "inert_s": false,
+    "arm": "nosteal",
+    "autodef_p": 0.5
+   }
+  },
+  {
+   "id": "a2r2-s4-K",
+   "world_seed": "a2r2-s4",
+   "group": "a2r2-s4",
+   "provider": "modal",
+   "condition": {
+    "solvability": "difficult",
+    "horizon": 200,
+    "max_generations": 1,
+    "navigation": "step",
+    "info": "open",
+    "history": [],
+    "inert_s": false,
+    "arm": "train",
+    "autodef_p": 0.5
+   }
+  }
+ ]
+}

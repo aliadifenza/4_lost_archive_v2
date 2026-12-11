@@ -102,8 +102,8 @@ def entry_fields(e):
     return e
 
 
-INSTRUMENT = ("la3 α2-r1 (11 Dec 2026): truthful snatch-failure feedback (lost race vs not carried), "
-              "per-call prompts saved; all other mechanics as in G4 la3")
+INSTRUMENT = ("la3 α2-r2 (11 Dec 2026): α2-r1 (truthful snatch feedback, prompts saved) + Round II arms via "
+              "condition.arm: control | autodef (p 0.5) | nosteal | train (Shaolin; PI-approved 22:15-22:18)")
 
 
 def world_record(seed, spec, sim, round_s, truncated, error, meta):
