@@ -12,7 +12,8 @@ a recorded seed per request. The lane sends all four or does not run. Adaption's
   * Chat Completions (/api/v1/chat/completions): temperature, top_p, seed (no determinism promised) — no top_k.
 So top_k is not settable on Adaption by documented means, and the lane REFUSES TO START (before asking for the
 key or making any call) and prints the incompatibility. Running Adaption without top_k would be a scientific
-deviation that only the PI can approve; this file does not contain a way around it.
+deviation that only the PI can approve. PI decision 11 Dec 16:23: allowed with --accept-no-topk (top_k omitted,
+T 1.0 / top_p 0.95 / seed sent, deviation recorded in every world record); without the flag the lane still refuses.
 Model build: Adaption names the upstream google/gemma-4-31B-it but states no revision or precision; Modal uses
 revision 842da37… in bf16. Each call's returned "model" and "system_fingerprint" are recorded.
 
@@ -43,6 +44,9 @@ RPM = 48
 PRICE_PER_M = {"in": 0.09, "out": 0.34}          # credits per 1M tokens (models page, 10 Dec); credits ≠ USD
 REQUIRED = ("temperature", "top_p", "top_k", "seed")              # PI decision 10 Dec 17:15
 DOCUMENTED_CHAT = ("temperature", "top_p", "seed")                 # Adaption Chat Completions docs, 11 Dec
+DEVIATION = ("Adaption: top_k not settable (HTTP 400, tested 11 Dec 09:29); sent T 1.0, top_p 0.95, seed only; "
+             "provider default top_k unknown; serving build differs from Modal. Separate configuration, never pooled. "
+             "PI decision 11 Dec 16:23.")
 
 
 def sampling_gaps(documented=DOCUMENTED_CHAT):
@@ -64,10 +68,13 @@ class Limiter:
 class Client:
     """Sends exactly the approved sampling; a provider refusal of any field is fatal, never dropped."""
 
-    def __init__(self, key, url=URL, rpm=RPM, opener=urllib.request.urlopen, documented=DOCUMENTED_CHAT):
+    def __init__(self, key, url=URL, rpm=RPM, opener=urllib.request.urlopen, documented=DOCUMENTED_CHAT,
+                 accept_no_topk=False):
         gaps = sampling_gaps(documented)
-        if gaps:
+        if gaps and not (accept_no_topk and gaps == ["top_k"]):
             raise RuntimeError(f"sampling incompatible: provider cannot set {gaps}")
+        self.no_topk = bool(gaps)            # True only under the PI decision of 11 Dec 16:23
+        self.deviation = DEVIATION if self.no_topk else None
         self.key, self.url, self.open = key, url, opener
         self.limiter = Limiter(rpm)
         self.lock = threading.Lock()
@@ -77,7 +84,7 @@ class Client:
 
     def body(self, system, user, seed):
         return {"model": MODEL, "temperature": SAMPLING["temperature"], "top_p": SAMPLING["top_p"],
-                "top_k": SAMPLING["top_k"], "seed": seed, "max_tokens": SAMPLING["max_tokens"], "store": False,
+                **({} if self.no_topk else {"top_k": SAMPLING["top_k"]}), "seed": seed, "max_tokens": SAMPLING["max_tokens"], "store": False,
                 "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}]}
 
     def post(self, body):
@@ -145,11 +152,12 @@ def run_lane(client, entries, out_dir, cap, deadline, log=print):
         t0 = time.time()
         client.builds = {}
         meta = {"model": MODEL, "endpoint": "chat/completions", "recent_mode": RECENT_MODE, "layout": LAYOUT,
-                "sampling_sent": list(REQUIRED) + ["max_tokens"]}
+                "sampling_sent": [k for k in REQUIRED if not (k == "top_k" and client.no_topk)] + ["max_tokens"]}
         st, _ = run_worlds(client.generate, [e], deadline, SYSTEM, path, meta)
         if os.path.exists(path(wid)):                      # add the builds that actually served this world
             with gzip.open(path(wid), "rt") as f:
                 rec = json.load(f)
+            rec["sampling_deviation"] = client.deviation
             rec["served_builds"] = [{"model": m, "system_fingerprint": fp, "calls": n}
                                     for (m, fp), n in client.builds.items()]
             with gzip.open(path(wid), "wt") as f:
@@ -170,16 +178,20 @@ def main():
     ap.add_argument("--manifest", required=True)
     ap.add_argument("--cap", type=float, required=True, help="Adaption spend cap (credits)")
     ap.add_argument("--hours", type=float, required=True)
+    ap.add_argument("--accept-no-topk", action="store_true",
+                    help="PI decision 11 Dec 16:23: run without top_k (not settable on Adaption); recorded per world")
     a = ap.parse_args()
     gaps = sampling_gaps()
-    if gaps:
+    if gaps and not (a.accept_no_topk and gaps == ["top_k"]):
         print(f"REFUSED: Adaption's documented API cannot set {gaps} (approved sampling: T 1.0, top_p 0.95, "
               "top_k 64, per-request seed). Nothing sent, nothing spent. A PI decision is required.")
         sys.exit(2)
     m = load_manifest(f"manifests/{a.manifest}.json")
     entries = for_provider(m, "adaption")
     key = os.environ.get("ADAPTION_API_KEY") or getpass.getpass("Adaption API key (not shown): ").strip()
-    client = Client(key)
+    client = Client(key, accept_no_topk=a.accept_no_topk)
+    if client.deviation:
+        print("SAMPLING DEVIATION (recorded in every world):", client.deviation)
     started = datetime.now(timezone.utc).isoformat()
     out_dir = os.path.expanduser(f"~/la2_g8_adaption/{a.manifest}")
     done = run_lane(client, entries, out_dir, a.cap, time.time() + a.hours * 3600)

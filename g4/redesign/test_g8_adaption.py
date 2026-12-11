@@ -106,6 +106,16 @@ def main():
     c4 = "consecutive" in str(done["d-1"]["error"]) and "d-2" not in done
     print(f"[{'PASS' if c4 else 'FAIL'}] bad key aborts the lane")
     ok &= c4
+    # 5. PI decision 11 Dec 16:23: --accept-no-topk -> top_k omitted, rest sent, deviation recorded per world
+    op, st = make_opener(refuse=("top_k",))
+    c = L.Client("k", rpm=100000, opener=op, accept_no_topk=True)
+    d = tempfile.mkdtemp()
+    done = L.run_lane(c, [E("e-1", horizon=6)], d, cap=5, deadline=time.time() + 600, log=lambda *_: None)
+    rec = json.load(gzip.open(f"{d}/e-1.json.gz", "rt"))
+    c5 = (not done["e-1"]["error"] and all("top_k" not in x and x["top_p"] == 0.95 and x["temperature"] == 1.0
+          and isinstance(x["seed"], int) for x in st["bodies"]) and "top_k not settable" in rec["sampling_deviation"])
+    print(f"[{'PASS' if c5 else 'FAIL'}] --accept-no-topk: top_k omitted, T/top_p/seed sent, deviation recorded")
+    ok &= c5
     print("ALL PASS" if ok else "SOME FAILED")
 
 

@@ -71,7 +71,7 @@ def main():
 
     def chat(p):
         msgs = [{"role": "system", "content": SYSTEM}, {"role": "user", "content": p[len(SYSTEM):].lstrip()}]
-        return tok.apply_chat_template(msgs, add_generation_prompt=True, tokenize=False)
+        return tok.apply_chat_template(msgs, add_generation_prompt=True, tokenize=False, enable_thinking=False)  # as on Modal (run_g8.py); fix 11 Dec 16:07
 
     def local_generate(prompts):
         texts = [chat(p) for p in prompts]
@@ -126,6 +126,10 @@ def main():
            "late_first_round_vs_last_round": [l_[0]["s_per_decision"], l_[-1]["s_per_decision"]] if l_ else None,
            "rounds": R, "parse_fail_rate": round(sum(not c["ok"] for c in early.calls + late.calls[-21 * len(l_):])
                                                  / max(1, len(early.calls) + 21 * len(l_)), 3)}
+    allc = early.calls + late.calls[-21 * len(l_):]
+    res["parse_errors_top"] = sorted({str(c["err"]) for c in allc if not c["ok"]})[:5]
+    res["thinking_in_replies"] = sum(bool(re.search(r"<\|?channel|<\|?think|thinking\]", c["raw"][:200], re.I)) for c in allc)
+    res["reply_samples"] = [c["raw"][:300] for c in allc[:3]]
     s = res["s_per_decision_late"] or res["s_per_decision_early"]
     res["worlds_per_28h_at_late_speed"] = round(28 * 3600 / (4200 * s), 1) if s else None
     print("\n=== PASTE FROM HERE ===")
