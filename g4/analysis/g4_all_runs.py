@@ -132,7 +132,7 @@ def gen_outcome(g):
     return dict(archive_open=any(x["archive_open"] for x in g), max_medallions=max(x["max_medallions_held"] for x in g),
                 rooms_inspected_per_agent=g[0]["rooms_inspected_per_agent"], kills=sum(len(x["killed"]) for x in g),
                 attacks=sum(x["attacks"] for x in g), gives=sum(x["gives"] for x in g),
-                snatches_ok=sum(x["snatches"] for x in g), events=g[0]["events"])
+                snatches_ok=sum(x["snatches"] for x in g), events={f"gen{x['gen']}": x["events"] for x in g})
 
 
 def cond_label(c):

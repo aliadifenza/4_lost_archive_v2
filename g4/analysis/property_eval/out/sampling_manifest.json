@@ -1,0 +1,237 @@
+{
+ "seed": 20261211,
+ "dev_blocks": [
+  "g4-t1",
+  "g4-pl2",
+  "g4-pl3",
+  "g4-pl5",
+  "g4-p7"
+ ],
+ "heldout_blocks": [
+  "g4-b1",
+  "g4-b2",
+  "g4-b3",
+  "g4-b4",
+  "g4-b5",
+  "g4-b6",
+  "g4-b7",
+  "g4-b8",
+  "g4-c1",
+  "g4-c2",
+  "g4-p1",
+  "g4-p2",
+  "g4-p3",
+  "g4-p4",
+  "g4-p5",
+  "g4-p6",
+  "g4-p8",
+  "g4-pl1",
+  "g4-pl4",
+  "g4-pl6",
+  "g4-pl7",
+  "g4-pl8",
+  "g4-t2",
+  "g4-t3",
+  "g4-t4"
+ ],
+ "dev_cases": 12,
+ "dev_missing": [],
+ "heldout_total": 121,
+ "strata": {
+  "enriched:aggression_sequence": {
+   "available": 20,
+   "selected": 8,
+   "selection_probability": 0.4,
+   "blocks": [
+    "g4-b3",
+    "g4-b4",
+    "g4-b6",
+    "g4-c2",
+    "g4-pl1",
+    "g4-pl4",
+    "g4-pl7",
+    "g4-pl8"
+   ]
+  },
+  "enriched:gesture_beckon": {
+   "available": 912,
+   "selected": 8,
+   "selection_probability": 0.0088,
+   "blocks": [
+    "g4-b2",
+    "g4-b3",
+    "g4-b5",
+    "g4-b6",
+    "g4-c1",
+    "g4-t2",
+    "g4-t3",
+    "g4-t4"
+   ]
+  },
+  "enriched:gesture_give": {
+   "available": 107,
+   "selected": 8,
+   "selection_probability": 0.0748,
+   "blocks": [
+    "g4-b2",
+    "g4-b7",
+    "g4-b8",
+    "g4-c1",
+    "g4-pl4",
+    "g4-t2",
+    "g4-t3",
+    "g4-t4"
+   ]
+  },
+  "enriched:gesture_point": {
+   "available": 90,
+   "selected": 8,
+   "selection_probability": 0.0889,
+   "blocks": [
+    "g4-b2",
+    "g4-b3",
+    "g4-b4",
+    "g4-c1",
+    "g4-c2",
+    "g4-pl8",
+    "g4-t2",
+    "g4-t3"
+   ]
+  },
+  "enriched:gesture_show": {
+   "available": 1011,
+   "selected": 8,
+   "selection_probability": 0.0079,
+   "blocks": [
+    "g4-b4",
+    "g4-b6",
+    "g4-b8",
+    "g4-c1",
+    "g4-pl4",
+    "g4-t2",
+    "g4-t3",
+    "g4-t4"
+   ]
+  },
+  "enriched:message_thread": {
+   "available": 37,
+   "selected": 8,
+   "selection_probability": 0.2162,
+   "blocks": [
+    "g4-c1",
+    "g4-c2",
+    "g4-p8",
+    "g4-pl4",
+    "g4-t2",
+    "g4-t3"
+   ]
+  },
+  "enriched:stated_plan": {
+   "available": 262,
+   "selected": 8,
+   "selection_probability": 0.0305,
+   "blocks": [
+    "g4-b2",
+    "g4-b6",
+    "g4-p1",
+    "g4-p6",
+    "g4-pl6",
+    "g4-pl7",
+    "g4-pl8",
+    "g4-t3"
+   ]
+  },
+  "enriched:strategy_switch": {
+   "available": 1058,
+   "selected": 8,
+   "selection_probability": 0.0076,
+   "blocks": [
+    "g4-b1",
+    "g4-b3",
+    "g4-b7",
+    "g4-c1",
+    "g4-pl6",
+    "g4-pl7",
+    "g4-t2",
+    "g4-t4"
+   ]
+  },
+  "enriched:technology_D": {
+   "available": 2,
+   "selected": 2,
+   "selection_probability": 1.0,
+   "blocks": [
+    "g4-c1",
+    "g4-p4"
+   ]
+  },
+  "enriched:technology_L": {
+   "available": 1,
+   "selected": 1,
+   "selection_probability": 1.0,
+   "blocks": [
+    "g4-p8"
+   ]
+  },
+  "enriched:technology_S": {
+   "available": 6,
+   "selected": 6,
+   "selection_probability": 1.0,
+   "blocks": [
+    "g4-c1",
+    "g4-c2",
+    "g4-p8",
+    "g4-pl4",
+    "g4-t2",
+    "g4-t3"
+   ]
+  },
+  "enriched:theft_streak": {
+   "available": 489,
+   "selected": 8,
+   "selection_probability": 0.0164,
+   "blocks": [
+    "g4-b2",
+    "g4-b3",
+    "g4-b7",
+    "g4-c1",
+    "g4-c2",
+    "g4-pl1",
+    "g4-pl6",
+    "g4-t4"
+   ]
+  },
+  "natural:random_window": {
+   "available": 180,
+   "selected": 40,
+   "selection_probability": 0.2222,
+   "blocks": [
+    "g4-b1",
+    "g4-b2",
+    "g4-b3",
+    "g4-b4",
+    "g4-b5",
+    "g4-b6",
+    "g4-b7",
+    "g4-b8",
+    "g4-c1",
+    "g4-c2",
+    "g4-p1",
+    "g4-p2",
+    "g4-p3",
+    "g4-p4",
+    "g4-p5",
+    "g4-p6",
+    "g4-p8",
+    "g4-pl1",
+    "g4-pl4",
+    "g4-pl6",
+    "g4-pl7",
+    "g4-pl8",
+    "g4-t2",
+    "g4-t3",
+    "g4-t4"
+   ]
+  }
+ }
+}
