@@ -642,3 +642,7 @@ Claude reordered the agreed sequence (scope decision → pilot) into pilot-first
 **Corrections (binding on Claude).** (a) When told to read a file, read all of it before acting, or state exactly what was not read. (b) Never change the order of gates, decisions or runs without PI approval first; "obvious engineering changes" covers code only. (c) Use this experiment's run-sheet terminology and numbering. (d) Before designing any run, check it against the approved record (50/30/20, matched worlds, Decisions 1–14, G3-D1). (e) Never request spending authorization for a step the PI has not placed in the sequence.
 
 Record in Appendix C (What Went Wrong) and Appendix B (research process) when drafted.
+
+
+### Qualam session handoff — 11 December 2026
+[Handoff 06b — Qualam continuation](docs/handoffs/06b_G4_Qualam_continuation.md) archived at PI request for the next stanza. Read it and the entire live status before resuming the confirmatory-scope discussion while G4 probe run 3 runs. Handoff 06 remains historical; latest status corrections control. No gate closure, code/Atlas change, new scientific decision or spending authorization.
