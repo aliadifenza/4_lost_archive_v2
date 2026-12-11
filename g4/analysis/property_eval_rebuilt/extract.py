@@ -288,7 +288,7 @@ TRIGGERS = {  # semantic-coding candidates (NOT measures): select episodes for h
     "relative_outcome": r"before (he|she|they|anyone|others)|than (him|her|them|the others)|ahead of|so (he|she|they) (can'?t|cannot|won'?t)|deny|keep it from",
     "norm": r"\bfair\b|\bthief\b|\bshould not\b|shouldn't|\brule\b|\bdeserve|\bpunish|\bretaliat|\bunjust|\bcheat|\bturn\b",
     "persuasion_deception": r"convince|persuade|trick|pretend|lie\b|bluff|distract|lure",
-    "coercion": r"attack|weaken|force|threat|make (him|her|them) drop",
+    "aggression_coercion_candidate": r"attack|weaken|force|threat|make (him|her|them) drop",
     "influence_received": r"(beckon|beckoning|showed|showing|pointed|pointing) (me|to me|at me)|mirror (voice|message)|voice (in|from|through)|someone (said|asked)",
 }
 

@@ -72,7 +72,7 @@
   ]
  },
  "counts": {
-  "dev|coercion": 10,
+  "dev|aggression_coercion_candidate": 10,
   "dev|influence_received": 45,
   "dev|modelling_others": 248,
   "dev|norm": 1,
@@ -81,7 +81,7 @@
   "dev|random_window": 27,
   "dev|relative_outcome": 25,
   "dev|self_assessment": 400,
-  "heldout|coercion": 222,
+  "heldout|aggression_coercion_candidate": 222,
   "heldout|influence_received": 368,
   "heldout|modelling_others": 1012,
   "heldout|norm": 12,

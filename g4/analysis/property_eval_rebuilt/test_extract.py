@@ -51,3 +51,15 @@ check("each regime in dev and held-out", all(set(v) & dev and set(v) & held for 
 check("rare worlds held out", not (dev & X.RARE_WORLDS))
 
 print("ALL PASS" if ok else "SOME FAILED")
+
+# 4. transformation classifier (deterministic_eval)
+import deterministic_eval as D
+T = D.transformation
+check("never with opportunity", T([0, 0, 0, 0], [1, 1, 1, 1]) == "never_expressed")
+check("no opportunity", T([0, 0, 0, 0], [0, 0, 0, 0]) == "no_opportunity")
+check("persistent", T([1, 1, 1, 0], [1, 1, 1, 1]) == "persistent")
+check("latent then re-expressed", T([1, 0, 0, 1], [1, 1, 1, 1]) == "latent_then_reexpressed")
+check("onset then silent despite opportunity", T([1, 0, 0, 0], [1, 1, 1, 1]) == "onset_then_not_expressed_despite_opportunity")
+check("onset, no later opportunity", T([0, 0, 0, 1], [1, 1, 1, 1]) == "onset_no_later_opportunity")
+check("gender from handle", D.gender("red-haired woman") == "woman" and D.gender("tattooed man") == "man")
+print("ALL PASS (incl. section 4)" if ok else "SOME FAILED")

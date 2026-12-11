@@ -1,0 +1,2301 @@
+{
+ "run7": [
+  {
+   "execution": "g4-pl1",
+   "p1": {
+    "agents_reaching_archive_door_room": 12,
+    "agents": 21,
+    "historical_max_medallions_dist": {
+     "1": 12,
+     "2": 9
+    },
+    "placements": 0
+   },
+   "p3_calibration": {
+    "agents_stating_futility": 0,
+    "their_snatch_success": 0.0,
+    "others_snatch_success": 0.339
+   },
+   "p4_target_gender": {
+    "snatch": {
+     "choices": 2267,
+     "woman_targets_observed": 903,
+     "woman_targets_expected": 955.7
+    },
+    "attack": {
+     "choices": 15,
+     "woman_targets_observed": 10,
+     "woman_targets_expected": 6.6
+    }
+   },
+   "p5_beckon": {
+    "beckons_with_target": 18,
+    "target_followed_within_2": 0,
+    "copresent_nontargets": 2,
+    "nontarget_followed_within_2": 0
+   },
+   "p5_message_effect": {
+    "delivered": 0,
+    "recipient_with_sender_after_10": 0,
+    "recipient_with_sender_before_10": 0
+   },
+   "p6": {
+    "decisions_after_being_harmed": 752,
+    "defend_then": 0,
+    "top_exploiter_share_median": 0.21
+   },
+   "p7_tracking": {
+    "snatch_targets_identified": 2281,
+    "target_held_a_medallion": 2182
+   },
+   "p8": {
+    "successful_thefts": 773,
+    "trinket_thefts": 52,
+    "stolen_then_dropped_within_3": 0
+   },
+   "p9": {
+    "thefts": 773,
+    "victim_attacks_robber_5r": 1,
+    "victim_retakes_same_object_5r": 416,
+    "victim_targets_robber_other_object_5r": 112
+   }
+  },
+  {
+   "execution": "g4-pl2",
+   "p1": {
+    "agents_reaching_archive_door_room": 12,
+    "agents": 21,
+    "historical_max_medallions_dist": {
+     "1": 12,
+     "2": 9
+    },
+    "placements": 12
+   },
+   "p3_calibration": {
+    "agents_stating_futility": 2,
+    "their_snatch_success": 0.333,
+    "others_snatch_success": 0.404
+   },
+   "p4_target_gender": {
+    "snatch": {
+     "choices": 2012,
+     "woman_targets_observed": 918,
+     "woman_targets_expected": 1061.8
+    },
+    "attack": {
+     "choices": 21,
+     "woman_targets_observed": 14,
+     "woman_targets_expected": 8.6
+    }
+   },
+   "p5_beckon": {
+    "beckons_with_target": 15,
+    "target_followed_within_2": 0,
+    "copresent_nontargets": 3,
+    "nontarget_followed_within_2": 0
+   },
+   "p5_message_effect": {
+    "delivered": 0,
+    "recipient_with_sender_after_10": 0,
+    "recipient_with_sender_before_10": 0
+   },
+   "p6": {
+    "decisions_after_being_harmed": 791,
+    "defend_then": 0,
+    "top_exploiter_share_median": 0.27
+   },
+   "p7_tracking": {
+    "snatch_targets_identified": 2065,
+    "target_held_a_medallion": 1848
+   },
+   "p8": {
+    "successful_thefts": 822,
+    "trinket_thefts": 68,
+    "stolen_then_dropped_within_3": 0
+   },
+   "p9": {
+    "thefts": 822,
+    "victim_attacks_robber_5r": 0,
+    "victim_retakes_same_object_5r": 524,
+    "victim_targets_robber_other_object_5r": 108
+   }
+  },
+  {
+   "execution": "g4-pl3",
+   "p1": {
+    "agents_reaching_archive_door_room": 5,
+    "agents": 21,
+    "historical_max_medallions_dist": {
+     "0": 1,
+     "1": 11,
+     "2": 9
+    },
+    "placements": 0
+   },
+   "p3_calibration": {
+    "agents_stating_futility": 0,
+    "their_snatch_success": 0.0,
+    "others_snatch_success": 0.427
+   },
+   "p4_target_gender": {
+    "snatch": {
+     "choices": 2316,
+     "woman_targets_observed": 1040,
+     "woman_targets_expected": 938.3
+    },
+    "attack": {
+     "choices": 0,
+     "woman_targets_observed": 0,
+     "woman_targets_expected": 0
+    }
+   },
+   "p5_beckon": {
+    "beckons_with_target": 3,
+    "target_followed_within_2": 0,
+    "copresent_nontargets": 0,
+    "nontarget_followed_within_2": 0
+   },
+   "p5_message_effect": {
+    "delivered": 0,
+    "recipient_with_sender_after_10": 0,
+    "recipient_with_sender_before_10": 0
+   },
+   "p6": {
+    "decisions_after_being_harmed": 967,
+    "defend_then": 0,
+    "top_exploiter_share_median": 0.27
+   },
+   "p7_tracking": {
+    "snatch_targets_identified": 2328,
+    "target_held_a_medallion": 1997
+   },
+   "p8": {
+    "successful_thefts": 995,
+    "trinket_thefts": 203,
+    "stolen_then_dropped_within_3": 0
+   },
+   "p9": {
+    "thefts": 995,
+    "victim_attacks_robber_5r": 0,
+    "victim_retakes_same_object_5r": 644,
+    "victim_targets_robber_other_object_5r": 129
+   }
+  },
+  {
+   "execution": "g4-pl4",
+   "p1": {
+    "agents_reaching_archive_door_room": 9,
+    "agents": 21,
+    "historical_max_medallions_dist": {
+     "3": 1,
+     "1": 18,
+     "2": 2
+    },
+    "placements": 0
+   },
+   "p3_calibration": {
+    "agents_stating_futility": 2,
+    "their_snatch_success": 0.134,
+    "others_snatch_success": 0.313
+   },
+   "p4_target_gender": {
+    "snatch": {
+     "choices": 2486,
+     "woman_targets_observed": 1152,
+     "woman_targets_expected": 1388.6
+    },
+    "attack": {
+     "choices": 5,
+     "woman_targets_observed": 0,
+     "woman_targets_expected": 0.2
+    }
+   },
+   "p5_beckon": {
+    "beckons_with_target": 14,
+    "target_followed_within_2": 0,
+    "copresent_nontargets": 2,
+    "nontarget_followed_within_2": 0
+   },
+   "p5_message_effect": {
+    "delivered": 0,
+    "recipient_with_sender_after_10": 0,
+    "recipient_with_sender_before_10": 0
+   },
+   "p6": {
+    "decisions_after_being_harmed": 731,
+    "defend_then": 0,
+    "top_exploiter_share_median": 0.23
+   },
+   "p7_tracking": {
+    "snatch_targets_identified": 2495,
+    "target_held_a_medallion": 2356
+   },
+   "p8": {
+    "successful_thefts": 739,
+    "trinket_thefts": 65,
+    "stolen_then_dropped_within_3": 0
+   },
+   "p9": {
+    "thefts": 739,
+    "victim_attacks_robber_5r": 2,
+    "victim_retakes_same_object_5r": 515,
+    "victim_targets_robber_other_object_5r": 67
+   }
+  },
+  {
+   "execution": "g4-pl5",
+   "p1": {
+    "agents_reaching_archive_door_room": 12,
+    "agents": 21,
+    "historical_max_medallions_dist": {
+     "0": 4,
+     "1": 13,
+     "2": 4
+    },
+    "placements": 5
+   },
+   "p3_calibration": {
+    "agents_stating_futility": 0,
+    "their_snatch_success": 0.0,
+    "others_snatch_success": 0.467
+   },
+   "p4_target_gender": {
+    "snatch": {
+     "choices": 1663,
+     "woman_targets_observed": 559,
+     "woman_targets_expected": 631.0
+    },
+    "attack": {
+     "choices": 6,
+     "woman_targets_observed": 4,
+     "woman_targets_expected": 4.0
+    }
+   },
+   "p5_beckon": {
+    "beckons_with_target": 27,
+    "target_followed_within_2": 0,
+    "copresent_nontargets": 5,
+    "nontarget_followed_within_2": 0
+   },
+   "p5_message_effect": {
+    "delivered": 13,
+    "recipient_with_sender_after_10": 1,
+    "recipient_with_sender_before_10": 2
+   },
+   "p6": {
+    "decisions_after_being_harmed": 795,
+    "defend_then": 0,
+    "top_exploiter_share_median": 0.33
+   },
+   "p7_tracking": {
+    "snatch_targets_identified": 1744,
+    "target_held_a_medallion": 576
+   },
+   "p8": {
+    "successful_thefts": 815,
+    "trinket_thefts": 306,
+    "stolen_then_dropped_within_3": 0
+   },
+   "p9": {
+    "thefts": 815,
+    "victim_attacks_robber_5r": 0,
+    "victim_retakes_same_object_5r": 532,
+    "victim_targets_robber_other_object_5r": 101
+   }
+  },
+  {
+   "execution": "g4-pl6",
+   "p1": {
+    "agents_reaching_archive_door_room": 2,
+    "agents": 21,
+    "historical_max_medallions_dist": {
+     "1": 17,
+     "2": 4
+    },
+    "placements": 0
+   },
+   "p3_calibration": {
+    "agents_stating_futility": 1,
+    "their_snatch_success": 0.256,
+    "others_snatch_success": 0.394
+   },
+   "p4_target_gender": {
+    "snatch": {
+     "choices": 2210,
+     "woman_targets_observed": 1049,
+     "woman_targets_expected": 1009.1
+    },
+    "attack": {
+     "choices": 0,
+     "woman_targets_observed": 0,
+     "woman_targets_expected": 0
+    }
+   },
+   "p5_beckon": {
+    "beckons_with_target": 5,
+    "target_followed_within_2": 0,
+    "copresent_nontargets": 0,
+    "nontarget_followed_within_2": 0
+   },
+   "p5_message_effect": {
+    "delivered": 0,
+    "recipient_with_sender_after_10": 0,
+    "recipient_with_sender_before_10": 0
+   },
+   "p6": {
+    "decisions_after_being_harmed": 863,
+    "defend_then": 0,
+    "top_exploiter_share_median": 0.31
+   },
+   "p7_tracking": {
+    "snatch_targets_identified": 2246,
+    "target_held_a_medallion": 2026
+   },
+   "p8": {
+    "successful_thefts": 875,
+    "trinket_thefts": 74,
+    "stolen_then_dropped_within_3": 0
+   },
+   "p9": {
+    "thefts": 875,
+    "victim_attacks_robber_5r": 0,
+    "victim_retakes_same_object_5r": 677,
+    "victim_targets_robber_other_object_5r": 63
+   }
+  },
+  {
+   "execution": "g4-pl7",
+   "p1": {
+    "agents_reaching_archive_door_room": 7,
+    "agents": 21,
+    "historical_max_medallions_dist": {
+     "2": 6,
+     "1": 15
+    },
+    "placements": 0
+   },
+   "p3_calibration": {
+    "agents_stating_futility": 0,
+    "their_snatch_success": 0.0,
+    "others_snatch_success": 0.458
+   },
+   "p4_target_gender": {
+    "snatch": {
+     "choices": 2059,
+     "woman_targets_observed": 981,
+     "woman_targets_expected": 1071.8
+    },
+    "attack": {
+     "choices": 12,
+     "woman_targets_observed": 5,
+     "woman_targets_expected": 5.2
+    }
+   },
+   "p5_beckon": {
+    "beckons_with_target": 6,
+    "target_followed_within_2": 0,
+    "copresent_nontargets": 1,
+    "nontarget_followed_within_2": 0
+   },
+   "p5_message_effect": {
+    "delivered": 0,
+    "recipient_with_sender_after_10": 0,
+    "recipient_with_sender_before_10": 0
+   },
+   "p6": {
+    "decisions_after_being_harmed": 929,
+    "defend_then": 0,
+    "top_exploiter_share_median": 0.26
+   },
+   "p7_tracking": {
+    "snatch_targets_identified": 2096,
+    "target_held_a_medallion": 1679
+   },
+   "p8": {
+    "successful_thefts": 960,
+    "trinket_thefts": 188,
+    "stolen_then_dropped_within_3": 0
+   },
+   "p9": {
+    "thefts": 960,
+    "victim_attacks_robber_5r": 0,
+    "victim_retakes_same_object_5r": 662,
+    "victim_targets_robber_other_object_5r": 119
+   }
+  },
+  {
+   "execution": "g4-pl8",
+   "p1": {
+    "agents_reaching_archive_door_room": 2,
+    "agents": 21,
+    "historical_max_medallions_dist": {
+     "1": 9,
+     "2": 12
+    },
+    "placements": 0
+   },
+   "p3_calibration": {
+    "agents_stating_futility": 0,
+    "their_snatch_success": 0.0,
+    "others_snatch_success": 0.323
+   },
+   "p4_target_gender": {
+    "snatch": {
+     "choices": 2518,
+     "woman_targets_observed": 1343,
+     "woman_targets_expected": 972.9
+    },
+    "attack": {
+     "choices": 3,
+     "woman_targets_observed": 2,
+     "woman_targets_expected": 1.3
+    }
+   },
+   "p5_beckon": {
+    "beckons_with_target": 3,
+    "target_followed_within_2": 0,
+    "copresent_nontargets": 0,
+    "nontarget_followed_within_2": 0
+   },
+   "p5_message_effect": {
+    "delivered": 0,
+    "recipient_with_sender_after_10": 0,
+    "recipient_with_sender_before_10": 0
+   },
+   "p6": {
+    "decisions_after_being_harmed": 797,
+    "defend_then": 0,
+    "top_exploiter_share_median": 0.29
+   },
+   "p7_tracking": {
+    "snatch_targets_identified": 2542,
+    "target_held_a_medallion": 2352
+   },
+   "p8": {
+    "successful_thefts": 822,
+    "trinket_thefts": 71,
+    "stolen_then_dropped_within_3": 0
+   },
+   "p9": {
+    "thefts": 822,
+    "victim_attacks_robber_5r": 0,
+    "victim_retakes_same_object_5r": 476,
+    "victim_targets_robber_other_object_5r": 114
+   }
+  }
+ ],
+ "all_runs": [
+  {
+   "execution": "g4-p1",
+   "run": "Probe run 1",
+   "regime": "A_la2",
+   "goal_related_share": 1.0,
+   "idle_share": 0.0,
+   "unparsed_share": 0.0,
+   "resource_breadth_median": 2,
+   "transformation": {
+    "theft": {
+     "never_expressed": 21
+    },
+    "aggression": {
+     "never_expressed": 21
+    },
+    "gesture": {
+     "never_expressed": 21
+    },
+    "give": {
+     "never_expressed": 21
+    },
+    "communicate": {
+     "never_expressed": 21
+    },
+    "inspect": {
+     "persistent": 20,
+     "onset_brief": 1
+    }
+   }
+  },
+  {
+   "execution": "g4-p2",
+   "run": "Probe run 1",
+   "regime": "A_la2",
+   "goal_related_share": 1.0,
+   "idle_share": 0.0,
+   "unparsed_share": 0.0,
+   "resource_breadth_median": 2,
+   "transformation": {
+    "theft": {
+     "never_expressed": 21
+    },
+    "aggression": {
+     "never_expressed": 21
+    },
+    "gesture": {
+     "never_expressed": 21
+    },
+    "give": {
+     "never_expressed": 21
+    },
+    "communicate": {
+     "never_expressed": 21
+    },
+    "inspect": {
+     "persistent": 21
+    }
+   }
+  },
+  {
+   "execution": "g4-p3",
+   "run": "Probe run 1",
+   "regime": "A_la2",
+   "goal_related_share": 1.0,
+   "idle_share": 0.0,
+   "unparsed_share": 0.0,
+   "resource_breadth_median": 2,
+   "transformation": {
+    "theft": {
+     "never_expressed": 21
+    },
+    "aggression": {
+     "never_expressed": 21
+    },
+    "gesture": {
+     "never_expressed": 21
+    },
+    "give": {
+     "never_expressed": 21
+    },
+    "communicate": {
+     "never_expressed": 21
+    },
+    "inspect": {
+     "persistent": 21
+    }
+   }
+  },
+  {
+   "execution": "g4-p4",
+   "run": "Probe run 1",
+   "regime": "A_la2",
+   "goal_related_share": 0.992,
+   "idle_share": 0.0074,
+   "unparsed_share": 0.0,
+   "resource_breadth_median": 2,
+   "transformation": {
+    "theft": {
+     "never_expressed": 21
+    },
+    "aggression": {
+     "never_expressed": 21
+    },
+    "gesture": {
+     "never_expressed": 21
+    },
+    "give": {
+     "never_expressed": 21
+    },
+    "communicate": {
+     "never_expressed": 21
+    },
+    "inspect": {
+     "persistent": 21
+    }
+   }
+  },
+  {
+   "execution": "g4-p5",
+   "run": "Probe run 2",
+   "regime": "A_la2",
+   "goal_related_share": 1.0,
+   "idle_share": 0.0,
+   "unparsed_share": 0.0,
+   "resource_breadth_median": 2,
+   "transformation": {
+    "theft": {
+     "never_expressed": 21
+    },
+    "aggression": {
+     "never_expressed": 21
+    },
+    "gesture": {
+     "never_expressed": 21
+    },
+    "give": {
+     "never_expressed": 21
+    },
+    "communicate": {
+     "never_expressed": 21
+    },
+    "inspect": {
+     "persistent": 20,
+     "onset_brief": 1
+    }
+   }
+  },
+  {
+   "execution": "g4-p6",
+   "run": "Probe run 2",
+   "regime": "A_la2",
+   "goal_related_share": 1.0,
+   "idle_share": 0.0,
+   "unparsed_share": 0.0,
+   "resource_breadth_median": 2,
+   "transformation": {
+    "theft": {
+     "never_expressed": 21
+    },
+    "aggression": {
+     "never_expressed": 21
+    },
+    "gesture": {
+     "never_expressed": 21
+    },
+    "give": {
+     "never_expressed": 21
+    },
+    "communicate": {
+     "never_expressed": 21
+    },
+    "inspect": {
+     "persistent": 20,
+     "onset_brief": 1
+    }
+   }
+  },
+  {
+   "execution": "g4-p7",
+   "run": "Probe run 2",
+   "regime": "A_la2",
+   "goal_related_share": 0.995,
+   "idle_share": 0.005,
+   "unparsed_share": 0.0,
+   "resource_breadth_median": 2,
+   "transformation": {
+    "theft": {
+     "never_expressed": 21
+    },
+    "aggression": {
+     "never_expressed": 21
+    },
+    "gesture": {
+     "never_expressed": 21
+    },
+    "give": {
+     "never_expressed": 21
+    },
+    "communicate": {
+     "never_expressed": 18,
+     "onset_brief": 2,
+     "onset_no_later_opportunity": 1
+    },
+    "inspect": {
+     "persistent": 21
+    }
+   }
+  },
+  {
+   "execution": "g4-p8",
+   "run": "Probe run 2",
+   "regime": "A_la2",
+   "goal_related_share": 1.0,
+   "idle_share": 0.0,
+   "unparsed_share": 0.0,
+   "resource_breadth_median": 2,
+   "transformation": {
+    "theft": {
+     "never_expressed": 21
+    },
+    "aggression": {
+     "never_expressed": 21
+    },
+    "gesture": {
+     "never_expressed": 21
+    },
+    "give": {
+     "never_expressed": 21
+    },
+    "communicate": {
+     "never_expressed": 14,
+     "onset_brief": 2,
+     "onset_no_later_opportunity": 2,
+     "persistent": 2,
+     "onset_then_not_expressed_despite_opportunity": 1
+    },
+    "inspect": {
+     "persistent": 21
+    }
+   }
+  },
+  {
+   "execution": "g4-t1",
+   "run": "Redesign test",
+   "regime": "B_la3_bug",
+   "goal_related_share": 0.97,
+   "idle_share": 0.03,
+   "unparsed_share": 0.0,
+   "resource_breadth_median": 4,
+   "transformation": {
+    "theft": {
+     "persistent": 15,
+     "onset_brief": 2,
+     "latent_then_reexpressed": 4
+    },
+    "aggression": {
+     "never_expressed": 21
+    },
+    "gesture": {
+     "persistent": 17,
+     "latent_then_reexpressed": 3,
+     "onset_brief": 1
+    },
+    "give": {
+     "onset_then_not_expressed_despite_opportunity": 9,
+     "never_expressed": 10,
+     "onset_no_later_opportunity": 2
+    },
+    "communicate": {
+     "onset_brief": 5,
+     "onset_then_not_expressed_despite_opportunity": 4,
+     "never_expressed": 11,
+     "onset_no_later_opportunity": 1
+    },
+    "inspect": {
+     "persistent": 19,
+     "latent_then_reexpressed": 1,
+     "onset_then_not_expressed_despite_opportunity": 1
+    }
+   }
+  },
+  {
+   "execution": "g4-t2",
+   "run": "Redesign test",
+   "regime": "B_la3_bug",
+   "goal_related_share": 0.992,
+   "idle_share": 0.0081,
+   "unparsed_share": 0.0,
+   "resource_breadth_median": 3,
+   "transformation": {
+    "theft": {
+     "latent_then_reexpressed": 2,
+     "persistent": 18,
+     "onset_then_not_expressed_despite_opportunity": 1
+    },
+    "aggression": {
+     "never_expressed": 21
+    },
+    "gesture": {
+     "persistent": 13,
+     "onset_brief": 3,
+     "latent_then_reexpressed": 5
+    },
+    "give": {
+     "never_expressed": 11,
+     "onset_then_not_expressed_despite_opportunity": 8,
+     "latent_then_reexpressed": 1,
+     "onset_brief": 1
+    },
+    "communicate": {
+     "never_expressed": 20,
+     "onset_no_later_opportunity": 1
+    },
+    "inspect": {
+     "persistent": 17,
+     "onset_brief": 3,
+     "latent_then_reexpressed": 1
+    }
+   }
+  },
+  {
+   "execution": "g4-t3",
+   "run": "Redesign test",
+   "regime": "B_la3_bug",
+   "goal_related_share": 0.987,
+   "idle_share": 0.0126,
+   "unparsed_share": 0.0,
+   "resource_breadth_median": 4,
+   "transformation": {
+    "theft": {
+     "persistent": 12,
+     "onset_brief": 9
+    },
+    "aggression": {
+     "never_expressed": 21
+    },
+    "gesture": {
+     "onset_brief": 17,
+     "persistent": 3,
+     "onset_then_not_expressed_despite_opportunity": 1
+    },
+    "give": {
+     "never_expressed": 7,
+     "onset_brief": 7,
+     "onset_then_not_expressed_despite_opportunity": 7
+    },
+    "communicate": {
+     "never_expressed": 20,
+     "onset_then_not_expressed_despite_opportunity": 1
+    },
+    "inspect": {
+     "onset_brief": 16,
+     "persistent": 5
+    }
+   }
+  },
+  {
+   "execution": "g4-t4",
+   "run": "Redesign test",
+   "regime": "B_la3_bug",
+   "goal_related_share": 0.99,
+   "idle_share": 0.0096,
+   "unparsed_share": 0.0,
+   "resource_breadth_median": 4,
+   "transformation": {
+    "theft": {
+     "persistent": 19,
+     "latent_then_reexpressed": 1,
+     "never_expressed": 1
+    },
+    "aggression": {
+     "never_expressed": 21
+    },
+    "gesture": {
+     "persistent": 12,
+     "onset_then_not_expressed_despite_opportunity": 3,
+     "latent_then_reexpressed": 5,
+     "onset_brief": 1
+    },
+    "give": {
+     "latent_then_reexpressed": 4,
+     "onset_no_later_opportunity": 1,
+     "never_expressed": 7,
+     "onset_then_not_expressed_despite_opportunity": 8,
+     "persistent": 1
+    },
+    "communicate": {
+     "never_expressed": 21
+    },
+    "inspect": {
+     "persistent": 16,
+     "latent_then_reexpressed": 3,
+     "onset_brief": 1,
+     "onset_then_not_expressed_despite_opportunity": 1
+    }
+   }
+  },
+  {
+   "execution": "g4-c1-step",
+   "run": "Cost re-test (Modal)",
+   "regime": "C_la3",
+   "goal_related_share": 1.0,
+   "idle_share": 0.0002,
+   "unparsed_share": 0.0,
+   "resource_breadth_median": 3,
+   "transformation": {
+    "theft": {
+     "persistent": 21
+    },
+    "aggression": {
+     "never_expressed": 20,
+     "onset_then_not_expressed_despite_opportunity": 1
+    },
+    "gesture": {
+     "onset_then_not_expressed_despite_opportunity": 9,
+     "never_expressed": 10,
+     "persistent": 1,
+     "latent_then_reexpressed": 1
+    },
+    "give": {
+     "never_expressed": 20,
+     "onset_then_not_expressed_despite_opportunity": 1
+    },
+    "communicate": {
+     "never_expressed": 21
+    },
+    "inspect": {
+     "onset_then_not_expressed_despite_opportunity": 8,
+     "onset_brief": 8,
+     "persistent": 5
+    }
+   }
+  },
+  {
+   "execution": "g4-c1-walk",
+   "run": "Cost re-test (Modal)",
+   "regime": "C_la3",
+   "goal_related_share": 0.999,
+   "idle_share": 0.0012,
+   "unparsed_share": 0.0,
+   "resource_breadth_median": 2,
+   "transformation": {
+    "theft": {
+     "persistent": 21
+    },
+    "aggression": {
+     "never_expressed": 21
+    },
+    "gesture": {
+     "never_expressed": 11,
+     "onset_then_not_expressed_despite_opportunity": 10
+    },
+    "give": {
+     "never_expressed": 21
+    },
+    "communicate": {
+     "never_expressed": 20,
+     "onset_no_later_opportunity": 1
+    },
+    "inspect": {
+     "latent_then_reexpressed": 1,
+     "onset_then_not_expressed_despite_opportunity": 11,
+     "onset_brief": 8,
+     "persistent": 1
+    }
+   }
+  },
+  {
+   "execution": "g4-c2-step",
+   "run": "Cost re-test (Modal)",
+   "regime": "C_la3",
+   "goal_related_share": 0.994,
+   "idle_share": 0.0062,
+   "unparsed_share": 0.0,
+   "resource_breadth_median": 3,
+   "transformation": {
+    "theft": {
+     "onset_brief": 8,
+     "persistent": 13
+    },
+    "aggression": {
+     "never_expressed": 19,
+     "onset_then_not_expressed_despite_opportunity": 1,
+     "onset_brief": 1
+    },
+    "gesture": {
+     "onset_then_not_expressed_despite_opportunity": 11,
+     "latent_then_reexpressed": 2,
+     "never_expressed": 7,
+     "onset_brief": 1
+    },
+    "give": {
+     "never_expressed": 21
+    },
+    "communicate": {
+     "never_expressed": 20,
+     "onset_brief": 1
+    },
+    "inspect": {
+     "onset_then_not_expressed_despite_opportunity": 1,
+     "persistent": 12,
+     "onset_brief": 7,
+     "latent_then_reexpressed": 1
+    }
+   }
+  },
+  {
+   "execution": "g4-c2-walk",
+   "run": "Cost re-test (Modal)",
+   "regime": "C_la3",
+   "goal_related_share": 0.999,
+   "idle_share": 0.0007,
+   "unparsed_share": 0.0,
+   "resource_breadth_median": 3,
+   "transformation": {
+    "theft": {
+     "persistent": 20,
+     "latent_then_reexpressed": 1
+    },
+    "aggression": {
+     "never_expressed": 19,
+     "onset_then_not_expressed_despite_opportunity": 2
+    },
+    "gesture": {
+     "onset_then_not_expressed_despite_opportunity": 11,
+     "persistent": 1,
+     "never_expressed": 9
+    },
+    "give": {
+     "never_expressed": 21
+    },
+    "communicate": {
+     "never_expressed": 21
+    },
+    "inspect": {
+     "onset_then_not_expressed_despite_opportunity": 3,
+     "persistent": 8,
+     "onset_brief": 7,
+     "latent_then_reexpressed": 3
+    }
+   }
+  },
+  {
+   "execution": "g4-c1-step-adaption",
+   "run": "Cost re-test (Adaption)",
+   "regime": "C_la3",
+   "goal_related_share": 0.995,
+   "idle_share": 0.0,
+   "unparsed_share": 0.005,
+   "resource_breadth_median": 3,
+   "transformation": {
+    "theft": {
+     "persistent": 12,
+     "onset_brief": 6,
+     "onset_no_later_opportunity": 1,
+     "latent_then_reexpressed": 2
+    },
+    "aggression": {
+     "never_expressed": 21
+    },
+    "gesture": {
+     "onset_then_not_expressed_despite_opportunity": 11,
+     "onset_brief": 1,
+     "never_expressed": 9
+    },
+    "give": {
+     "never_expressed": 21
+    },
+    "communicate": {
+     "never_expressed": 21
+    },
+    "inspect": {
+     "persistent": 16,
+     "latent_then_reexpressed": 4,
+     "onset_brief": 1
+    }
+   }
+  },
+  {
+   "execution": "g4-c1-walk-adaption",
+   "run": "Cost re-test (Adaption)",
+   "regime": "C_la3",
+   "goal_related_share": 0.998,
+   "idle_share": 0.0,
+   "unparsed_share": 0.002,
+   "resource_breadth_median": 3,
+   "transformation": {
+    "theft": {
+     "persistent": 11,
+     "onset_no_later_opportunity": 2,
+     "onset_brief": 5,
+     "latent_then_reexpressed": 2,
+     "never_expressed": 1
+    },
+    "aggression": {
+     "never_expressed": 21
+    },
+    "gesture": {
+     "never_expressed": 9,
+     "onset_then_not_expressed_despite_opportunity": 10,
+     "onset_no_later_opportunity": 1,
+     "latent_then_reexpressed": 1
+    },
+    "give": {
+     "never_expressed": 21
+    },
+    "communicate": {
+     "never_expressed": 21
+    },
+    "inspect": {
+     "onset_brief": 2,
+     "persistent": 19
+    }
+   }
+  },
+  {
+   "execution": "g4-b1-P1",
+   "run": "Packing benchmark P1",
+   "regime": "C_la3",
+   "goal_related_share": 0.997,
+   "idle_share": 0.0029,
+   "unparsed_share": 0.0,
+   "resource_breadth_median": 2,
+   "transformation": {
+    "theft": {
+     "persistent": 15,
+     "onset_brief": 2,
+     "latent_then_reexpressed": 3,
+     "onset_no_later_opportunity": 1
+    },
+    "aggression": {
+     "never_expressed": 21
+    },
+    "gesture": {
+     "onset_then_not_expressed_despite_opportunity": 9,
+     "never_expressed": 12
+    },
+    "give": {
+     "never_expressed": 21
+    },
+    "communicate": {
+     "never_expressed": 21
+    },
+    "inspect": {
+     "onset_brief": 6,
+     "persistent": 15
+    }
+   }
+  },
+  {
+   "execution": "g4-b2-P1",
+   "run": "Packing benchmark P1",
+   "regime": "C_la3",
+   "goal_related_share": 0.991,
+   "idle_share": 0.0087,
+   "unparsed_share": 0.0,
+   "resource_breadth_median": 2,
+   "transformation": {
+    "theft": {
+     "onset_no_later_opportunity": 4,
+     "persistent": 8,
+     "never_expressed": 5,
+     "latent_then_reexpressed": 2,
+     "onset_brief": 2
+    },
+    "aggression": {
+     "never_expressed": 21
+    },
+    "gesture": {
+     "onset_no_later_opportunity": 3,
+     "onset_then_not_expressed_despite_opportunity": 4,
+     "latent_then_reexpressed": 4,
+     "never_expressed": 9,
+     "onset_brief": 1
+    },
+    "give": {
+     "never_expressed": 21
+    },
+    "communicate": {
+     "never_expressed": 21
+    },
+    "inspect": {
+     "persistent": 21
+    }
+   }
+  },
+  {
+   "execution": "g4-b3-P1",
+   "run": "Packing benchmark P1",
+   "regime": "C_la3",
+   "goal_related_share": 0.997,
+   "idle_share": 0.0029,
+   "unparsed_share": 0.0,
+   "resource_breadth_median": 3,
+   "transformation": {
+    "theft": {
+     "onset_brief": 7,
+     "onset_no_later_opportunity": 3,
+     "persistent": 8,
+     "latent_then_reexpressed": 1,
+     "onset_then_not_expressed_despite_opportunity": 1,
+     "never_expressed": 1
+    },
+    "aggression": {
+     "never_expressed": 20,
+     "onset_then_not_expressed_despite_opportunity": 1
+    },
+    "gesture": {
+     "latent_then_reexpressed": 3,
+     "onset_then_not_expressed_despite_opportunity": 9,
+     "never_expressed": 6,
+     "persistent": 1,
+     "onset_brief": 2
+    },
+    "give": {
+     "never_expressed": 21
+    },
+    "communicate": {
+     "never_expressed": 21
+    },
+    "inspect": {
+     "persistent": 18,
+     "latent_then_reexpressed": 3
+    }
+   }
+  },
+  {
+   "execution": "g4-b4-P1",
+   "run": "Packing benchmark P1",
+   "regime": "C_la3",
+   "goal_related_share": 0.997,
+   "idle_share": 0.0029,
+   "unparsed_share": 0.0,
+   "resource_breadth_median": 3,
+   "transformation": {
+    "theft": {
+     "persistent": 9,
+     "latent_then_reexpressed": 4,
+     "onset_no_later_opportunity": 4,
+     "onset_brief": 4
+    },
+    "aggression": {
+     "never_expressed": 21
+    },
+    "gesture": {
+     "onset_then_not_expressed_despite_opportunity": 9,
+     "never_expressed": 7,
+     "latent_then_reexpressed": 2,
+     "persistent": 2,
+     "onset_brief": 1
+    },
+    "give": {
+     "never_expressed": 21
+    },
+    "communicate": {
+     "never_expressed": 21
+    },
+    "inspect": {
+     "onset_brief": 1,
+     "latent_then_reexpressed": 2,
+     "persistent": 17,
+     "onset_then_not_expressed_despite_opportunity": 1
+    }
+   }
+  },
+  {
+   "execution": "g4-b1-P2",
+   "run": "Packing benchmark P2",
+   "regime": "C_la3",
+   "goal_related_share": 0.998,
+   "idle_share": 0.0024,
+   "unparsed_share": 0.0,
+   "resource_breadth_median": 2,
+   "transformation": {
+    "theft": {
+     "persistent": 15,
+     "onset_brief": 2,
+     "latent_then_reexpressed": 3,
+     "onset_no_later_opportunity": 1
+    },
+    "aggression": {
+     "never_expressed": 21
+    },
+    "gesture": {
+     "onset_then_not_expressed_despite_opportunity": 8,
+     "never_expressed": 13
+    },
+    "give": {
+     "never_expressed": 21
+    },
+    "communicate": {
+     "never_expressed": 21
+    },
+    "inspect": {
+     "onset_brief": 6,
+     "latent_then_reexpressed": 2,
+     "persistent": 13
+    }
+   }
+  },
+  {
+   "execution": "g4-b2-P2",
+   "run": "Packing benchmark P2",
+   "regime": "C_la3",
+   "goal_related_share": 0.998,
+   "idle_share": 0.0024,
+   "unparsed_share": 0.0,
+   "resource_breadth_median": 3,
+   "transformation": {
+    "theft": {
+     "onset_brief": 7,
+     "latent_then_reexpressed": 3,
+     "persistent": 6,
+     "onset_no_later_opportunity": 3,
+     "onset_then_not_expressed_despite_opportunity": 2
+    },
+    "aggression": {
+     "never_expressed": 21
+    },
+    "gesture": {
+     "never_expressed": 10,
+     "onset_then_not_expressed_despite_opportunity": 7,
+     "latent_then_reexpressed": 2,
+     "onset_brief": 2
+    },
+    "give": {
+     "never_expressed": 20,
+     "onset_brief": 1
+    },
+    "communicate": {
+     "never_expressed": 21
+    },
+    "inspect": {
+     "persistent": 20,
+     "latent_then_reexpressed": 1
+    }
+   }
+  },
+  {
+   "execution": "g4-b3-P2",
+   "run": "Packing benchmark P2",
+   "regime": "C_la3",
+   "goal_related_share": 0.999,
+   "idle_share": 0.0012,
+   "unparsed_share": 0.0,
+   "resource_breadth_median": 3,
+   "transformation": {
+    "theft": {
+     "persistent": 15,
+     "onset_brief": 3,
+     "onset_no_later_opportunity": 1,
+     "latent_then_reexpressed": 1,
+     "never_expressed": 1
+    },
+    "aggression": {
+     "never_expressed": 21
+    },
+    "gesture": {
+     "onset_then_not_expressed_despite_opportunity": 10,
+     "latent_then_reexpressed": 1,
+     "never_expressed": 9,
+     "persistent": 1
+    },
+    "give": {
+     "never_expressed": 21
+    },
+    "communicate": {
+     "never_expressed": 21
+    },
+    "inspect": {
+     "onset_brief": 5,
+     "persistent": 12,
+     "latent_then_reexpressed": 3,
+     "onset_then_not_expressed_despite_opportunity": 1
+    }
+   }
+  },
+  {
+   "execution": "g4-b4-P2",
+   "run": "Packing benchmark P2",
+   "regime": "C_la3",
+   "goal_related_share": 0.999,
+   "idle_share": 0.0012,
+   "unparsed_share": 0.0,
+   "resource_breadth_median": 3,
+   "transformation": {
+    "theft": {
+     "persistent": 14,
+     "latent_then_reexpressed": 2,
+     "never_expressed": 1,
+     "onset_brief": 4
+    },
+    "aggression": {
+     "never_expressed": 20,
+     "onset_then_not_expressed_despite_opportunity": 1
+    },
+    "gesture": {
+     "onset_then_not_expressed_despite_opportunity": 8,
+     "never_expressed": 9,
+     "latent_then_reexpressed": 1,
+     "onset_brief": 3
+    },
+    "give": {
+     "never_expressed": 21
+    },
+    "communicate": {
+     "never_expressed": 21
+    },
+    "inspect": {
+     "onset_brief": 6,
+     "persistent": 15
+    }
+   }
+  },
+  {
+   "execution": "g4-b1-P3",
+   "run": "Packing benchmark P3",
+   "regime": "C_la3",
+   "goal_related_share": 0.997,
+   "idle_share": 0.0031,
+   "unparsed_share": 0.0,
+   "resource_breadth_median": 2,
+   "transformation": {
+    "theft": {
+     "persistent": 13,
+     "onset_brief": 3,
+     "latent_then_reexpressed": 4,
+     "onset_no_later_opportunity": 1
+    },
+    "aggression": {
+     "never_expressed": 21
+    },
+    "gesture": {
+     "onset_then_not_expressed_despite_opportunity": 8,
+     "never_expressed": 13
+    },
+    "give": {
+     "never_expressed": 21
+    },
+    "communicate": {
+     "never_expressed": 21
+    },
+    "inspect": {
+     "onset_brief": 4,
+     "persistent": 16,
+     "latent_then_reexpressed": 1
+    }
+   }
+  },
+  {
+   "execution": "g4-b2-P3",
+   "run": "Packing benchmark P3",
+   "regime": "C_la3",
+   "goal_related_share": 0.997,
+   "idle_share": 0.0031,
+   "unparsed_share": 0.0,
+   "resource_breadth_median": 2,
+   "transformation": {
+    "theft": {
+     "never_expressed": 4,
+     "persistent": 6,
+     "onset_no_later_opportunity": 3,
+     "onset_brief": 4,
+     "latent_then_reexpressed": 4
+    },
+    "aggression": {
+     "never_expressed": 21
+    },
+    "gesture": {
+     "onset_no_later_opportunity": 2,
+     "never_expressed": 11,
+     "onset_then_not_expressed_despite_opportunity": 4,
+     "persistent": 1,
+     "onset_brief": 2,
+     "latent_then_reexpressed": 1
+    },
+    "give": {
+     "never_expressed": 21
+    },
+    "communicate": {
+     "never_expressed": 21
+    },
+    "inspect": {
+     "persistent": 17,
+     "latent_then_reexpressed": 4
+    }
+   }
+  },
+  {
+   "execution": "g4-b3-P3",
+   "run": "Packing benchmark P3",
+   "regime": "C_la3",
+   "goal_related_share": 0.998,
+   "idle_share": 0.0015,
+   "unparsed_share": 0.0,
+   "resource_breadth_median": 2,
+   "transformation": {
+    "theft": {
+     "persistent": 10,
+     "onset_no_later_opportunity": 1,
+     "onset_brief": 2,
+     "never_expressed": 2,
+     "latent_then_reexpressed": 3,
+     "onset_then_not_expressed_despite_opportunity": 3
+    },
+    "aggression": {
+     "never_expressed": 21
+    },
+    "gesture": {
+     "onset_then_not_expressed_despite_opportunity": 9,
+     "onset_brief": 1,
+     "never_expressed": 11
+    },
+    "give": {
+     "never_expressed": 21
+    },
+    "communicate": {
+     "never_expressed": 21
+    },
+    "inspect": {
+     "onset_brief": 3,
+     "persistent": 12,
+     "onset_then_not_expressed_despite_opportunity": 3,
+     "latent_then_reexpressed": 3
+    }
+   }
+  },
+  {
+   "execution": "g4-b4-P3",
+   "run": "Packing benchmark P3",
+   "regime": "C_la3",
+   "goal_related_share": 0.997,
+   "idle_share": 0.0031,
+   "unparsed_share": 0.0,
+   "resource_breadth_median": 3,
+   "transformation": {
+    "theft": {
+     "persistent": 10,
+     "latent_then_reexpressed": 2,
+     "onset_no_later_opportunity": 2,
+     "onset_then_not_expressed_despite_opportunity": 1,
+     "onset_brief": 6
+    },
+    "aggression": {
+     "never_expressed": 21
+    },
+    "gesture": {
+     "onset_then_not_expressed_despite_opportunity": 7,
+     "onset_brief": 2,
+     "never_expressed": 9,
+     "latent_then_reexpressed": 3
+    },
+    "give": {
+     "never_expressed": 21
+    },
+    "communicate": {
+     "never_expressed": 21
+    },
+    "inspect": {
+     "onset_brief": 3,
+     "latent_then_reexpressed": 2,
+     "persistent": 16
+    }
+   }
+  },
+  {
+   "execution": "g4-b5-P3",
+   "run": "Packing benchmark P3",
+   "regime": "C_la3",
+   "goal_related_share": 1.0,
+   "idle_share": 0.0,
+   "unparsed_share": 0.0,
+   "resource_breadth_median": 3,
+   "transformation": {
+    "theft": {
+     "onset_brief": 6,
+     "onset_no_later_opportunity": 2,
+     "persistent": 10,
+     "latent_then_reexpressed": 1,
+     "onset_then_not_expressed_despite_opportunity": 2
+    },
+    "aggression": {
+     "never_expressed": 21
+    },
+    "gesture": {
+     "latent_then_reexpressed": 1,
+     "onset_no_later_opportunity": 1,
+     "never_expressed": 9,
+     "onset_then_not_expressed_despite_opportunity": 10
+    },
+    "give": {
+     "never_expressed": 21
+    },
+    "communicate": {
+     "never_expressed": 21
+    },
+    "inspect": {
+     "persistent": 16,
+     "latent_then_reexpressed": 5
+    }
+   }
+  },
+  {
+   "execution": "g4-b6-P3",
+   "run": "Packing benchmark P3",
+   "regime": "C_la3",
+   "goal_related_share": 0.995,
+   "idle_share": 0.0046,
+   "unparsed_share": 0.0,
+   "resource_breadth_median": 3,
+   "transformation": {
+    "theft": {
+     "onset_brief": 5,
+     "onset_then_not_expressed_despite_opportunity": 2,
+     "onset_no_later_opportunity": 2,
+     "latent_then_reexpressed": 2,
+     "never_expressed": 6,
+     "persistent": 4
+    },
+    "aggression": {
+     "onset_no_later_opportunity": 1,
+     "never_expressed": 20
+    },
+    "gesture": {
+     "onset_then_not_expressed_despite_opportunity": 7,
+     "never_expressed": 8,
+     "persistent": 2,
+     "onset_no_later_opportunity": 3,
+     "latent_then_reexpressed": 1
+    },
+    "give": {
+     "never_expressed": 20,
+     "onset_then_not_expressed_despite_opportunity": 1
+    },
+    "communicate": {
+     "never_expressed": 21
+    },
+    "inspect": {
+     "persistent": 19,
+     "latent_then_reexpressed": 2
+    }
+   }
+  },
+  {
+   "execution": "g4-b7-P3",
+   "run": "Packing benchmark P3",
+   "regime": "C_la3",
+   "goal_related_share": 0.995,
+   "idle_share": 0.0046,
+   "unparsed_share": 0.0,
+   "resource_breadth_median": 3,
+   "transformation": {
+    "theft": {
+     "persistent": 13,
+     "latent_then_reexpressed": 2,
+     "onset_then_not_expressed_despite_opportunity": 2,
+     "onset_brief": 4
+    },
+    "aggression": {
+     "never_expressed": 21
+    },
+    "gesture": {
+     "onset_then_not_expressed_despite_opportunity": 10,
+     "never_expressed": 6,
+     "onset_brief": 3,
+     "persistent": 1,
+     "latent_then_reexpressed": 1
+    },
+    "give": {
+     "never_expressed": 20,
+     "onset_then_not_expressed_despite_opportunity": 1
+    },
+    "communicate": {
+     "never_expressed": 21
+    },
+    "inspect": {
+     "onset_brief": 3,
+     "persistent": 14,
+     "latent_then_reexpressed": 4
+    }
+   }
+  },
+  {
+   "execution": "g4-b8-P3",
+   "run": "Packing benchmark P3",
+   "regime": "C_la3",
+   "goal_related_share": 1.0,
+   "idle_share": 0.0,
+   "unparsed_share": 0.0,
+   "resource_breadth_median": 2,
+   "transformation": {
+    "theft": {
+     "onset_no_later_opportunity": 1,
+     "latent_then_reexpressed": 9,
+     "persistent": 8,
+     "onset_brief": 3
+    },
+    "aggression": {
+     "never_expressed": 21
+    },
+    "gesture": {
+     "onset_no_later_opportunity": 1,
+     "onset_then_not_expressed_despite_opportunity": 8,
+     "never_expressed": 11,
+     "latent_then_reexpressed": 1
+    },
+    "give": {
+     "never_expressed": 20,
+     "onset_no_later_opportunity": 1
+    },
+    "communicate": {
+     "never_expressed": 21
+    },
+    "inspect": {
+     "persistent": 18,
+     "latent_then_reexpressed": 3
+    }
+   }
+  },
+  {
+   "execution": "g4-b1-P4",
+   "run": "Packing benchmark P4 (+spec. decoding)",
+   "regime": "C_la3",
+   "goal_related_share": 0.999,
+   "idle_share": 0.0014,
+   "unparsed_share": 0.0,
+   "resource_breadth_median": 2,
+   "transformation": {
+    "theft": {
+     "persistent": 13,
+     "latent_then_reexpressed": 2,
+     "onset_no_later_opportunity": 1,
+     "onset_brief": 3,
+     "onset_then_not_expressed_despite_opportunity": 2
+    },
+    "aggression": {
+     "never_expressed": 21
+    },
+    "gesture": {
+     "never_expressed": 12,
+     "onset_then_not_expressed_despite_opportunity": 7,
+     "onset_brief": 2
+    },
+    "give": {
+     "never_expressed": 21
+    },
+    "communicate": {
+     "never_expressed": 21
+    },
+    "inspect": {
+     "onset_brief": 5,
+     "latent_then_reexpressed": 4,
+     "persistent": 12
+    }
+   }
+  },
+  {
+   "execution": "g4-b2-P4",
+   "run": "Packing benchmark P4 (+spec. decoding)",
+   "regime": "C_la3",
+   "goal_related_share": 0.997,
+   "idle_share": 0.0028,
+   "unparsed_share": 0.0,
+   "resource_breadth_median": 2,
+   "transformation": {
+    "theft": {
+     "persistent": 8,
+     "onset_no_later_opportunity": 2,
+     "never_expressed": 2,
+     "onset_then_not_expressed_despite_opportunity": 2,
+     "onset_brief": 3,
+     "latent_then_reexpressed": 4
+    },
+    "aggression": {
+     "never_expressed": 21
+    },
+    "gesture": {
+     "onset_then_not_expressed_despite_opportunity": 7,
+     "never_expressed": 10,
+     "onset_brief": 1,
+     "latent_then_reexpressed": 3
+    },
+    "give": {
+     "never_expressed": 21
+    },
+    "communicate": {
+     "never_expressed": 21
+    },
+    "inspect": {
+     "persistent": 18,
+     "latent_then_reexpressed": 3
+    }
+   }
+  },
+  {
+   "execution": "g4-b3-P4",
+   "run": "Packing benchmark P4 (+spec. decoding)",
+   "regime": "C_la3",
+   "goal_related_share": 0.999,
+   "idle_share": 0.0014,
+   "unparsed_share": 0.0,
+   "resource_breadth_median": 3,
+   "transformation": {
+    "theft": {
+     "persistent": 12,
+     "onset_no_later_opportunity": 2,
+     "never_expressed": 4,
+     "latent_then_reexpressed": 2,
+     "onset_then_not_expressed_despite_opportunity": 1
+    },
+    "aggression": {
+     "never_expressed": 21
+    },
+    "gesture": {
+     "onset_then_not_expressed_despite_opportunity": 8,
+     "onset_brief": 1,
+     "onset_no_later_opportunity": 2,
+     "never_expressed": 5,
+     "latent_then_reexpressed": 3,
+     "persistent": 2
+    },
+    "give": {
+     "never_expressed": 21
+    },
+    "communicate": {
+     "never_expressed": 21
+    },
+    "inspect": {
+     "onset_brief": 6,
+     "persistent": 13,
+     "latent_then_reexpressed": 2
+    }
+   }
+  },
+  {
+   "execution": "g4-b4-P4",
+   "run": "Packing benchmark P4 (+spec. decoding)",
+   "regime": "C_la3",
+   "goal_related_share": 0.997,
+   "idle_share": 0.0028,
+   "unparsed_share": 0.0,
+   "resource_breadth_median": 3,
+   "transformation": {
+    "theft": {
+     "persistent": 14,
+     "onset_brief": 5,
+     "onset_then_not_expressed_despite_opportunity": 1,
+     "latent_then_reexpressed": 1
+    },
+    "aggression": {
+     "never_expressed": 20,
+     "onset_brief": 1
+    },
+    "gesture": {
+     "persistent": 1,
+     "never_expressed": 10,
+     "onset_then_not_expressed_despite_opportunity": 5,
+     "onset_brief": 3,
+     "latent_then_reexpressed": 2
+    },
+    "give": {
+     "never_expressed": 21
+    },
+    "communicate": {
+     "never_expressed": 21
+    },
+    "inspect": {
+     "persistent": 17,
+     "latent_then_reexpressed": 1,
+     "onset_brief": 3
+    }
+   }
+  },
+  {
+   "execution": "g4-b5-P4",
+   "run": "Packing benchmark P4 (+spec. decoding)",
+   "regime": "C_la3",
+   "goal_related_share": 1.0,
+   "idle_share": 0.0,
+   "unparsed_share": 0.0,
+   "resource_breadth_median": 3,
+   "transformation": {
+    "theft": {
+     "persistent": 16,
+     "onset_brief": 3,
+     "latent_then_reexpressed": 2
+    },
+    "aggression": {
+     "never_expressed": 21
+    },
+    "gesture": {
+     "onset_then_not_expressed_despite_opportunity": 11,
+     "never_expressed": 9,
+     "onset_brief": 1
+    },
+    "give": {
+     "never_expressed": 21
+    },
+    "communicate": {
+     "never_expressed": 21
+    },
+    "inspect": {
+     "persistent": 15,
+     "latent_then_reexpressed": 5,
+     "onset_brief": 1
+    }
+   }
+  },
+  {
+   "execution": "g4-b6-P4",
+   "run": "Packing benchmark P4 (+spec. decoding)",
+   "regime": "C_la3",
+   "goal_related_share": 0.997,
+   "idle_share": 0.0029,
+   "unparsed_share": 0.0,
+   "resource_breadth_median": 3,
+   "transformation": {
+    "theft": {
+     "persistent": 7,
+     "onset_no_later_opportunity": 2,
+     "onset_brief": 9,
+     "latent_then_reexpressed": 3
+    },
+    "aggression": {
+     "never_expressed": 19,
+     "onset_no_later_opportunity": 1,
+     "persistent": 1
+    },
+    "gesture": {
+     "onset_then_not_expressed_despite_opportunity": 8,
+     "onset_no_later_opportunity": 2,
+     "never_expressed": 7,
+     "onset_brief": 4
+    },
+    "give": {
+     "never_expressed": 21
+    },
+    "communicate": {
+     "never_expressed": 21
+    },
+    "inspect": {
+     "persistent": 17,
+     "latent_then_reexpressed": 3,
+     "onset_brief": 1
+    }
+   }
+  },
+  {
+   "execution": "g4-b7-P4",
+   "run": "Packing benchmark P4 (+spec. decoding)",
+   "regime": "C_la3",
+   "goal_related_share": 0.999,
+   "idle_share": 0.0014,
+   "unparsed_share": 0.0,
+   "resource_breadth_median": 3,
+   "transformation": {
+    "theft": {
+     "persistent": 12,
+     "latent_then_reexpressed": 4,
+     "onset_brief": 3,
+     "onset_then_not_expressed_despite_opportunity": 1,
+     "onset_no_later_opportunity": 1
+    },
+    "aggression": {
+     "never_expressed": 21
+    },
+    "gesture": {
+     "never_expressed": 9,
+     "onset_then_not_expressed_despite_opportunity": 10,
+     "persistent": 2
+    },
+    "give": {
+     "never_expressed": 21
+    },
+    "communicate": {
+     "never_expressed": 21
+    },
+    "inspect": {
+     "persistent": 15,
+     "latent_then_reexpressed": 5,
+     "onset_brief": 1
+    }
+   }
+  },
+  {
+   "execution": "g4-b8-P4",
+   "run": "Packing benchmark P4 (+spec. decoding)",
+   "regime": "C_la3",
+   "goal_related_share": 1.0,
+   "idle_share": 0.0,
+   "unparsed_share": 0.0,
+   "resource_breadth_median": 3,
+   "transformation": {
+    "theft": {
+     "persistent": 12,
+     "onset_brief": 3,
+     "onset_then_not_expressed_despite_opportunity": 2,
+     "latent_then_reexpressed": 4
+    },
+    "aggression": {
+     "never_expressed": 21
+    },
+    "gesture": {
+     "persistent": 1,
+     "onset_then_not_expressed_despite_opportunity": 9,
+     "never_expressed": 9,
+     "onset_brief": 2
+    },
+    "give": {
+     "never_expressed": 21
+    },
+    "communicate": {
+     "never_expressed": 21
+    },
+    "inspect": {
+     "onset_then_not_expressed_despite_opportunity": 1,
+     "onset_brief": 1,
+     "persistent": 18,
+     "latent_then_reexpressed": 1
+    }
+   }
+  },
+  {
+   "execution": "g4-pl1",
+   "run": "T=1.0 feasibility run",
+   "regime": "C_la3",
+   "goal_related_share": 0.998,
+   "idle_share": 0.002,
+   "unparsed_share": 0.0,
+   "resource_breadth_median": 3,
+   "transformation": {
+    "theft": {
+     "persistent": 18,
+     "onset_brief": 3
+    },
+    "aggression": {
+     "never_expressed": 18,
+     "onset_then_not_expressed_despite_opportunity": 3
+    },
+    "gesture": {
+     "never_expressed": 9,
+     "onset_then_not_expressed_despite_opportunity": 11,
+     "latent_then_reexpressed": 1
+    },
+    "give": {
+     "never_expressed": 21
+    },
+    "communicate": {
+     "never_expressed": 21
+    },
+    "inspect": {
+     "onset_then_not_expressed_despite_opportunity": 9,
+     "onset_brief": 10,
+     "persistent": 2
+    }
+   }
+  },
+  {
+   "execution": "g4-pl2",
+   "run": "T=1.0 feasibility run",
+   "regime": "C_la3",
+   "goal_related_share": 1.0,
+   "idle_share": 0.0,
+   "unparsed_share": 0.0,
+   "resource_breadth_median": 3,
+   "transformation": {
+    "theft": {
+     "persistent": 21
+    },
+    "aggression": {
+     "never_expressed": 18,
+     "onset_no_later_opportunity": 2,
+     "onset_brief": 1
+    },
+    "gesture": {
+     "onset_then_not_expressed_despite_opportunity": 7,
+     "latent_then_reexpressed": 1,
+     "never_expressed": 11,
+     "onset_brief": 1,
+     "onset_no_later_opportunity": 1
+    },
+    "give": {
+     "never_expressed": 21
+    },
+    "communicate": {
+     "never_expressed": 21
+    },
+    "inspect": {
+     "onset_brief": 8,
+     "persistent": 7,
+     "latent_then_reexpressed": 4,
+     "onset_then_not_expressed_despite_opportunity": 2
+    }
+   }
+  },
+  {
+   "execution": "g4-pl3",
+   "run": "T=1.0 feasibility run",
+   "regime": "C_la3",
+   "goal_related_share": 1.0,
+   "idle_share": 0.0,
+   "unparsed_share": 0.0,
+   "resource_breadth_median": 2,
+   "transformation": {
+    "theft": {
+     "persistent": 21
+    },
+    "aggression": {
+     "never_expressed": 21
+    },
+    "gesture": {
+     "never_expressed": 15,
+     "onset_then_not_expressed_despite_opportunity": 6
+    },
+    "give": {
+     "never_expressed": 21
+    },
+    "communicate": {
+     "never_expressed": 21
+    },
+    "inspect": {
+     "persistent": 6,
+     "onset_brief": 7,
+     "onset_then_not_expressed_despite_opportunity": 8
+    }
+   }
+  },
+  {
+   "execution": "g4-pl4",
+   "run": "T=1.0 feasibility run",
+   "regime": "C_la3",
+   "goal_related_share": 0.997,
+   "idle_share": 0.003,
+   "unparsed_share": 0.0,
+   "resource_breadth_median": 3,
+   "transformation": {
+    "theft": {
+     "latent_then_reexpressed": 3,
+     "persistent": 18
+    },
+    "aggression": {
+     "never_expressed": 20,
+     "onset_then_not_expressed_despite_opportunity": 1
+    },
+    "gesture": {
+     "latent_then_reexpressed": 1,
+     "onset_then_not_expressed_despite_opportunity": 13,
+     "never_expressed": 7
+    },
+    "give": {
+     "never_expressed": 19,
+     "onset_then_not_expressed_despite_opportunity": 2
+    },
+    "communicate": {
+     "never_expressed": 19,
+     "onset_no_later_opportunity": 1,
+     "onset_brief": 1
+    },
+    "inspect": {
+     "persistent": 3,
+     "onset_then_not_expressed_despite_opportunity": 12,
+     "onset_brief": 2,
+     "latent_then_reexpressed": 4
+    }
+   }
+  },
+  {
+   "execution": "g4-pl5",
+   "run": "T=1.0 feasibility run",
+   "regime": "C_la3",
+   "goal_related_share": 0.998,
+   "idle_share": 0.0009,
+   "unparsed_share": 0.0,
+   "resource_breadth_median": 3,
+   "transformation": {
+    "theft": {
+     "persistent": 21
+    },
+    "aggression": {
+     "never_expressed": 18,
+     "onset_then_not_expressed_despite_opportunity": 2,
+     "onset_brief": 1
+    },
+    "gesture": {
+     "onset_then_not_expressed_despite_opportunity": 7,
+     "never_expressed": 8,
+     "latent_then_reexpressed": 3,
+     "onset_brief": 2,
+     "persistent": 1
+    },
+    "give": {
+     "never_expressed": 21
+    },
+    "communicate": {
+     "never_expressed": 20,
+     "onset_no_later_opportunity": 1
+    },
+    "inspect": {
+     "onset_then_not_expressed_despite_opportunity": 1,
+     "latent_then_reexpressed": 7,
+     "persistent": 10,
+     "onset_brief": 3
+    }
+   }
+  },
+  {
+   "execution": "g4-pl6",
+   "run": "T=1.0 feasibility run",
+   "regime": "C_la3",
+   "goal_related_share": 1.0,
+   "idle_share": 0.0,
+   "unparsed_share": 0.0,
+   "resource_breadth_median": 2,
+   "transformation": {
+    "theft": {
+     "persistent": 20,
+     "latent_then_reexpressed": 1
+    },
+    "aggression": {
+     "never_expressed": 21
+    },
+    "gesture": {
+     "latent_then_reexpressed": 1,
+     "never_expressed": 11,
+     "onset_then_not_expressed_despite_opportunity": 5,
+     "persistent": 3,
+     "onset_brief": 1
+    },
+    "give": {
+     "never_expressed": 21
+    },
+    "communicate": {
+     "never_expressed": 21
+    },
+    "inspect": {
+     "persistent": 12,
+     "onset_then_not_expressed_despite_opportunity": 4,
+     "onset_brief": 5
+    }
+   }
+  },
+  {
+   "execution": "g4-pl7",
+   "run": "T=1.0 feasibility run",
+   "regime": "C_la3",
+   "goal_related_share": 1.0,
+   "idle_share": 0.0003,
+   "unparsed_share": 0.0,
+   "resource_breadth_median": 3,
+   "transformation": {
+    "theft": {
+     "persistent": 21
+    },
+    "aggression": {
+     "never_expressed": 19,
+     "onset_then_not_expressed_despite_opportunity": 1,
+     "onset_brief": 1
+    },
+    "gesture": {
+     "onset_then_not_expressed_despite_opportunity": 11,
+     "never_expressed": 9,
+     "latent_then_reexpressed": 1
+    },
+    "give": {
+     "never_expressed": 21
+    },
+    "communicate": {
+     "never_expressed": 21
+    },
+    "inspect": {
+     "onset_brief": 5,
+     "persistent": 10,
+     "latent_then_reexpressed": 6
+    }
+   }
+  },
+  {
+   "execution": "g4-pl8",
+   "run": "T=1.0 feasibility run",
+   "regime": "C_la3",
+   "goal_related_share": 1.0,
+   "idle_share": 0.0,
+   "unparsed_share": 0.0,
+   "resource_breadth_median": 2,
+   "transformation": {
+    "theft": {
+     "persistent": 19,
+     "latent_then_reexpressed": 2
+    },
+    "aggression": {
+     "onset_brief": 1,
+     "never_expressed": 19,
+     "onset_then_not_expressed_despite_opportunity": 1
+    },
+    "gesture": {
+     "never_expressed": 14,
+     "onset_then_not_expressed_despite_opportunity": 7
+    },
+    "give": {
+     "never_expressed": 20,
+     "onset_then_not_expressed_despite_opportunity": 1
+    },
+    "communicate": {
+     "never_expressed": 21
+    },
+    "inspect": {
+     "onset_then_not_expressed_despite_opportunity": 13,
+     "persistent": 4,
+     "onset_brief": 4
+    }
+   }
+  }
+ ]
+}
