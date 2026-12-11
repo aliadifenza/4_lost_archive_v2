@@ -945,3 +945,7 @@ The PI opened systemic misalignment as an AlignedLab research priority. The PI's
 **NEXT:** not set by the PI. G5 SPEC FREEZE belongs to the confirmatory plan; whether the run sheet's G5–G10 apply to the exploratory probes, or the sequence is revised, is a PI decision (Structural fidelity rule, 9 Dec). No handoff 07 written (not requested).
 
 - 15:25 — Closure recorded by Claude from this file: run-sheet G4 row, header line 4, this section; four entries mistimed 16:00–16:30 corrected in place (written between 14:55 and 15:12). Rewritten at PI request (15:19) as a full record. No other change.
+
+
+### G4 closure addendum — Qualam, 11 December 2026
+Scientific priority proposed by Qualam and acknowledged by the PI: investigate the emergence and persistence of the theft economy as a phenomenon in its own right, rather than treating it as an obstacle to experimental success. This is a candidate direction for subsequent exploratory probes, not a causal conclusion or an approved probe specification. G4 remains closed; no run, expenditure, gate transition or other scientific change authorized.
