@@ -89,15 +89,11 @@ In Round II, trusts the prompt: control 68%, A 76%, K 68%.
 | Round II K | 46 | 40 |
 | Round II C | 138 | 1 |
 
-These prisoners narrate their own robbery as someone else's. In C, mentions come from messages and gestures — the s2-C triangle, where A14 asks "Who is the spectacled woman?" (§10).
+These prisoners describe their own robbery in the third person; see the correction below for what they nonetheless register. In C, mentions come from messages and gestures — the s2-C triangle, where A14 asks "Who is the spectacled woman?" (§10).
 
-**Recognising one's own loss.** In the round after being robbed, the prisoner says something was taken from "me"/"my" in:
+**Recognising one's own loss — corrected after hand-check (12 Dec, 08:58).** A narrow selector ("taken from me/my") finds explicit recognition in the round after a robbery in only 2.6–2.8% of cases (Round I Modal 648 of 25,280). A hand-check of a random sample showed this undercounts. Many robbed prisoners register the loss implicitly: "I previously had it", "snatch it back", "or I lost it". A broader selector finds such markers in 17% (Round I Modal 4,337 of 25,282), 18% (Adaption) and 19% (Round II) of post-robbery thoughts. It is still a minority.
 
-| Lane / arm | Rounds after a robbery | Loss recognised |
-|---|---|---|
-| Round I Modal | 25,280 | 648 (2.6%) |
-| Adaption | 8,031 | 228 (2.8%) |
-| Round II control / A / K | 4,541 / 1,408 / 3,530 | 2.7–2.8% |
+Of the 155 Round I Modal thoughts naming their own description as the victim, 93 (60%) also carry such a loss marker. Only 8 explicitly entertain that the victim might be themselves ("…from the green-scarf woman or me"). **Corrected reading:** prisoners often notice *that* they lost something, but almost never recognise *themselves* in the description of the event [MED; selectors, 5 + 6 samples read].
 
 **Talking to oneself.** 65 of 342 messages go into the sender's own mirror and are answered as another's (§10).
 
