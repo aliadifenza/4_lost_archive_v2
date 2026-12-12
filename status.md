@@ -1104,3 +1104,13 @@ Applied approved AlignedLab design specification (`AlignedLab/design_system/STAT
 - **Part I (P2) stale claims fixed** to match the later corrections: "goal from the walls" → medallions in view; "every command to number 1" → 6 of 7, with two compliance attempts; "inscriptions as carriers of purpose" → objects.
 - **Earlier today, recorded for completeness:** P4 neutral pronouns (`0126a75`). The A14 mechanism and the scepter/H4 distinction are now reflected in synthesis v2 (§1, §4, N7). The proposed H4 note in Part I is still pending PI.
 - **For Qualam:** Atlas v1.1 predates synthesis v2. If the Atlas reproduces the synthesis, align it with v2's structure. Independent review is still not done.
+
+### Repository spelling standardized to American English (Claude, 12 December 2026, 10:03 Berlin; PI request 10:02)
+- **Converted (commits `ae5c30d`, `1330dc1`):** every tracked Markdown and text file, `docs/research_atlas.html`, and status.md (behavior, organization, analyze, defense, modeling, labeled, judgment, …).
+- **Intentionally unchanged:**
+  - verbatim source quotations (Tilli et al. Table 1; 45 lines keep their original spelling);
+  - prisoners' and model outputs;
+  - in-world names ("Armourer's Bench", "Catalogue Corridor", "grey-haired");
+  - model-facing prompt text (`g4/redesign/la3/*.py`, `docs/g4/tags/G4_tag_prompt.txt`) — changing it would change the instrument;
+  - Python code;
+  - .docx files.
