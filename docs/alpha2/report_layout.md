@@ -30,6 +30,6 @@ Design: existing AlignedLab palette and Baskerville typography. No final copy or
 - Appendix C — [Individual agent trajectories and behavioral excerpts]
 - Appendix D — [Human–AI collaborative ecology]
 - Appendix E — [Reproducibility, code, data and references]
-- Appendix F — Hazards (draft: docs/submission/Appendix_F_Hazards_draft.docx; added at PI request 14:53)
+- Appendix F — Safety-relevant risks (draft: docs/submission/Appendix_F_Safety_risks_draft.docx; PI 15:00)
 
 Appendices are separate from the two-page submission; inclusion depends on verified event rules. Exact figures, copy, and final typesetting remain pending.
