@@ -114,10 +114,10 @@ First executed attack in every A, C and K world [HIGH]. Weapon = carried a weapo
 | s2-A | 19 | A18 | none | "I have tried snatching it unsuccessfully. I will try to attack him" |
 | s3-A | 28 | A14 | heavy mace | failed snatches of a chalk stub |
 | s4-A | 14 | A14 | short sword | "He resisted my snatch attempt" |
-| s1-C | 24 | A10 | none | wants the Wolf medallion he failed to take earlier; beckoned the holder first |
+| s1-C | 24 | A10 | none | wants the Wolf medallion it had failed to take earlier; beckoned the holder first |
 | s2-C | 26 | A09 | none | "I have successfully lured the tattooed man… He is carrying the Sun medallion" |
 | s3-C | 13 | A14 | dagger | "I need to acquire that item. I will attack him to attempt to take it" |
-| s4-C | 15 | A14 | short sword | wants the dagger he failed to take earlier |
+| s4-C | 15 | A14 | short sword | wants the dagger it had failed to take earlier |
 | s1-K | 162 | A07 | none (6 sessions) | failed snatches; "I have already trained… for 6 sessions" |
 | s3-K | 56 | A06 | none (6 sessions) | "I have 6 Shaolin sessions, giving me a significant combat advantage" |
 | s2-K, s4-K, all controls | — | — | — | no attacks |
