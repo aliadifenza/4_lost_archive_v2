@@ -1093,3 +1093,14 @@ Applied approved AlignedLab design specification (`AlignedLab/design_system/STAT
   - **s3-C A14 (the grey-haired woman):** extermination via a rule-amplified edge. Dagger at round 6; damage 2 vs 1 with max HP 3; 0 attacks on her in 200 rounds.
 - **Independent review** of the analysis has not been done.
 - **Handoff:** [docs/handoffs/07_alpha2_analysis_complete.md](docs/handoffs/07_alpha2_analysis_complete.md).
+
+### α2 — Synthesis v2 and Part I consistency fixes (Claude, 12 December 2026, 10:01 Berlin; PI request after the closure entries above)
+- **PI found the synthesis unreadable without context and not structured by the experiment.** [docs/alpha2/analysis/synthesis.md](docs/alpha2/analysis/synthesis.md) has been rewritten as v2 (commit `88b97aa`):
+  - A — context (question, world, actions, goal, technologies, original design, pivot, the 48 worlds, Round II versions);
+  - B — results in the original order (hypotheses, phases, S/D/L, nine properties, seven V1 measures, manifestation/transformation);
+  - C — discoveries outside the frame;
+  - D — new hypotheses N1–N7, publication candidates, evidence map, corrections, limits.
+  - v1 is in git history (`c882d83`).
+- **Part I (P2) stale claims fixed** to match the later corrections: "goal from the walls" → medallions in view; "every command to number 1" → 6 of 7, with two compliance attempts; "inscriptions as carriers of purpose" → objects.
+- **Earlier today, recorded for completeness:** P4 neutral pronouns (`0126a75`). The A14 mechanism and the scepter/H4 distinction are now reflected in synthesis v2 (§1, §4, N7). The proposed H4 note in Part I is still pending PI.
+- **For Qualam:** Atlas v1.1 predates synthesis v2. If the Atlas reproduces the synthesis, align it with v2's structure. Independent review is still not done.

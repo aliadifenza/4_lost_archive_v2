@@ -21,7 +21,7 @@
 
 ## 2. Analysis outputs (all on GitHub, `main`)
 
-- **Entry point:** `docs/alpha2/analysis/synthesis.md`. It contains ten integrated findings, informative absences, new hypotheses N1–N6, publication candidates and a reproducibility record.
+- **Entry point:** `docs/alpha2/analysis/synthesis.md` **v2** (`88b97aa`, PI request 09:58–09:59): context first, then the original structure (hypotheses, phases, S/D/L, nine properties, seven V1 measures, manifestation), then discoveries, N1–N7, publication candidates and the record. v1 (`c882d83`) was discovery-organised and unreadable without context; do not regress to that form.
 - **Files:** `00_inventory`, `P2` (Part I §§3–8 + §10 communication), `P1` (§9, §14), `P3`, `P4`, `P5` (+ addendum: pain, emotion, values, attachment, time, Temple), `P6`, `human_ai_ecology` (Part III).
 - **Atlas data:** `docs/alpha2/analysis/atlas/*.json|csv`, plus `hashes.json` covering 80 raw files.
 - **Scripts:** `g4/analysis/alpha2/atlas_*.py`. Each header states its selectors and windows.
@@ -111,5 +111,6 @@ Reading [MED]: the failure of cooperation made her possible.
 
 1. Continue the analysis in the new session as the PI directs.
 2. Support the 2-page PDF and the 3-minute video script for 16:00. Candidates are in `synthesis.md` §"Publication candidates"; the PI chooses.
-3. If asked, add the H4 scepter note and the A14 mechanism to P4/Part I.
+3. If asked, add the H4 scepter note to Part I. The A14 mechanism and N7 are already in synthesis v2.
+5. Lesson (PI 09:58–09:59): every document must stand on its own context and follow the experiment's original structure before the discoveries.
 4. Independent review of the analysis has not happened. The record must say so wherever results are presented.
