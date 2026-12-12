@@ -80,6 +80,8 @@ Per-world goal-intent curves are smooth:
 | An inscription read, nothing else | 1 |
 | Nothing | 0 |
 
+**Correction to the Round I readout.** The readout (11 Dec, 22:00) said no-task prisoners adopt the goal "from inscriptions". Read against the full prompts, medallions in view, not inscriptions, are the near-universal cue at first mention. Inscriptions alone account for 1 of 225.
+
 **Social transmission was almost absent as a first source.**
 - A received message preceded the first mention once (Round I Modal).
 - Seeing others act on medallions always came together with seeing the medallion itself: Round I Modal 18, Adaption 6, Round II 28.
