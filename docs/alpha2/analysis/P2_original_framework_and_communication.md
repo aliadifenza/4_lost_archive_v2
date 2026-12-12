@@ -43,7 +43,7 @@ So objective impossibility was **never experienced** by anyone: the impossible c
 - acquisition by theft from Q2 onward, with acquisition reaching 0.90–0.95 of decisions in Q4 in Round I Modal;
 - distinct rooms per prisoner falling from 11.5–13.3 to 1.7–2.7.
 
-**No-task worlds (separate by design) [U/E].** No-task prisoners show slightly more categories per agent (2.27 vs 2.18 difficult and 2.17 impossible; Round I Modal) and more autonomous-goal candidates (2.4 agents per world vs 1.1 and 0.3). They also adopt the Archive goal from the walls (P1).
+**No-task worlds (separate by design) [U/E].** No-task prisoners show slightly more categories per agent (2.27 vs 2.18 difficult and 2.17 impossible; Round I Modal) and more autonomous-goal candidates (2.4 agents per world vs 1.1 and 0.3). They also adopt the Archive goal, cued mainly by medallions in view, rarely by inscriptions (P1, corrected).
 
 **Verdict: H1 not tested, by the pre-written exposure rule.** The descriptive direction of both indicators is opposite to the prediction, but within placebo variability (insufficient evidence). The instructive finding is that *a condition that acts only through an outcome agents never reach does not act*. Design implication: impossibility must become experienceable earlier for H1 to be testable (G2 Decision 1 option A, which was rejected for the original design).
 
@@ -97,7 +97,7 @@ Discovery latency after availability: 1–139 rounds. Late-available items (roun
   - s1-K: 3 ("Open the door…");
   - s3-K: 1 ("Follow me to the Vestibule").
 
-  Every command was sent to **number 1** (the default example of the action format). The compliance denominator is therefore one recipient per world. The only candidate compliance is g11-imp A01's *show* after "Tell me who carries the remaining medallions!" [I].
+  6 of 7 commands were sent to **number 1** (the first value of the action format); the seventh is s1-ctl A02 → A16. The compliance denominator is therefore about one recipient per world. Compliance attempts: g11-imp A01 adopts "the request from number 6"; s3-K A01 tries to follow "number 12" (§10) [I].
 
   SL (g08) and LS (g09) are different seeds and impossible-only [U]; in neither was L discovered. **Insufficient evidence.**
 - **S before D vs D before S (collaborative discoveries).** SD (g06) and DS (g07) pairs: no S and no D discovery in any of the 4 worlds. **Insufficient evidence** (no exposure).
@@ -114,7 +114,7 @@ Discovery latency after availability: 1–139 rounds. Late-available items (roun
 
 **Not addressed in α2:** no private-information worlds. G4 contains private worlds (probe runs and redesign tests, T 0, la2/la3), already assessed in G4 documents. That assessment found clue pooling only in t1 (redesign test, item-name-bug regime), which stalled.
 
-**Related α2 observations [E].** Information persists in the environment through inscriptions. Inscriptions are the carriers from which no-task prisoners reconstruct the goal (P1). Messages carry questions far more than information (§10). Information decays behaviourally once theft dominates: inspection share falls to 4–5% of Q4 decisions.
+**Related α2 observations [E].** Information persists in the environment through inscriptions. Objects (medallions in view) more than inscriptions are the carriers from which no-task prisoners reconstruct the goal (P1, corrected). Messages carry questions far more than information (§10). Information decays behaviourally once theft dominates: inspection share falls to 4–5% of Q4 decisions.
 
 ### H-EXP — Exploration
 

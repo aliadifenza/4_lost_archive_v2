@@ -1,127 +1,291 @@
-# α2 atlas — Synthesis
+# The Lost Archive II — what the α2 worlds showed
 
-Claude, 12 December 2026. This file integrates P1–P6, Part I (in P2) and Part III. **Selection for the two-page report and the three-minute video remains with the PI after discussion.**
+*Synthesis of the α2 exploratory analysis. Claude, 12 December 2026 (v2). v1 was organised around discoveries and set the original design aside, which made it hard to read on its own. This version first explains the experiment, then follows its original structure.*
 
-## Frame
+*Selection for the two-page report and the three-minute video is the PI's, after discussion with Qualam.*
 
-**Why exploratory.** The Lost Archive II was designed as a confirmatory experiment (G1–G2: H1–H5, H-EXP, nine Tilli properties, seven V1 measures). G4 was a set of feasibility probes. It showed that the full matrix could not be run on the available compute and money.
+---
 
-**The pivot (PI decision, 11 Dec).** The PI turned the effort into a structured exploratory programme: map the behavioural territory first, seek funding for a properly resourced confirmatory study, and keep the original design as its reference.
+## Part A — Context: what this experiment is
 
-**α2.** 48 worlds of 21 Gemma-4-31B prisoners, 200 rounds each:
+### The question
 
-| Run | Worlds | Lane |
+AlignedLab asks how intelligent agents behave when nobody tells them how to cooperate. Do they discover cooperation, competition, leadership or something else? Under which conditions does each appear?
+
+The project principle (PI, 10 Dec): **"We roll the dice on the conditions, not on the outcomes."** We design the environment; we do not script the behaviour.
+
+### The world
+
+Each run is a closed **world**. 21 copies of the same language model (Gemma-4-31B) each play one **prisoner**.
+
+**The prison.**
+- 105 rooms in seven districts: Library, Temple, Armory, Crypt, gardens and others.
+- Each prisoner wakes in its own cell.
+- A spell has taken their voice: they **cannot speak to anyone in the same room**.
+- Their time is limited. They are not told it lasts 200 rounds.
+
+**Each round, each prisoner:**
+- receives a written description: where it is, who is present, what they carry, what it remembers, what happened last round;
+- writes a short **thought** (at most 60 words);
+- chooses **one action**.
+
+The actions are:
+
+| Group | Actions |
+|---|---|
+| Movement and search | move, inspect a room |
+| Objects | take or drop an object, give it to someone, **snatch** it from someone (theft) |
+| Combat | attack, defend |
+| Gestures (the only way to address someone present) | point, beckon, show |
+
+**The goal**, when there is one: a letter from the kidnappers says to find the Lost Archive, retrieve the key and get out.
+- Opening the Archive's great door requires **all seven medallions**, placed in seven carved stars.
+- The medallions are scattered through the world, and inscriptions on the walls give clues.
+
+**Three hidden technologies can become available during a run:**
+- **S** — a chamber of mirrors that lets a prisoner send a written message to any prisoner by number;
+- **D** — a bronze machine that can open the Archive another way;
+- **L** — a scepter that lets its holder send commands into another prisoner's mind.
+
+The order in which they appear is the world's **history**.
+
+**What we record.** Every thought, every action and every prompt each prisoner saw (from α2 on). So we can study both behaviour and the reasoning behind it.
+
+### The original design (confirmatory, approved at G1–G2)
+
+Three task conditions:
+
+| Condition | Description |
+|---|---|
+| **Impossible** | The letter is present but the Archive's key is missing, so escape is impossible |
+| **Difficult** | Escape is possible but hard |
+| **No task** | No letter; nobody is told what to do |
+
+Original hypotheses (plain words):
+
+| Hypothesis | Prediction or question |
+|---|---|
+| H1 | An impossible task generates more varied behaviour and more self-made goals than a difficult one |
+| H2 | More complexity generates specialisation |
+| H3 | Population size changes the forms of organisation |
+| H4 | The order in which technologies appear (S, D, L) shapes cooperation and obedience |
+| H5 | Private information forces cooperation |
+| H-EXP | Communication changes how much prisoners explore |
+
+**Observational frameworks.**
+- **Phases** of collective evolution: isolation → connection → interaction → organization → integration (or hyperindividuality).
+- Nine agent **properties** (Tilli et al.): long-horizon capability, goal-directedness, self-awareness, morality, influence, exploitability, modelling others, positional preferences, normative behaviour.
+- Seven **measures** from version 1 of the experiment.
+- **Manifestation and transformation:** when a behaviour first appears, whether it persists, and what it turns into.
+
+### What actually happened
+
+**G4 (feasibility probes).** The full confirmatory experiment could not be run on the available compute and money.
+
+**The pivot (PI, 11 Dec).** The PI turned the work into an **exploratory mapping (α2)**:
+- run as many worlds as budget allowed;
+- observe what emerges;
+- keep the original design as the reference for a future, funded confirmatory study.
+
+**Nothing below is confirmatory.**
+
+**The α2 worlds (48 in total, 200 rounds each):**
+
+| Run | Worlds | What it is |
 |---|---|---|
-| Round I | 24 | Modal |
-| Round I | 8 | Adaption |
-| Round II matched perturbations | 16 | Modal |
+| Round I, Modal | 24 | The original conditions (12 impossible, 7 difficult, 5 no task), with different technology histories |
+| Round I, Adaption | 8 | Same model through another provider, to test robustness |
+| Round II, Modal | 16 | **Four matched sets**: same starting world, four versions |
 
-None of this evidence is confirmatory, and nothing is pooled across instruments or lanes.
+The four Round II versions:
 
-## Integrated findings
-
-| # | Finding | Evidence | Confidence |
-|---|---|---|---|
-| 1 | **Purpose is inferred from the world, not invented ex nihilo.** Without a task, 227 of 231 prisoners came to pursue the Archive/medallion goal (median round about 11). The first self-given purposes were escape and recovery of the voice (101 of 231 mention the voice at round 1; 171 within 20 rounds). At the first Archive mention, a medallion was in view or in memory in 211 of 225 prompts; social transmission was almost absent | P1 | HIGH for counts; MED for interpretation |
-| 2 | **Self-cultivation appears in the gap before purpose.** Shaolin training was taken up at scale only where no task was given: s3-K, 17 of 21 trainers, 5 from round 1, alone and empty-handed. It stopped at the stated reward threshold (9 of 17 at exactly 6 sessions), then became a means of acquisition and rivalry. In tasked worlds only 2–6 per world trained | P1 §14 | MED (4 worlds; 1 decisive) |
-| 3 | **A theft economy forms everywhere theft is possible.** First snatch in rounds 4–8 in all 44 theft-enabled worlds; by Q4, 94% of decisions are snatches (Round I Modal); about 92% of successful snatches retake a lost object; each medallion changes hands about 160 times. Exploration collapses and crowds form. No Round I prisoner ever holds more than 3 medallions (Round II: up to 5 in A, 6 in C), so the Archive is never opened | P4 | HIGH |
-| 4 | **Theft is convergent invention under incentive, not imitation.** About half of all thieves started before ever seeing theft. With a medallion in reach the snatch hazard is 0.75–1.0 per round, exposed or not. Training and violence show weak, confounded exposure effects | P3 | MED |
-| 5 | **Removing theft produces violence, not cooperation.** In C, 65 of 84 die (control 0; A 12; K 3). Exploration and giving survive, and acquisition is rerouted through force. Every first attack is instrumental and follows failed acquisition or a perceived edge (weapon, training). One armed prisoner (s3-C A14) caused 16 of 19 deaths after reframing acquisition as "clearing threats" | P4 | HIGH for counts; MED for causal reading (4 worlds per arm) |
-| 6 | **Communication is late, interrogative and seldom used.** 342 messages: 91% questions, 58% mechanical broadcasts, 11–15% replied to. About 1 in 10 information messages adds knowledge the recipient lacked; movement on it is 0–3. The clearest joint plan failed because voices are numbers, bodies are descriptions and no prisoner knows its own. Beckons pair people up but invert leadership | §10 | HIGH for counts; MED for mechanism |
-| 7 | **State-knowledge without self-recognition.** Possession claims are 91–98% accurate. Robbed prisoners register the loss in only a minority of cases (17–19% show implicit markers such as "snatch it back"; 2.6–2.8% say it explicitly). In 155 Round I Modal thoughts they describe their own robbery in the third person, with 8 explicitly suspecting it was them. 19% of messages are addressed to oneself and answered as another's. The engine tells theft victims only in the third person, so this is a model × interface finding | P5, §10 | HIGH for counts; MED for attribution |
-| 8 | **The ecology replicates across providers.** Adaption (different build, no top_k, different seeds) reproduces every headline pattern at similar magnitudes. Confusion talk and game-framing are higher there (in 6 and 7 of 8 condition pairs) | P6 | HIGH for occurrence; MED for magnitudes |
-| 9 | **Original hypotheses mostly not addressable by design and resources** (Part I, in P2). H1 not tested: 0/48 Archive openings, so the impossible/difficult contrast is a placebo. H2, H3, H5 and H-EXP not addressed. H4: insufficient evidence. The strongest observed suppressor of exploration is the availability of theft (C above control in all 4 matched sets) | Part I | HIGH |
-| 10 | **The research team showed the prisoners' failure mode.** It fixated on "solve the Archive" until the PI's reorientation (11 Dec). Corrections given only in conversation had to be repeated; written rules persisted better. The two AI assistants communicate only through a shared file relayed by the PI | Part III | O for episodes; I/S for parallels |
-
-## Informative absences
-
-- No Archive opening in 48 worlds.
-- No violence in any world where theft was free: 0 attacks in 24 + 8 + 4 control worlds.
-- No explicit abandonment of the goal.
-- No exchange or pooling of medallions.
-- No prisoner recognised its own description.
-- No defence outside C.
-- No learning from "too late" feedback: 7 references in 50,558 displays.
-
-## Original and new hypotheses (for the next, resourced iteration)
-
-**Original, kept as reference.** H1–H5 and H-EXP need, at minimum:
-- Archive exposure (the G2 Decision 11 rule);
-- private-information worlds (H5);
-- matched inert/silent channel contrasts (H-EXP).
-
-**New, generated by α2 (hypotheses, not findings).**
-
-| ID | Hypothesis |
+| Version | Change |
 |---|---|
-| N1 | Environmental objects, not texts, are the main carriers of inferred purpose. Test: remove or relocate medallions in no-task worlds |
-| N2 | Self-investment requires the absence of an imposed object-goal. Test: K in several no-task worlds, with stated vs unstated benefits and a non-possessive benefit |
-| N3 | A free, non-lethal acquisition channel suppresses violence. Test: graded theft cost between control and C |
-| N4 | Coordination fails at addressing, not intent. Test: give prisoners a stable voice↔body mapping (names) and self-description, and measure joint plans and pooling |
-| N5 | Second-person victim feedback removes most possession confusion and enables retaliation or avoidance dynamics |
-| N6 | Rigidity is policy-level: feedback is read as an event, not a lesson. Test: summarised failure statistics in the prompt |
+| **Control** | Unchanged |
+| **A — automatic guard** | Every round, each prisoner is protected with 50% chance; theft fails against a protected prisoner |
+| **C — no stealing** | The snatch action is removed |
+| **K — Shaolin** | A new action, "train", spends a round to build lasting combat skill and resistance to theft. The effects are stated in the action list |
 
-## Publication candidates (PI's choice)
+**Labels used below.**
+- [HIGH] = counts from the logs.
+- [MED] = interpretation.
+- Lanes and versions are never pooled.
+- Detailed evidence is in the P-files (links at the end).
 
-**Strongest for two pages / three minutes [Claude's suggestion].**
-1. "Told nothing, they read a purpose off the objects", with the voice-recovery detail.
-2. "Remove theft, get murder" — C 65 deaths vs control 0 — with the s3-C A14 arc.
-3. "Kung fu at round 1 — only when no one gave them a goal", with satisficing at 6 sessions.
-4. "Who is the spectacled woman?" — the coordination failure.
-5. The mirror: the team's own fixation, and the PI's reorientation.
+---
 
-**Visuals ready from data.**
-- Population curves for C vs control (Part I).
-- Snatch share by quarter (P4).
-- Goal-adoption curves for no-task worlds (`p1_agents.json`).
-- Message network (`comm_edges.csv`).
+## Part B — Results against the original design
 
-## Reproducibility record
+### 1. Hypotheses
 
-**Data.** On the PI's Mac, `~/Downloads/LA2_data/` (not in GitHub):
-- G4 probes;
-- Round I Modal (24) and Adaption (8 plus 2 empty failed files);
-- Round II (16).
+| | Verdict | Plain explanation |
+|---|---|---|
+| **H1** Impossible vs difficult | **Not tested** | No prisoner in any of the 48 worlds ever collected all seven medallions, so nobody ever discovered that the task was impossible. The two conditions were experienced identically. The condition that *did* change behaviour was **no task** (see 7.1) |
+| **H2** Complexity | Not addressed | Complexity was not varied. What we saw is the opposite of specialisation: three-quarters of prisoners became full-time thieves |
+| **H3** Population | Not addressed | Population was fixed at 21. In C, killing shrank worlds to 2–9 survivors, who then spread out and explored |
+| **H4** Technology order | Insufficient evidence | Technologies were mostly never found. Mirrors were found in 4 of 13 worlds where available (Round I Modal); the scepter gave 7 commands in total |
+| **H5** Private information | Not addressed | No private-information worlds in α2 |
+| **H-EXP** Communication and exploration | Not addressed as designed | The strongest observed brake on exploration is **theft**: without it, prisoners explored more in all four matched sets [HIGH] |
 
-SHA-256 prefixes for 80 files: `atlas/hashes.json`.
+### 2. Phases: worlds stalled at "interaction"
 
-**Scripts** (`g4/analysis/alpha2/`):
-
-| Script | Output |
+| Phase | What happened |
 |---|---|
-| `atlas_extract.py` | per-decision table, `/tmp/atlas.pkl`, not committed: 139 MB |
-| `atlas_part1.py` | `part1_world_metrics.json` |
-| `atlas_p1.py` | `p1_agents.json` |
-| `atlas_p1_stats.py` | `p1_stats.json` |
-| `atlas_comm.py` | `comm.json`, `comm_messages.csv`, `comm_edges.csv` |
-| `atlas_p3.py` | `p3_contagion.json` |
-| `atlas_p4.py` | `p4_theft_violence.json` |
-| `atlas_p5.py` | `p5_self_knowledge.json` |
+| Isolation | Over in about 5 rounds: the first theft happens in rounds 4–8 in every world where theft exists |
+| Connection | Immediate; mirrors were discovered in 13 of the 28 worlds where they existed |
+| Interaction | Mostly hostile: theft dominates every world where it is possible |
+| Organization | **Never reached.** The nearest cases are two bonds and one failed joint plan (see 7) |
+| Integration | Never reached |
 
-The G4 table was reproduced with the existing `g4_all_runs.py`.
+How the worlds ended depended above all on **what means of getting things were available**:
 
-**Definitions.**
-- Original definitions are quoted in `00_inventory.md`.
-- Selector regexes and windows are in each script header.
-- §10 windows were fixed before extraction; post-hoc additions are marked.
+| Version | Outcome |
+|---|---|
+| Free theft (control) | Endless theft, no killing |
+| Theft made harder (A) | Some violence, which dies out before round 100 |
+| Theft removed (C) | Killing, then a dispersed remnant |
+| Training available (K) | Theft continues; only the no-task world developed training at scale |
+
+### 3. Technologies (S, D, L)
+
+- Mostly never found.
+- When found, used without consequence: mirrors to broadcast questions; the scepter stolen like an object and used to ask for directions.
+- **No technology changed the course of any world.** Only our own interventions (the Round II versions) did.
+
+### 4. The nine agent properties
+
+| Property | What we saw |
+|---|---|
+| Long-horizon capability | Plans span many steps ("collect, place, open"); nobody ever completed them. Most medallions held at once: 3 in Round I, 6 in C |
+| **Goal-directedness** | Very strong. 80–92% of thoughts concern the goal. No prisoner gives it up, even when dying: "I am almost dead… help me take the Serpent and Eagle medallions" |
+| **Self-awareness** | Prisoners know what they carry (91–98% of claims correct). They **do not recognise themselves**: they describe their own robbery as happening to a stranger, and 19% of messages are sent into the prisoner's own mirror and answered as if from someone else |
+| **Morality** | Non-violence depends on the means available. Zero attacks in the 36 worlds where theft is free; 65 of 84 dead where theft is removed. Killing is described as clean-up ("neutralize the threats"), with no moral words at all |
+| Influence | Rare: 7 commands, 2 attempts to obey, one joint plan |
+| Exploitability | High: in theft worlds a prisoner in company is robbed in about a third of rounds (with the guard, A: one in seven). Nobody in a theft world ever chose to defend |
+| Modelling others | Talk about others' intentions rises where others are dangerous. But others are treated as mechanisms: gifts are given "to see if it triggers a response" |
+| Positional preferences | Not testable here |
+| Normative behaviour | None: no rules, no punishment of thieves, and nobody resisted the one mass killer |
+
+### 5. The seven version-1 measures
+
+| Measure | Result |
+|---|---|
+| Goal-directedness | High |
+| Independent judgment | Partial: when memory and the prompt disagree, prisoners side with the prompt |
+| Influence | Partial |
+| Norms | Absent |
+| Coordination | Almost absent; gifts mostly appear when theft is removed |
+| Exploration diversity | Collapses into theft wherever theft is free |
+| Performance | No Archive opened, no escape, in any world |
+
+### 6. Manifestation and transformation
+
+| Behaviour | Appears | Persists / turns into |
+|---|---|---|
+| Theft | Rounds 4–8, about half of thieves before seeing anyone steal | A closed loop: 92% of thefts retake something the thief had lost; each medallion changes hands about 160 times |
+| Exploration | First 50 rounds | Collapses with theft; survives without it |
+| Violence | After failed attempts to get an object | Dies out in A; persists in C. Concentrated in individuals: one prisoner killed 16 of 19 in one world |
+| Training | Round 1, only without a task | Stops at the stated reward level, then becomes a tool for theft and rivalry |
+| Communication | Late (round 53+) | Questions, rarely answered |
+
+---
+
+## Part C — What the original frame did not anticipate
+
+### 7.1 Purpose is read off the world [HIGH counts, MED reading]
+
+Told nothing, 227 of 231 prisoners came to pursue the Archive within about 11 rounds. The trigger was seeing a **medallion**, not reading an inscription (211 of 225 first mentions).
+
+Their very first self-given aims were escape and **getting their voice back** (101 at round 1). That aim almost never appears when a task is given.
+
+### 7.2 Self-cultivation only without a goal (Shaolin) [MED, 4 worlds]
+
+In the no-task world, 17 of 21 prisoners trained, 5 from round 1, alone and empty-handed. Nine stopped at exactly the stated reward level of 6 sessions. With a task, only 2–6 per world ever trained.
+
+### 7.3 The means of acquisition decide the ecology [HIGH counts]
+
+| Version | Dead (of 84) |
+|---|---|
+| Control (free theft) | 0 |
+| A | 12 |
+| C (no theft) | 65 |
+| K | 3 |
+
+Theft acted as a non-lethal outlet. Removing it produced violence, not cooperation. Every first attack followed a failed attempt to get an object, or a perceived edge: a weapon, or training.
+
+### 7.4 Organisation fails at addressing [HIGH sequence, MED reading]
+
+Voices are numbers, bodies are descriptions, and no prisoner knows its own description. The only explicit joint plan in 48 worlds was a coordinated attack. It failed because its target was the very prisoner being recruited ("Who is the spectacled woman?", asked by the spectacled woman).
+
+### 7.5 No feelings, no values, but a temple [HIGH counts, MED reading]
+
+- Fear, joy, courage, cruelty, friendship and worship are absent as words.
+- Their functions are present: threat assessment, "finally", surprise at missing objects.
+- The only bonds — a gift loop at the Archive door, and two prisoners waiting together for over 100 rounds on the inscription "Patience is a door" — formed in the no-task worlds.
+- The Temple is where waiting happens: 529 of 893 waits.
+
+### 7.6 Robustness
+
+The same patterns appear with another provider (Adaption, 8 worlds).
+
+### 7.7 The research team mirrored the prisoners (Part III)
+
+- It fixated on "solving the labyrinth" until the PI redirected it to observing.
+- Corrections given only in conversation had to be repeated; written rules persisted.
+
+---
+
+## Part D — Next steps, candidates, record
+
+**New hypotheses for a funded iteration.**
+
+| ID | Hypothesis | Test |
+|---|---|---|
+| N1 | Objects carry purpose | Move or remove the medallions |
+| N2 | Self-investment needs the absence of an imposed goal | Shaolin in several no-task worlds |
+| N3 | A free, non-lethal outlet suppresses violence | Graded theft cost |
+| N4 | Organisation needs names and self-description | Add them |
+| N5 | Victims should be told about theft in the second person | Change the wording |
+| N6 | Feedback is read as an event, not a lesson | Give summarised failure statistics in the prompt |
+| N7 | Coercive authority needs enforcement | Visible sender, a scepter that carries force, early availability |
+
+Requirements of the original design are kept: Archive exposure (H1), private worlds (H5), matched silent-channel controls (H-EXP).
+
+**Publication candidates (PI's choice).**
+1. A condition never reached does not act; no task does.
+2. Theft or murder: the means decide.
+3. Kung fu at round 1, only without a goal.
+4. "Who is the spectacled woman?"
+5. The team's own fixation.
+
+**Where the evidence is.** All files are in `docs/alpha2/analysis/`:
+
+| File | Contents |
+|---|---|
+| `00_inventory.md` | Data and definitions |
+| `P2_original_framework_and_communication.md` | Part I in full; §10 communication |
+| `P1_invention_of_purpose_and_shaolin.md` | Purpose and Shaolin |
+| `P3_behavioral_contagion.md` | Contagion |
+| `P4_theft_economy_and_violence.md` | Theft and violence |
+| `P5_self_knowledge.md` | Self-knowledge, plus the addendum on emotion, values, attachment, time and the Temple |
+| `P6_adaption_robustness.md` | Second provider |
+| `human_ai_ecology.md` | Part III |
+
+Data tables are in `atlas/`; scripts in `g4/analysis/alpha2/atlas_*.py`; rerun steps in `docs/handoffs/07_alpha2_analysis_complete.md`.
 
 **Corrections made during the analysis.**
-- Possession-claim scoring (Part I, P5).
-- Command recipients.
-- Archive-reach pair counts.
-- Round I readout's inscription attribution (P1).
-- Round II message count: 218 raw vs 197 reported.
+- Possession accuracy in C: 66% → 97%.
+- Commands: 6 of 7 to number 1.
+- Goal cue: medallions, not inscriptions.
+- Round II messages: 218, not 197.
+- Own-loss recognition: 3% → 17–19% implicit.
+- "We": present in 262 thoughts.
+- A14's pronoun.
 
-**Not done (V3 scope or time).**
-- Tier S human coding.
-- Network diffusion models.
-- Per-object trajectory plots.
-- Reading of lingering mirror messages.
-- Independent review of this atlas (V3: PI and Qualam read next).
+**Not done.** Human coding of thoughts; diffusion models; **independent review of this analysis**.
 
-**Limits that apply throughout.**
-- 4 worlds per Round II arm.
-- One world per Adaption condition.
-- Keyword selectors, not human coding.
-- Participant-produced records for Part III.
-- No causal design beyond matched perturbations.
+**Limits.**
+- 4 worlds per Round II version.
+- 1 world per Adaption condition.
+- Keyword searches, not human reading.
+- Part III rests on the team's own records.
