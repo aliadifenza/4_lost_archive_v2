@@ -1,5 +1,7 @@
 # The Lost Archive II
+## Toward an Evolutionary Ecology of Multi-Agent Cooperation
 ## The Ecology of the Dark Side of Alignment
+(Both subtitles kept for now, PI 14:45.)
 **Two-page submission — layout placeholders only · 12 December 2026**
 
 Design: existing AlignedLab palette and Baskerville typography. No final copy or figures yet.
