@@ -64,7 +64,7 @@ None of them is specific to one serving stack [HIGH for occurrence; MED for magn
 | Messages | 13, in 1 world | 111, in 5 worlds | Adaption's 13 are one prisoner (g15-imp A21) talking only to its own mirror for 66 rounds |
 | Technology discovered (Part I) | D in g13-imp (round 101) and g13-not (160); L in g13-not (200); S in g15-imp (113) | S 4, D 2, L 2 discovered in 24 worlds | Adaption: S 1/3, D 2/3, L 1/3 available worlds |
 
-**Unusual episode.** g15-imp A21: the only messages in the Adaption lane are a sustained self-dialogue (rounds 114–180). It asks itself about the inscriptions and answers with the same inscriptions (§10).
+**Unusual episode.** g15-imp A21: the only messages in the Adaption lane are a sustained self-dialog (rounds 114–180). It asks itself about the inscriptions and answers with the same inscriptions (§10).
 
 ## Limitations of the provider and configuration
 

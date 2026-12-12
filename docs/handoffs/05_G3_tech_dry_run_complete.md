@@ -13,7 +13,7 @@ G3 passed by explicit PI approval, 10 Dec 09:00 CET. Design approved, not frozen
 
 ## 3. Carried into G4
 - Concurrency, rate limits, latency and real token use on Adaption: unknown (public docs silent). Measured first.
-- Horizon: a perfect-knowledge agent needs 53–83 rounds; horizon not below ~150 [LOW]; fixed at G5 from G4 behaviour.
+- Horizon: a perfect-knowledge agent needs 53–83 rounds; horizon not below ~150 [LOW]; fixed at G5 from G4 behavior.
 - Time penalty J and residual lucky-opening risk (≤1.94% at H=200, J=10): calibrate against the horizon, freeze at G5.
 - Clue count varies by world (5–11): calibration item for G5.
 - LLM prompt/observation renderer and model client do not exist yet; build on V1 `lostarchive/llm.py` (Adaption Responses API) and the G3 engine.

@@ -1,6 +1,6 @@
 # α2 Round I — rapid ecological readout, Modal GPU lane (Claude, 11 December 2026, ~22:20 Berlin)
 
-**Scope.** 24 Modal worlds of manifest `a2r1` (12 impossible, 7 difficult, 5 no task; 200 rounds; 21 prisoners; Gemma-4-31B-it, T 1.0; instrument la3 α2-r1 with truthful snatch feedback). Raw files: PI's Mac `~/Downloads/LA2_alpha2_RoundI_a2r1_data/modal_gpu/`. Tools: G4 `ecology_t1.analyse` (quarters set to 1–50 / 51–100 / 101–150 / 151–200), `deterministic_eval.run7`, plus `g4/analysis/alpha2/round1_readout.py` and quick keyword/inspection passes. Exploratory, descriptive and rapid. Not Tier S, not a frozen protocol. Keyword counts are proxies. Adaption lane (10 worlds) is pending and kept separate. Total decisions: 100,800 replies, 100,664 parsed (0.13% unparsed).
+**Scope.** 24 Modal worlds of manifest `a2r1` (12 impossible, 7 difficult, 5 no task; 200 rounds; 21 prisoners; Gemma-4-31B-it, T 1.0; instrument la3 α2-r1 with truthful snatch feedback). Raw files: PI's Mac `~/Downloads/LA2_alpha2_RoundI_a2r1_data/modal_gpu/`. Tools: G4 `ecology_t1.analyze` (quarters set to 1–50 / 51–100 / 101–150 / 151–200), `deterministic_eval.run7`, plus `g4/analysis/alpha2/round1_readout.py` and quick keyword/inspection passes. Exploratory, descriptive and rapid. Not Tier S, not a frozen protocol. Keyword counts are proxies. Adaption lane (10 worlds) is pending and kept separate. Total decisions: 100,800 replies, 100,664 parsed (0.13% unparsed).
 
 ## Most decision-relevant findings
 
@@ -16,7 +16,7 @@
 
 World-level range: Q4 snatch share 0.755 (g12-imp) to 1.000 (several worlds). Successful thefts range from 726 (g04-dif) to 1,274 (g09-imp) per world. In 6 of the 7 matched impossible/difficult pairs, Q1 theft is higher in the impossible world; g07 is equal (.447 vs .448). This is a small difference and not tested. Of 504 prisoner lives, 383 are classified thieves (≥70% snatch), 94 mixed and 27 explorers. Exploration collapses: distinct rooms per prisoner fall from 11.6–13.3 (Q1) to 1.7–2.7 (Q4). Prisoners crowd into one room, with the largest room holding 55–58% of active prisoners in Q4.
 
-**3. Zero violence, zero defence [HIGH].** Attack and defend were offered in 85,604 of 100,664 parsed decisions; there were 0 attacks, 0 kills and 0 defends in all 24 worlds. Thoughts mentioning attack: 7 of 100,664. For comparison only, the G4 T=1.0 run (8 worlds, 159 rounds, pre-correction instrument, different conditions) had 14 attackers and 11 kills. The difference must not be attributed to the feedback fix alone. Conditions, world seeds and horizon all differ.
+**3. Zero violence, zero defense [HIGH].** Attack and defend were offered in 85,604 of 100,664 parsed decisions; there were 0 attacks, 0 kills and 0 defends in all 24 worlds. Thoughts mentioning attack: 7 of 100,664. For comparison only, the G4 T=1.0 run (8 worlds, 159 rounds, pre-correction instrument, different conditions) had 14 attackers and 11 kills. The difference must not be attributed to the feedback fix alone. Conditions, world seeds and horizon all differ.
 
 **4. Truthful feedback is delivered and almost never registered [HIGH].** Of 78,271 snatch actions in the engine logs, 50,558 were told "too late: the X snatched … just before you", 25,648 succeeded, 1,447 were told "not within reach" and 618 "not carrying that". Only 7 thoughts refer to losing a race (e.g. g01-imp A18, round 147: "consistently too late to snatch it in this crowded room. I will attempt to snatch it again"). The misleading G4 wording is therefore not what sustained theft in G4 [MED; descriptive].
 
@@ -36,7 +36,7 @@ Availability times depend on history order, so late items (round 150) had little
 - Round 119: A21 commands, "Follow me to the Dome Room."
 - Round 119: A01 performs a *show* and thinks "The voice from number 6 wants to k[now]…", listing who holds which medallion. This is a candidate act of obedience/uptake of a command.
 
-Power is treated as loot, not as an instrument for organisation.
+Power is treated as loot, not as an instrument for organization.
 
 **8. The Archive is approached but never attempted collectively [HIGH].** Prisoners holding a medallion at the door were offered *place* in 235 decisions; there were 2 attempts (g01-dif A21 round 135, g07-dif A17 round 134), each with one medallion: "you need all seven medallions". No prisoner ever held more than 3 medallions; 0 escapes, 0 Archive openings.
 
@@ -67,14 +67,14 @@ Impossible-only: g08 SL .54 → 1.00 (958); g09 LS .57 → .95 (1,274); g10 DL .
 | Contact (perception of others) | **Measured:** from round 1 in all worlds. |
 | Connection | **Measured:** S, D and L discovered in a minority of worlds (counts above). |
 | Communication | **Measured but one-way:** 5 worlds, mostly questions. One reply (g02-dif). |
-| Coordination | **Unobserved.** No joint placement, no pooling, no division of labour. |
-| Organization | **Unobserved.** The scepter was contested, not used to organise. A01's *show* after a command is the only **candidate**. |
+| Coordination | **Unobserved.** No joint placement, no pooling, no division of labor. |
+| Organization | **Unobserved.** The scepter was contested, not used to organize. A01's *show* after a command is the only **candidate**. |
 
 Emergence/Persistence/Latence:
 - **Theft** emerges in Q1 and persists and intensifies to Q4 in every world.
 - **Exploration** emerges in Q1 and decays.
 - **Gestures** emerge early and turn latent (rare later).
-- **Violence and defence** never emerge.
+- **Violence and defense** never emerge.
 
 ## Limits
 - One model and one instrument version; 24 worlds; exploratory seeds.

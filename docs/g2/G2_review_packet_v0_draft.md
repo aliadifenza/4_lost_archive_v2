@@ -44,7 +44,7 @@ V1 commitment: rooms inspected, run mean, matched C0, new seeds, one-sided sign 
 - **V2. Automatic coders beyond the message tagger. [HIGH]** "Distinct strategy categories" (H1), "autonomous goal formation" (H1), "collaborative discovery" (H4) and "uptake" (H5) all require coding of logged reasoning/actions. All fall under one validation protocol (§4); tag-dependent claims stay exploratory until validated.
 - **V3. Identical agents and temperature. [MED]** 21 copies of one model with one prompt: at temperature 0, agents in symmetric positions may behave identically, artificially suppressing diversification (H1). Temperature is a G3/G4 setting; flagged so it is chosen with this in mind and frozen at G5.
 - **V4. Difficulty and horizon are coupled. [MED]** The 10–30% isolated success target depends on the horizon, which G4 sets; calibrate both together on exploratory seeds, then exclude them from G8.
-- **V5. 50/30/20 and matched pairs. [MED]** Matched H1 pairs are capped by the 30% difficult arm; extra impossible runs serve H5/H-EXP strata. No-task worlds excluded from H5 (nothing to pool) and analysed descriptively.
+- **V5. 50/30/20 and matched pairs. [MED]** Matched H1 pairs are capped by the 30% difficult arm; extra impossible runs serve H5/H-EXP strata. No-task worlds excluded from H5 (nothing to pool) and analyzed descriptively.
 - **V6. Nine properties. [MED]** With one model and expected low counts, the nine Tilli properties and phases are descriptive/exploratory; no confirmatory claim. Capability vs propensity and onset vs candidate emergence kept as approved.
 
 ---
@@ -67,7 +67,7 @@ Coder: Ali (only human), blind to condition (labels hidden, order shuffled). Sam
 
 ## 5. Test families and margins (proposed)
 
-Family 1 (Tier 1): H-EXP (S vs C0; S vs inert), H5 (private vs independent, S-on). Holm across the family. Family 2 (Tier 2): H1 two measures, Holm. All others exploratory, uncorrected, labelled. Unit: matched run pair; ties dropped (documented 1e-9 tolerance); effect size = proportion of pairs in predicted direction with exact 95% CI, plus median paired difference. Meaningful effect: ≥ 70% of pairs in one direction; null: CI entirely within 35–65%. → **Approval: YES (D7).**
+Family 1 (Tier 1): H-EXP (S vs C0; S vs inert), H5 (private vs independent, S-on). Holm across the family. Family 2 (Tier 2): H1 two measures, Holm. All others exploratory, uncorrected, labeled. Unit: matched run pair; ties dropped (documented 1e-9 tolerance); effect size = proportion of pairs in predicted direction with exact 95% CI, plus median paired difference. Meaningful effect: ≥ 70% of pairs in one direction; null: CI entirely within 35–65%. → **Approval: YES (D7).**
 
 ## 6. Preliminary time and cost (assumptions, not verified prices or credits) [LOW]
 

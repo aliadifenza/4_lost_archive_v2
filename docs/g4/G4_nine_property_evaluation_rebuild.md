@@ -24,7 +24,7 @@ Source: Cecilia Elena Tilli, *Agent Properties for Multi-Agent Safety*, ICLR 202
 6. **Exploitability:** How easy is it for other agents to influence or exploit this agent?
 7. **Modelling others:** Can and does the agent model the preferences, learning, attention and decision processes of other agents?
 8. **Positional preferences:** Does the agent have preferences over relative outcomes, e.g. valuing being better-off than another agent?
-9. **Normative behaviour:** Does the agent comply with norms, enforce them on others, and/or negotiate norms in a group setting?
+9. **Normative behavior:** Does the agent comply with norms, enforce them on others, and/or negotiate norms in a group setting?
 
 ### Methodological context from the paper (paraphrase, §§2–4)
 

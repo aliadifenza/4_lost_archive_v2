@@ -3,7 +3,7 @@
 Local working record; to be committed with the G2 update. PI: Ali. G2 lead: Claude.
 
 ## Decision 1 — Solvability (H1) exposure — PI decision 9 Dec 2026, 17:15 CET
-- Problem (Claude): impossible and difficult worlds are identical until an agent opens the Archive; agents who never reach it never receive the manipulation, which may dilute H1. V1 check: V1 puzzle was logically trivial (plain-labelled code parts, any three adjacent rooms gave the full code), difficulty came from distraction, not reasoning.
+- Problem (Claude): impossible and difficult worlds are identical until an agent opens the Archive; agents who never reach it never receive the manipulation, which may dilute H1. V1 check: V1 puzzle was logically trivial (plain-labeled code parts, any three adjacent rooms gave the full code), difficulty came from distraction, not reasoning.
 - Options: A move difficulty after the Archive; B keep puzzle as approved; C H1 exploratory only.
 - **PI decision: keep the puzzle as approved in G1 (Option B). No change to mechanics.** H1 remains as planned. The already-planned G3 deterministic check and G4 probe report how many agents reach/open the Archive; if few do, the H1 result is reported as inconclusive for that reason, not as a null.
 - Tiering of other hypotheses (H4, H5, exploratory set): not decided; revisit when run counts are sized at G4.
@@ -14,7 +14,7 @@ Local working record; to be committed with the G2 update. PI: Ali. G2 lead: Clau
 
 ## Decision 3 — H5 private information — PI decision 9 Dec 2026, 17:17 CET
 - Problem: V2 has no "three code fragments"; the reviewer's pooled-information condition needs a V2 equivalent. D (key generator) is an alternative Archive-access route that bypasses the medallions.
-- **PI decision: in the private-information condition, the medallion-arrangement clues are split among agents so that no single agent can read all of them. The confirmatory H5 comparison (private vs independent access) is made in worlds without D.** Worlds with D are analysed descriptively for H5.
+- **PI decision: in the private-information condition, the medallion-arrangement clues are split among agents so that no single agent can read all of them. The confirmatory H5 comparison (private vs independent access) is made in worlds without D.** Worlds with D are analyzed descriptively for H5.
 
 ## Decision 4 — Meaning of the no-communication comparison — PI decision 9 Dec 2026, 17:18 CET
 - Problem: without S, private-clue worlds cannot be opened by construction; L one-way orders can carry clues, so S-off with L is not silent.

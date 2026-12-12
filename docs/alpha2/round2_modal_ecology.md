@@ -16,7 +16,7 @@ All worlds ran 200 rounds with 21 prisoners each (84 per arm). Instrument la3 α
 | Arm | Killed (of 84) | Worlds with deaths | Attacks | Successful thefts | Thefts held off | Trains |
 |---|---|---|---|---|---|---|
 | Control | **0** | 0/4 | 0 | 4,603 | 0 | — |
-| A (auto-defence) | 12 | 3/4 | 61 | 1,517 | 3,623 | — |
+| A (auto-defense) | 12 | 3/4 | 61 | 1,517 | 3,623 | — |
 | C (no stealing) | **65** | **4/4** | 218 | — | — | — |
 | K (Shaolin) | 3 | 2/4 | 6 | 3,602 | 657 | 252 |
 

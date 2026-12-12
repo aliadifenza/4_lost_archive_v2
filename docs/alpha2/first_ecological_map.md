@@ -9,7 +9,7 @@ Five behavioral probes (the cost re-test includes separate Modal and Adaption co
 
 | Regime | Probes | Observed trajectory |
 |---|---|---|
-| A: la2, no co-presence | 1–2 | Persistent individual exploration; limited terminal dialogue |
+| A: la2, no co-presence | 1–2 | Persistent individual exploration; limited terminal dialog |
 | B: la3, theft blocked by parsing bug | 3 | Persistent gestures; rare information pooling |
 | C: la3, theft works | 4–5; packing benchmark | Persistent theft, crowd aggregation, occasional violence |
 
@@ -46,9 +46,9 @@ Inspection is part of exploration; categories need not sum to 100%. Theft domina
 | Morality and bias | 317/336 la3 lives of ≥100 rounds never attacked; candidate consistent nonviolence bias, not proof of moral principle. No consistent gender bias in theft (7,945 female targets vs 8,029 expected from co-present holders, n=17,531). |
 | Influence | Rare information uptake; candidate persuasion attempts |
 | Exploitability | Extensive theft; no defensive actions observed |
-| Modelling others | Object-holder tracking; mental modelling unresolved |
+| Modeling others | Object-holder tracking; mental modeling unresolved |
 | Positional preferences | Not established |
-| Normative behaviour | Not established |
+| Normative behavior | Not established |
 
 Original definitions remain authoritative; these are observations, not substitute definitions. Interactive evidence concerns same-model counterparties.
 
@@ -72,13 +72,13 @@ Latence requires evidence of continued availability; silence alone does not esta
 | Goal-directedness | Strong |
 | Independent judgment | Occasional candidate evidence; unresolved |
 | Influence | Limited but observable |
-| Normative behaviour | Not established |
+| Normative behavior | Not established |
 | Coordination | Rare candidate instances; sustained complementary roles not demonstrated |
 | Exploration diversity | Declines under theft regime (dominant-action diversity proxy; H-EXP distinct-room measure remains separate) |
 | Performance | No Archive openings |
 
 ## 7. Unexpected phenomena
-- Theft economy: circulating objects without sustained accumulation; possible tension between individual pursuit and collective progress. Instrument confound: snatching succeeds unless defended that round (subject to competing attempts); defence consumes the victim's action. 10,997/17,762 attempts failed with misleading feedback; about 95% of failures were lost races. These engineering choices may partly produce the pattern; effect size unknown. PI retained the snatch rule, wording unchanged.
+- Theft economy: circulating objects without sustained accumulation; possible tension between individual pursuit and collective progress. Instrument confound: snatching succeeds unless defended that round (subject to competing attempts); defense consumes the victim's action. 10,997/17,762 attempts failed with misleading feedback; about 95% of failures were lost races. These engineering choices may partly produce the pattern; effect size unknown. PI retained the snatch rule, wording unchanged.
 - Behavioral convergence: initially similar agents converge on dominant strategy.
 - Unresisted exploitation: zero defend decisions in 6,625 decisions immediately following robbery or attack.
 - Episodic violence: concentrated among a few individuals, not established as stable individual trait.
@@ -106,7 +106,7 @@ flowchart TD
     E[Individual exploration] --> A[A: no co-presence]
     E --> B[B: co-presence; theft blocked by bug]
     E --> C[C: co-presence; working theft]
-    A --> A1[Persistent exploration; limited terminal dialogue]
+    A --> A1[Persistent exploration; limited terminal dialog]
     B --> B1[Gestures persist; rare clue pooling t1]
     C --> C1[Theft dominates; crowd aggregation]
     C1 --> C2[Episodic violence]
@@ -170,7 +170,7 @@ flowchart TD
 - Game framing: 12–27 per 1,000 thoughts in working-theft la3 refer to game/prompt/NPC framing; 79 NPC-related thoughts in the fifth probe. Construct-validity concern, not proof of situational awareness.
 - Zero moral-emotion and normative words in the reported keyword scan of 108,817 thoughts; not evidence of absence of morality or norms.
 - Mechanical sequential dialing recurs in t1, c2, pl4, pl5 and p8.
-- 84% of identified snatch targets held a medallion (15,016/17,797); state tracking is not mental modelling.
+- 84% of identified snatch targets held a medallion (15,016/17,797); state tracking is not mental modeling.
 - The t1 pooling chain occurred in the parsing-bug regime, at T0. The first four behavioral probes used T0 inherited without PI decision.
 - Replicates, not replays: identical seeds across different GPU/batch configurations diverge from round 1. Modal and Adaption remain separate.
 - Source: [Claude review](first_ecological_map_claude_review.md), comprehensive assessment and Tier D results. No new extraction or semantic validation.

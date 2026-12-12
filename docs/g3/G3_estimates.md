@@ -48,8 +48,8 @@ Scripted engine: one 200-round, 21-agent run takes < 0.5 s CPU; the full fixture
 
 ## 6. Calendar risk
 
-Submission Saturday 12 Dec morning. At 30–40 runs/hour, 200 runs ≈ 5–7 h; at 3–4 runs/hour, ≈ 50–65 h (not feasible). Run count must therefore be sized at G4/G5 from measured throughput, prioritising replication of the core contrasts (Decision 11: M ≈ 20 eligible pairs for H1) before breadth. [MED]
+Submission Saturday 12 Dec morning. At 30–40 runs/hour, 200 runs ≈ 5–7 h; at 3–4 runs/hour, ≈ 50–65 h (not feasible). Run count must therefore be sized at G4/G5 from measured throughput, prioritizing replication of the core contrasts (Decision 11: M ≈ 20 eligible pairs for H1) before breadth. [MED]
 
 ## 7. Recommendation: CONDITIONAL GO
 
-Conditions: (1) G4 measures Adaption concurrency, latency and real token counts before any run count is fixed; (2) horizon fixed from G4 behaviour, not below ~150 [LOW]; (3) Qualam's fidelity check of the ENG choices in the pseudocode; (4) G3-D2 decided (A, delivery anywhere). Recommended route: Adaption gemma-4-31b-it (V1 continuity, budget ample); Modal self-hosting as fallback only if Adaption's concurrency is too low.
+Conditions: (1) G4 measures Adaption concurrency, latency and real token counts before any run count is fixed; (2) horizon fixed from G4 behavior, not below ~150 [LOW]; (3) Qualam's fidelity check of the ENG choices in the pseudocode; (4) G3-D2 decided (A, delivery anywhere). Recommended route: Adaption gemma-4-31b-it (V1 continuity, budget ample); Modal self-hosting as fallback only if Adaption's concurrency is too low.

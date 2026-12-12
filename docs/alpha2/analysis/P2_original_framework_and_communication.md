@@ -291,7 +291,7 @@ The network is star-shaped (one broadcaster), sparse and late.
 
 **1. Information pooling without consequence — g02-dif, rounds 110–118.** A08 and A09 hold the only sustained exchange in Round I, 11 messages. They pool complementary fragments: "I only know that the Wolf medallion goes into the star Merak"; "I know the Eagle goes to Dubhe and the Sun to Megrez". The exchange ends: "I'll keep searching and let you know if I find any". Neither held a medallion, and no placement followed. *Complementary contribution, no organization.*
 
-**2. Self-dialogue.** 65 of 342 messages (19%) go into the sender's own mirror. The recipient answers its own words as another's. The prompt shows the incoming voice as "from mirror N", while the prisoner stands in Cell N and its own action history records the identical text.
+**2. Self-dialog.** 65 of 342 messages (19%) go into the sender's own mirror. The recipient answers its own words as another's. The prompt shows the incoming voice as "from mirror N", while the prisoner stands in Cell N and its own action history records the identical text.
 - Adaption g15-imp A21 conducts its entire communicative life with itself: 13 messages, rounds 114–180. "I am also searching for the Lost Archive. Do you know where it is or have you found any clues?"
 - Round II s1-ctl A16 broadcasts "I have the Sun medallion" to all 21 numbers, itself included. It then argues with itself: "I have the Sun medallion right here. Why did you say you had it?" (round 77); "Are you lying, or is there another one?" (78); "I have the Sun medallion too. Let's help each other." (86). (P5.)
 

@@ -16,7 +16,7 @@ Requested in status.md (α2 — ALI TAKEOVER). Reviewed: [first_ecological_map.m
 9. **Communication feeding predation:** pl5 A14 announced possessions and drew a pursuer (A05); the only scepter holder used it to ask, never to command [MED].
 10. **Mechanical broadcasting:** button-by-button 1→21 dialling recurs in t1, c2, pl4, pl5, p8 [HIGH].
 11. **Replicates, not replays:** same seeds on a different GPU or batch diverge from round 1 [HIGH].
-12. **Context for t1 pooling:** occurred under the parsing-bug regime and stalled on stars read as places; the first four behavioural runs used temperature 0 inherited without a decision [HIGH].
+12. **Context for t1 pooling:** occurred under the parsing-bug regime and stalled on stars read as places; the first four behavioral runs used temperature 0 inherited without a decision [HIGH].
 
 ## Accurate
 Fifth-probe quarter shares; regime labels and probe numbering; inventory (50 executions, 30 starting worlds, 108,817 replies); 0 defend in 6,625 post-harm decisions; Emergence/Persistence/Latence terminology; same-model counterparty caveat [HIGH].

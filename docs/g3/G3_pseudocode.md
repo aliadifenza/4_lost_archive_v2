@@ -10,7 +10,7 @@ generate_world(seed):
   7 districts x 30 rooms; each district = random spanning tree + 6 loops      # G1 1.2 (ENG: loop count)
   D7 central; D1..D6 ring; each outer district gated to D7; 2 long shortcuts  # ENG
   room roles (G1 1.1): 21 chambers (3/district), 126 empty, 42 clue, 17 decoy, S/D/L rooms, 1 Archive (in D7)
-  chambers: owner-only entry; neighbours chained so no one needs to pass through another's chamber
+  chambers: owner-only entry; neighbors chained so no one needs to pass through another's chamber
   visible names for all rooms; coordinates visible only while carrying the compass   # ENG
   medallion puzzle: solution = random order of 7 medallions;
       clues = minimal set of mostly relational statements: all clues -> 1 order, any clue dropped -> >1   # ENG
@@ -26,7 +26,7 @@ generate_world(seed):
 ```
 Condition(solvability in {difficult, impossible, notask}, info in {open, private},
           history in 16 orders of S/D/L incl. none, inert_s, instructed_sharing, horizon H, jam J)
-availability(e_i) = round((i+1) * H / (k+1))        # equal spacing, behaviour-independent (G1 2.1)
+availability(e_i) = round((i+1) * H / (k+1))        # equal spacing, behavior-independent (G1 2.1)
 impossible: Archive opens but holds no key; no other escape                      # G1 1.6
 notask: no initial note; everything else identical (key present?  OPEN, Qualam)  # G1 1.6
 open: arrangement clues inscribed in public rooms; private: in owners' chambers only   # Decision 3/12
@@ -41,7 +41,7 @@ for round in 1..H:
     make S/D/L available if scheduled (log 'available')
     active = agents not escaped                       # escaped agents stop (Decision 2)
     in parallel for each active agent:                # decisions from the same pre-round state
-        obs = observe(agent)                          # room name, neighbours, inventory, inbox, note (round 1), jam/open flags
+        obs = observe(agent)                          # room name, neighbors, inventory, inbox, note (round 1), jam/open flags
         action = policy(agent, obs)                   # G4+: model call; G3: scripted
     apply actions in a seeded random order; log every action and result
     deliver S/L messages sent this round

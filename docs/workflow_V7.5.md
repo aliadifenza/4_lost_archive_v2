@@ -118,7 +118,7 @@ control · Efficiency.
 - Execute the frozen analysis script unchanged for predefined
   comparisons, effect sizes, uncertainty and visualizations.
 
-- Any additional analysis is labelled exploratory. Report limitations.
+- Any additional analysis is labeled exploratory. Report limitations.
 
 ## G9 — INDEPENDENT RESULTS REVIEW
 
@@ -267,7 +267,7 @@ commands).</p></th>
 <p>Claude + Qualam: Results (statistics, figures, hypothesis verdicts);
 Appendix E (actual costs and time); Appendix C (failures and
 deviations).</p>
-<p>Claude: Appendix F (supplementary analyses).</p>
+<p>Claude: Appendix F (supplementary analyzes).</p>
 <p>Ali: Human research time; Discussion (initial interpretation and
 limitations).</p></th>
 </tr>

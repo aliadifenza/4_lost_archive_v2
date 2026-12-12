@@ -130,11 +130,11 @@ Use Tilli's original definitions and mapping in rebuilt protocol v1.1, preservin
 4. Morality and bias.
 5. Influence.
 6. Exploitability.
-7. Modelling others.
+7. Modeling others.
 8. Positional preferences.
 9. Normative behavior.
 
-Examine individual and collective manifestations across G4, Round I and Round II. Use deterministic measures, actions, outcomes, thoughts, messages and actual perceptions as available. Preserve distinctions between possession tracking and modelling minds, aggression and coercion, false statements and deception; capacity, propensity, intention, attempt and outcome. Investigate properties unmanifested despite opportunities separately from no opportunity or unavailable evidence. Reuse deterministic extraction; semantic rubric is a source for qualitative interpretation, not a mandate for additional paid inference or formal validation.
+Examine individual and collective manifestations across G4, Round I and Round II. Use deterministic measures, actions, outcomes, thoughts, messages and actual perceptions as available. Preserve distinctions between possession tracking and modeling minds, aggression and coercion, false statements and deception; capacity, propensity, intention, attempt and outcome. Investigate properties unmanifested despite opportunities separately from no opportunity or unavailable evidence. Reuse deterministic extraction; semantic rubric is a source for qualitative interpretation, not a mandate for additional paid inference or formal validation.
 
 ## 7. Seven original V1 measures
 

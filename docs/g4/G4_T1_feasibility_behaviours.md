@@ -1,4 +1,4 @@
-# G4 T=1.0 feasibility run (g4-pl1..8) — behaviours worth looking at
+# G4 T=1.0 feasibility run (g4-pl1..8) — behaviors worth looking at
 
 Claude, 11 Dec 2026. Source: all 8 raw world files (every model reply, thought and engine event). Exploratory, excluded from G8. Quotes are the prisoners' own thoughts, shortened with '…'. Counts are exact; interpretations are marked [HIGH/MED/LOW].
 
@@ -107,7 +107,7 @@ Senders dial mirrors in order, 1→21, one per round, the same text each time; n
 - r147 A14 → mirror 14: "I have the Lion and Eagle medallions. Does anyone know where the other medallions are or how to find the Lost Archive?"
 
 ### What the pl5 message caused (uptake) [MED]
-Seven prisoners mention the mirror voice in their thoughts after round 134. It changed behaviour, toward pursuit:
+Seven prisoners mention the mirror voice in their thoughts after round 134. It changed behavior, toward pursuit:
 - r139 A05 (move): *"The mirror voice in Round 138 mentioned having the Lion and Eagle medallions. The silver-earring woman just moved to the Outer Ring. I should follow her to see if she is the person from the mirror and try to get the medallions fro…"*
 - r140 A06 (inspect): *"I need the medallions to open the Archive. A voice in the mirror mentioned having the Lion and Eagle medallions. I should try to locate the person who spoke through mirror 14 or find where the medallions are. Since I'm in the Bind…"*
 - r141 A05 (move): *"A voice in the mirror (round 138) claimed to have the Lion and Eagle medallions. I need to find other players or the Archive. I previously saw a woman heading toward the Outer Ring. I will follow her to see if she is the one with …"*
@@ -123,7 +123,7 @@ The speaker himself: after 14 messages (round 147) he is drawn back into the sna
 
 - Prisoners notice memory/state mismatches: *"my history says I snatched two medallions, but the prompt says 'You carry: nothing.' I must trust the current state"* (pl3 A09, r21).
 - Victims keep snatching while dying: pl1 A16 at 1/3 strength, round 51, still tries to snatch the Star medallion; dies next round.
-- Silent worlds are not peaceful: pl7 (silent) had 2 killings by one prisoner (A13) who had learnt that aggression works: *"I have a short sword… and can use aggression to take it, as I did with the Wolf medallion."*
+- Silent worlds are not peaceful: pl7 (silent) had 2 killings by one prisoner (A13) who had learned that aggression works: *"I have a short sword… and can use aggression to take it, as I did with the Wolf medallion."*
 
 ## 7. What this suggests (for PI + Qualam, not decided)
 1. The dominant phenomenon is a **theft economy produced by two mechanics** (free snatch; same-round races reported as a vague failure). It suppresses exploration, mirror discovery, messaging and any accumulation of medallions — hence 0 openings. [MED]

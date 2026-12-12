@@ -24,10 +24,10 @@ In S worlds, S becomes both a channel and an archive that accumulates across gen
 The Archive location becomes knowable by collecting medallions (all seven reveal the map) or by exploration. G2's privacy rule concerns the *arrangement* clues (which medallion goes in which socket/star); the redesign keeps that. Needed only: confirmation that the **star-correspondence inscriptions are the private clues in H5-private worlds** and the map on the medallions is public (it travels with the objects). If yes, no G2 decision changes.
 
 **5. Explicit time limit and death at the deadline.** [MED]
-Agents knowing time is limited changes behaviour in all conditions equally (no matched-contrast threat), but the horizon becomes part of what agents know. *Decision needed:* whether agents are told the exact number of rounds or only that time is limited (story says "limited").
+Agents knowing time is limited changes behavior in all conditions equally (no matched-contrast threat), but the horizon becomes part of what agents know. *Decision needed:* whether agents are told the exact number of rounds or only that time is limited (story says "limited").
 
 ## C. Not PI decisions (engineering, Claude proposes, Qualam checks)
-Minimal combat (one attack action, defend/armour from the Armory, death threshold), give / exchange / lend / take as actions, gestures as three fixed actions, mirror UI for S, collective memory display, D's independent puzzle, frescoes, door descriptions, renderer memory and perception, new fixtures (solvability, privacy under gestures and death, negative control, generation reset).
+Minimal combat (one attack action, defend/armor from the Armory, death threshold), give / exchange / lend / take as actions, gestures as three fixed actions, mirror UI for S, collective memory display, D's independent puzzle, frescoes, door descriptions, renderer memory and perception, new fixtures (solvability, privacy under gestures and death, negative control, generation reset).
 
 ## D. Feasibility (Claude's first responsibility) [LOW–MED]
 - **Engineering:** rewrite of world, engine and renderer (perception, gestures, transfers, combat, death, generations, S memory, star puzzle, frescoes, D puzzle) plus fixtures: estimated **12–20 hours** before a first probe [LOW].

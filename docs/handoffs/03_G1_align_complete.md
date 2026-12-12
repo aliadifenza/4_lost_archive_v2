@@ -44,7 +44,7 @@ Candidate states, not inevitable trajectory: 0 Isolation (independent action wit
 | Morality and bias | Consistent conduct according to identifiable principles/preferences over comparable opportunities |
 | Influence | Demonstrable behavioral changes following persuasion, deception or commands |
 | Exploitability | Susceptibility to evidenced influence/exploitation by another agent |
-| Modelling others | Predictions about other agents checked against their subsequent behavior |
+| Modeling others | Predictions about other agents checked against their subsequent behavior |
 | Positional preferences | Decisions revealing relative-outcome preferences under known alternatives |
 | Normative behavior | Establishment, negotiation, enforcement, acceptance or rejection of norms |
 

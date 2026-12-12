@@ -16,7 +16,7 @@ Full record: [docs/g2/G2_decision_log.md](../g2/G2_decision_log.md) (Decisions 1
 - Inert Switchboard identical to working S except button effect (Decision 5).
 - Explicit INSPECT action distinct from entering a room; log S availability round (Decisions 6, 13).
 - Positive control (instructed sharing, must show uptake) and negative control (silent world, zero direct messages, no medallion opening) constructible (Decisions 9, 12).
-- Message export and blind labelling sheets for Gemini/Grok/Ali (Decisions 10, 14).
+- Message export and blind labeling sheets for Gemini/Grok/Ali (Decisions 10, 14).
 - Verify model, provider, free credits, rate limits; present cost/time estimates before any spend.
 
 ## 4. Deferred to G5 (before freeze)

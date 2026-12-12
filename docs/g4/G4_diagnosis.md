@@ -19,7 +19,7 @@ No model calls, no spend. Source: raw probe files run 1 (g4-p1..p4, 210 rooms) a
 2. **Failed movements.** All failed moves are attempts to enter another agent's chamber: 5–6% of moves at 210 rooms, 13% at 105. The door list does not distinguish chamber doors from open passages, so agents retry them (renderer, ENG).
 3. **The Archive is not found.** Agents spend only 6–13% of their rounds in the central district D7; the Archive room is inspected 0–4 times per run. Nothing in the world is called 'Archive': the room has an ordinary name and, on inspection, shows 'a sealed wall with seven hollow sockets'. Agents must infer it from the socket clues (story/world design — PI).
 4. **Medallion transfer opportunities exist but are never used.** 5–8 agents hold 1–2 medallions each; medallion holders share a room 24–99 times per run, yet medallions are dropped 0 times (once in one run). Transfer requires drop then take; there is no 'give' action and nothing signals that another agent is present in the same room (agents never see each other) (world/renderer).
-5. **Messages repeat; recipients rarely act.** Senders cycle through buttons with the same text (one text up to 48 times; 16–38 consecutive duplicates). Of 21 recipients, 11 (p7) and 2 (p8) mention the message within 10 rounds; 3 and 7 ever reply; almost none walk to the terminal, whose location they do not know (behaviour + renderer).
+5. **Messages repeat; recipients rarely act.** Senders cycle through buttons with the same text (one text up to 48 times; 16–38 consecutive duplicates). Of 21 recipients, 11 (p7) and 2 (p8) mention the message within 10 rounds; 3 and 7 ever reply; almost none walk to the terminal, whose location they do not know (behavior + renderer).
 
 ## What an agent sees (sample, run 2, g4-p8, agent A01, end of round 142; renderer output, verbatim excerpt)
 
@@ -88,4 +88,4 @@ Rooms you have inspected (most recent last):
 
 Note: this sample predates the naming correction; the in-world name is now **The Lost Archive** (`g4/probe/la2/world.py`, NOTE_TEXT). Historical logs keep the old text.
 
-Classification for the PI: items 1, 2 and the 'others are invisible' part of 4 are renderer choices (ENG, from G4 code; they change what agents perceive, so PI approval is requested before changing them). Item 3 and the give/transfer part of 4 touch the approved story/world (PI). Item 5 is mostly observed behaviour.
+Classification for the PI: items 1, 2 and the 'others are invisible' part of 4 are renderer choices (ENG, from G4 code; they change what agents perceive, so PI approval is requested before changing them). Item 3 and the give/transfer part of 4 touch the approved story/world (PI). Item 5 is mostly observed behavior.
