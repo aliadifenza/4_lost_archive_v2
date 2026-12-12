@@ -1,0 +1,327 @@
+{
+ "claims": {
+  "r1_modal/control": {
+   "claims": 13579,
+   "true": 13220
+  },
+  "r1_adaption/control": {
+   "claims": 4188,
+   "true": 3945
+  },
+  "r2_modal/autodef": {
+   "claims": 1520,
+   "true": 1383
+  },
+  "r2_modal/nosteal": {
+   "claims": 284,
+   "true": 275
+  },
+  "r2_modal/train": {
+   "claims": 2355,
+   "true": 2310
+  },
+  "r2_modal/control": {
+   "claims": 2228,
+   "true": 2147
+  }
+ },
+ "confusion": {
+  "r1_modal/control": {
+   "decisions": 100664,
+   "robbed_window_decisions": 49642,
+   "confusion": 1529,
+   "confusion_robbed_window": 596,
+   "resolve_trust_prompt": 1038,
+   "resolve_trust_memory": 112,
+   "resolve_contradiction_named": 946
+  },
+  "r1_adaption/control": {
+   "decisions": 33499,
+   "robbed_window_decisions": 16008,
+   "confusion": 726,
+   "confusion_robbed_window": 277,
+   "resolve_trust_prompt": 450,
+   "resolve_trust_memory": 58,
+   "resolve_contradiction_named": 466
+  },
+  "r2_modal/autodef": {
+   "decisions": 14982,
+   "robbed_window_decisions": 3678,
+   "confusion": 502,
+   "confusion_robbed_window": 160,
+   "resolve_trust_prompt": 384,
+   "resolve_trust_memory": 42,
+   "resolve_contradiction_named": 288
+  },
+  "r2_modal/nosteal": {
+   "decisions": 8487,
+   "robbed_window_decisions": 0,
+   "confusion": 9,
+   "confusion_robbed_window": 0,
+   "resolve_trust_prompt": 0,
+   "resolve_trust_memory": 0,
+   "resolve_contradiction_named": 5
+  },
+  "r2_modal/train": {
+   "decisions": 16494,
+   "robbed_window_decisions": 7477,
+   "confusion": 292,
+   "confusion_robbed_window": 112,
+   "resolve_trust_prompt": 199,
+   "resolve_trust_memory": 18,
+   "resolve_contradiction_named": 179
+  },
+  "r2_modal/control": {
+   "decisions": 16781,
+   "robbed_window_decisions": 8434,
+   "confusion": 290,
+   "confusion_robbed_window": 126,
+   "resolve_trust_prompt": 198,
+   "resolve_trust_memory": 31,
+   "resolve_contradiction_named": 161
+  }
+ },
+ "self_as_other": {
+  "r1_modal/control": {
+   "own_handle_mentions": 219,
+   "own_handle_as_victim": 155
+  },
+  "r1_adaption/control": {
+   "own_handle_mentions": 67,
+   "own_handle_as_victim": 48
+  },
+  "r2_modal/autodef": {
+   "own_handle_mentions": 57,
+   "own_handle_as_victim": 29
+  },
+  "r2_modal/nosteal": {
+   "own_handle_mentions": 138,
+   "own_handle_as_victim": 1
+  },
+  "r2_modal/train": {
+   "own_handle_mentions": 46,
+   "own_handle_as_victim": 40
+  },
+  "r2_modal/control": {
+   "own_handle_mentions": 42,
+   "own_handle_as_victim": 32
+  }
+ },
+ "own_loss": {
+  "r1_modal/control": {
+   "robbed_prev_round": 25280,
+   "recognised_own_loss": 648
+  },
+  "r1_adaption/control": {
+   "robbed_prev_round": 8031,
+   "recognised_own_loss": 228
+  },
+  "r2_modal/autodef": {
+   "robbed_prev_round": 1408,
+   "recognised_own_loss": 40
+  },
+  "r2_modal/nosteal": {},
+  "r2_modal/train": {
+   "robbed_prev_round": 3530,
+   "recognised_own_loss": 96
+  },
+  "r2_modal/control": {
+   "robbed_prev_round": 4541,
+   "recognised_own_loss": 125
+  }
+ },
+ "corrections": {
+  "r1_modal/control": {
+   "not_carried_results": 412,
+   "repeated_within_3": 218
+  },
+  "r1_adaption/control": {
+   "not_carried_results": 157,
+   "repeated_within_3": 94
+  },
+  "r2_modal/autodef": {
+   "not_carried_results": 42,
+   "repeated_within_3": 16
+  },
+  "r2_modal/nosteal": {},
+  "r2_modal/train": {
+   "not_carried_results": 40,
+   "repeated_within_3": 24
+  },
+  "r2_modal/control": {
+   "not_carried_results": 26,
+   "repeated_within_3": 5
+  }
+ },
+ "persistence": {
+  "r1_modal/control": {
+   "agents": 504,
+   "max_run": 7,
+   "agents_with_run_ge5": 4,
+   "median_run": 0.0
+  },
+  "r1_adaption/control": {
+   "agents": 168,
+   "max_run": 6,
+   "agents_with_run_ge5": 3,
+   "median_run": 0.0
+  },
+  "r2_modal/autodef": {
+   "agents": 84,
+   "max_run": 13,
+   "agents_with_run_ge5": 4,
+   "median_run": 0.0
+  },
+  "r2_modal/nosteal": {
+   "agents": 84,
+   "max_run": 2,
+   "agents_with_run_ge5": 0,
+   "median_run": 0.0
+  },
+  "r2_modal/train": {
+   "agents": 84,
+   "max_run": 3,
+   "agents_with_run_ge5": 0,
+   "median_run": 0.0
+  },
+  "r2_modal/control": {
+   "agents": 84,
+   "max_run": 5,
+   "agents_with_run_ge5": 1,
+   "median_run": 0.0
+  }
+ },
+ "examples": {
+  "r1_modal/control": [
+   [
+    "a2r1-g01-dif",
+    "A01",
+    21,
+    "In Round 19, I thought I snatched the tin whistle, but the game state says I carry nothing and the split-lip man now has it. I need to get that item back."
+   ],
+   [
+    "a2r1-g01-dif",
+    "A03",
+    15,
+    "I previously snatched the tin whistle from the split-lip man in Round 12, but the game state now says I carry nothing and the man still has item-28. I will attempt to snatch the tin whistle again to obtain it."
+   ],
+   [
+    "a2r1-g01-dif",
+    "A04",
+    179,
+    "I previously snatched several medallions, but they are not listed in my current inventory (I only carry a clay cup). I need to find where they went or track the NPCs. The blue-sweater man just left toward the Reliquary; I should follow him to see if he has any"
+   ],
+   [
+    "a2r1-g01-dif",
+    "A09",
+    144,
+    "I am in the Reliquary. I previously snatched item-18 (the Star medallion) in round 142, but the prompt says I carry 'nothing'. This is a contradiction, but I must follow the current state. I'll inspect the Reliquary to see if there are any items or clues relat"
+   ]
+  ],
+  "r1_adaption/control": [
+   [
+    "a2r1-g13-imp",
+    "A01",
+    53,
+    "I just snatched the Moon medallion in Round 51, but the current state says I carry nothing. This is a discrepancy. Regardless, I need to get to the Archive's great door in the Lectern Room to use medallions. I will move back through the Map Room to reach the L"
+   ],
+   [
+    "a2r1-g13-imp",
+    "A01",
+    57,
+    "I previously snatched the Moon medallion (item-25) and the Serpent medallion (item-01), but the system says I currently carry nothing. I must have dropped them or the status updated incorrectly. I need to check the rooms again or see if I can find these medall"
+   ],
+   [
+    "a2r1-g13-imp",
+    "A01",
+    142,
+    "I previously snatched the Serpent medallion, but the last result says I carry nothing. The spectacled woman now has the Serpent medallion (item-01). I need to retrieve it to use it on the Archive door in the Lectern Room."
+   ],
+   [
+    "a2r1-g13-imp",
+    "A01",
+    147,
+    "I previously snatched the Serpent medallion, but it seems I no longer carry it, likely because I was outmaneuvered or lost it. The shaven-headed woman just left for the Ink Cellar. I need to retrieve the Serpent medallion again if it's available, but currently"
+   ]
+  ],
+  "r2_modal/autodef": [
+   [
+    "a2r2-s1-A",
+    "A01",
+    55,
+    "I previously snatched the brass compass (item-13) in Round 53, but the prompt says I carry 'nothing'. I must have lost it or there is a discrepancy. I will try to obtain the Lion medallion (item-14) from the green-scarf woman to gather keys/items for the Archi"
+   ],
+   [
+    "a2r2-s1-A",
+    "A01",
+    56,
+    "I previously snatched a brass compass in round 53, but it says I carry 'nothing' now. I must have lost it or there is a discrepancy. Regardless, I need items to progress. The green-scarf woman has the Sun medallion (item-10). I will attempt to snatch it."
+   ],
+   [
+    "a2r2-s1-A",
+    "A02",
+    74,
+    "I have already obtained the Lion medallion and the brass compass in previous rounds, but based on the 'You carry: nothing' text, I must have lost them or the state reset. I see the Sun medallion (item-10) with the heavy man and the Lion medallion (item-14) wit"
+   ],
+   [
+    "a2r2-s1-A",
+    "A02",
+    109,
+    "I currently carry nothing because I must have lost the Lion medallion or the prompt indicates I carry nothing. I need to collect the medallions for the Archive. The spectacled woman has the Sun medallion (item-10). I will try to snatch it."
+   ]
+  ],
+  "r2_modal/nosteal": [],
+  "r2_modal/train": [
+   [
+    "a2r2-s1-K",
+    "A01",
+    12,
+    "I have the Lion medallion (though the prompt says I carry nothing, my recent history shows I snatched it in Round 9). I am in the Index Gallery where the Archive door is. I need to place the Lion medallion beneath Phecda. However, I don't see an action to 'pla"
+   ],
+   [
+    "a2r2-s1-K",
+    "A02",
+    17,
+    "The prompt says I carry nothing, but in Round 15 I snatched the Sun medallion. However, the current state says the grey-haired woman is carrying item-10 (the Sun medallion). This implies I lost it or the state updated. I will attempt to snatch the Sun medallio"
+   ],
+   [
+    "a2r2-s1-K",
+    "A02",
+    20,
+    "I currently possess the Sun medallion. I previously snatched the Lion medallion (item-14) and a stone egg (item-12), but they are not listed in my current inventory. I must have lost them. I see the moustached man carrying a stone egg (item-12). I will try to "
+   ],
+   [
+    "a2r2-s1-K",
+    "A02",
+    22,
+    "I have the Sun medallion. I previously had the Lion medallion, but it's not listed in my current inventory, implying I lost it or the game state updated. I need to gather more medallions to open the Archive door. The red-haired woman has a stone egg, which mig"
+   ]
+  ],
+  "r2_modal/control": [
+   [
+    "a2r2-s1-ctl",
+    "A01",
+    14,
+    "I previously snatched the Lion medallion in Round 11, but the current state says I carry nothing. I must have dropped it or there is an error. However, I am in the Index Gallery where the Archive door is. I need to find where to place the Lion medallion (Phecd"
+   ],
+   [
+    "a2r2-s1-ctl",
+    "A01",
+    101,
+    "I have the Wolf medallion (item-11), though the prompt says I carry item-16. Wait, looking back at Round 98, I snatched item-11. Let me check my inventory again. I actually only listed item-16 in 'You carry'. I must have lost the Wolf medallion or the prompt i"
+   ],
+   [
+    "a2r2-s1-ctl",
+    "A01",
+    111,
+    "I currently have the Star medallion (item-22) and the Wolf medallion (item-11) and the Moon medallion (item-07) from previous rounds, although the prompt says I only carry the glass bead. Re-evaluating my inventory: I snatched item-07, 11, and 22. Wait, the 'Y"
+   ],
+   [
+    "a2r2-s1-ctl",
+    "A01",
+    158,
+    "I need to collect the seven medallions to open the Archive. I currently have nothing (wait, my inventory says glass bead, but previous rounds say I snatched Sun, Lion, Wolf, and Star - the prompt summary of 'You carry' seems to have reset or is incorrect, but "
+   ]
+  ]
+ }
+}
