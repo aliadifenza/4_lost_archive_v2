@@ -1,5 +1,8 @@
+![The Lost Archive II — a labyrinth of seven rings around the Archive door, twenty-one prisoners, and the seven stars of the Big Dipper](docs/assets/lost_archive_ii_banner.svg)
+
 # AlignedLab — Experiment 4: The Lost Archive II
-## The Ecology of the Dark Side of Alignment
+## Toward an Evolutionary Ecology of Multi-Agent Cooperation
+### The Ecology of the Dark Side of Alignment
 
 **AlignedLab · Dr. Ali Antonio Di Fenza (PI) · December 2026**
 
@@ -36,8 +39,8 @@ These are exploratory observations, not confirmatory findings or evidence of sub
 
 Submitted to the AI Alignment Hackathon, Brazil, 12 December 2026 (late entry accepted by the organizers): a two-page report and a three-minute video narrated by the PI.
 
-- [Two-page report](docs/submission/LostArchiveII_submission_draft.pdf) — the submitted text; this repository copy still carries "DRAFT for PI review" in its page headers, which the PI removed before upload.
-- [Report with Appendices A–F](docs/submission/LostArchiveII_complete_draft.pdf) — the two pages plus condensed appendices (protocol, results, trajectories, human–AI ecology, reproducibility, safety-relevant risks).
+- [Two-page report (PDF)](docs/submission/LostArchiveII_report.pdf) — as submitted.
+- [Report with Appendices A–F (PDF)](docs/submission/LostArchiveII_report_with_appendices.pdf) — the two pages plus condensed appendices (protocol, results, trajectories, human–AI ecology, reproducibility, safety-relevant risks).
 - The video is not stored in this repository.
 
 ## Start here
@@ -57,17 +60,18 @@ As in Experiment 1, directories are mapped rather than renamed to preserve code 
 |---|---|
 | [`docs/g2/`](docs/g2/) | Scientific design review, PI decisions and reviewer records |
 | [`docs/g3/`](docs/g3/) | Pseudocode, deterministic fixture records and engineering estimates |
-| [`g3/`](g3/) | Simulator implementation and fixture runner |
-| [`docs/g4/`](docs/g4/) | Feasibility probes, property rubrics, redesign and scientific review |
-| [`g4/`](g4/) | Probe, redesign, benchmarking and analysis code |
-| [`docs/alpha2/`](docs/alpha2/) | Exploratory ecological maps, analysis assignment and findings |
-| [`docs/submission/`](docs/submission/) | Submitted two-page report, complete report with appendices, figures and layout |
-| [`docs/handoffs/`](docs/handoffs/) | Research continuity records |
+| [`g3/`](g3/) | Scripted world `la2` and deterministic fixtures ([guide](g3/README.md)) |
+| [`docs/g4/`](docs/g4/) | Feasibility probes, redesign, ecology assessments and nine-property evaluation ([reading order](docs/g4/README.md)) |
+| [`g4/`](g4/) | Redesigned world `la3`, runners for each compute lane, benchmarks and analysis ([guide](g4/README.md)) |
+| [`docs/alpha2/`](docs/alpha2/) | α2 exploratory rounds, analysis and synthesis ([guide](docs/alpha2/README.md)) |
+| [`docs/submission/`](docs/submission/) | Submitted report, report with appendices, figures and layout ([guide](docs/submission/README.md)) |
+| [`docs/handoffs/`](docs/handoffs/) | Research continuity records ([index](docs/handoffs/README.md)) |
+| [`docs/assets/`](docs/assets/) | Repository artwork (original illustration, not a measured map) |
 | [`docs/README.md`](docs/README.md) | Documentation navigation by research phase |
 
 ## Reproducibility and next steps
 
-The repository preserves the experimental design, implementation history, feasibility work and analysis. Consult the status record and synthesis for provider distinctions, intervention definitions and outstanding validation. Raw-log availability and a clean end-to-end reproduction command are not asserted here.
+The repository preserves the experimental design, implementation history, feasibility work and analysis. Consult the status record and synthesis for provider distinctions, intervention definitions and outstanding validation. Offline checks run without a model: `python3 g3/run_fixtures.py`, `python3 g4/redesign/fixtures_la3.py`, `python3 g4/redesign/test_g8core.py`. Real-model runs use `g4/redesign/run_g8.py` with a manifest and a Modal account (see the [g4 guide](g4/README.md)). Raw world files (every model call and engine log) are kept by the PI and are not in this repository.
 
 AlignedLab seeks resources to execute the original confirmatory experiment with appropriate controls, replication, validated measurements and independent review. Alpha 2 maps the territory; it does not replace that experiment.
 
