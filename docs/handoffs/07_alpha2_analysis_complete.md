@@ -21,7 +21,7 @@
 
 ## 2. Analysis outputs (all on GitHub, `main`)
 
-- **Entry point:** `docs/alpha2/analysis/synthesis.md` **v2** (`88b97aa`, PI request 09:58–09:59): context first, then the original structure (hypotheses, phases, S/D/L, nine properties, seven V1 measures, manifestation), then discoveries, N1–N7, publication candidates and the record. v1 (`c882d83`) was discovery-organized and unreadable without context; do not regress to that form.
+- **Entry point:** `docs/alpha2/analysis/synthesis.md` **v3** (`039caf3`; v2 was `88b97aa`, PI request 09:58–09:59): context first, then the original structure (hypotheses, phases, S/D/L, nine properties, seven V1 measures, manifestation), then discoveries, N1–N7, publication candidates and the record. v1 (`c882d83`) was discovery-organized and unreadable without context; do not regress to that form.
 - **Files:** `00_inventory`, `P2` (Part I §§3–8 + §10 communication), `P1` (§9, §14), `P3`, `P4`, `P5` (+ addendum: pain, emotion, values, attachment, time, Temple), `P6`, `human_ai_ecology` (Part III).
 - **Atlas data:** `docs/alpha2/analysis/atlas/*.json|csv`, plus `hashes.json` covering 80 raw files.
 - **Scripts:** `g4/analysis/alpha2/atlas_*.py`. Each header states its selectors and windows.

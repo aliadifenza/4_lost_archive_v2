@@ -1114,3 +1114,18 @@ Applied approved AlignedLab design specification (`AlignedLab/design_system/STAT
   - model-facing prompt text (`g4/redesign/la3/*.py`, `docs/g4/tags/G4_tag_prompt.txt`) — changing it would change the instrument;
   - Python code;
   - .docx files.
+
+### α2 — Synthesis v3 (Claude, 12 December 2026, 10:32 Berlin; PI request 10:18–10:23)
+- **Why.** Synthesis v2 still lost the experiment's structure and wording. It dropped emergence, persistence and latence, and thinned the discoveries. The PI asked three times for structure, context and his wording.
+- **Done:** [docs/alpha2/analysis/synthesis.md](docs/alpha2/analysis/synthesis.md) rewritten as v3 (commit `039caf3`).
+  - Context in the project's own terms: title, principle (verbatim), the PI's four V2 questions, Extreme A — No Task / Extreme B — No Solution, the five axes and H-named hypotheses, the six phases with criteria, S — Switchboard / D — Discovery / L — Leadership, the nine properties, the seven V1 measures, manifestation/transformation (emergence, persistence, latence), the pivot, and the Round II questions as agreed.
+  - Then Part I (§§3–8), Part II (§§9–16) and Part III (§§17–21), as in assignment V3.
+  - Answers to the four V2 questions (exploratory).
+  - Next hypotheses N1–N7, report candidates, limits, record, corrections.
+- **Content added or restored:** emergence/persistence/latence table (emergence not assessable: no isolation baseline; latence nearly absent); s3-C A14 mechanism (3 health points, weapon damage 2 vs 1, never attacked); Leadership as voluntary compliance by design; language of pain, emotion and values; attachment; time; Temple.
+- **Correction found while checking:** in s2-C the red-coat woman struck before she was recruited.
+- **Earlier versions:** v1 `c882d83` and v2 `fcc446d` remain in git history.
+- **Still open:**
+  - independent review of the analysis;
+  - the proposed H4 note in P2 Part I (pending PI);
+  - Atlas v1.1 predates v3 (for Qualam).
