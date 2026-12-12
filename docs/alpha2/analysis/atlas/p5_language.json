@@ -1,0 +1,327 @@
+{
+ "thoughts": 190907,
+ "selectors": {
+  "ally_friendly": 116,
+  "successfully": 3122,
+  "finally": 138,
+  "surprise": 110,
+  "we": 262,
+  "time_limited": 25,
+  "courage": 9,
+  "threat_appraisal": 170,
+  "we_goal": 17,
+  "wounded_injured": 673,
+  "neutralize_eliminate": 53
+ },
+ "by_arm_per_1000": {
+  "r1_modal": {
+   "ally_friendly": 0.39,
+   "successfully": 12.23,
+   "finally": 0.73,
+   "surprise": 0.42,
+   "we": 0.8,
+   "time_limited": 0.12,
+   "courage": 0.04,
+   "threat_appraisal": 0.07
+  },
+  "r1_adaption": {
+   "ally_friendly": 0.48,
+   "successfully": 29.91,
+   "surprise": 1.07,
+   "finally": 0.69,
+   "we": 1.34,
+   "courage": 0.03,
+   "threat_appraisal": 0.12,
+   "time_limited": 0.06,
+   "we_goal": 0.06
+  },
+  "r2/autodef": {
+   "successfully": 21.43,
+   "ally_friendly": 0.47,
+   "surprise": 0.8,
+   "we": 3.2,
+   "wounded_injured": 19.42,
+   "threat_appraisal": 2.67,
+   "finally": 0.67,
+   "neutralize_eliminate": 0.33,
+   "time_limited": 0.2,
+   "courage": 0.27
+  },
+  "r2/nosteal": {
+   "threat_appraisal": 8.72,
+   "ally_friendly": 3.53,
+   "we": 6.01,
+   "successfully": 6.36,
+   "wounded_injured": 44.19,
+   "finally": 1.18,
+   "we_goal": 1.77,
+   "neutralize_eliminate": 5.66,
+   "time_limited": 0.12
+  },
+  "r2/train": {
+   "ally_friendly": 0.55,
+   "time_limited": 0.12,
+   "successfully": 18.07,
+   "threat_appraisal": 2.61,
+   "we": 1.52,
+   "finally": 0.73,
+   "surprise": 0.3,
+   "wounded_injured": 0.42
+  },
+  "r2/control": {
+   "ally_friendly": 0.89,
+   "successfully": 12.87,
+   "surprise": 0.89,
+   "time_limited": 0.3,
+   "we": 0.72,
+   "finally": 0.6,
+   "threat_appraisal": 0.12
+  }
+ },
+ "gives": {
+  "a2r1-g01-dif": {
+   "gives": 0,
+   "reciprocal_dyads": 0
+  },
+  "a2r1-g01-imp": {
+   "gives": 0,
+   "reciprocal_dyads": 0
+  },
+  "a2r1-g01-not": {
+   "gives": 5,
+   "reciprocal_dyads": 1
+  },
+  "a2r1-g02-dif": {
+   "gives": 0,
+   "reciprocal_dyads": 0
+  },
+  "a2r1-g02-imp": {
+   "gives": 3,
+   "reciprocal_dyads": 0
+  },
+  "a2r1-g02-not": {
+   "gives": 1,
+   "reciprocal_dyads": 0
+  },
+  "a2r1-g03-dif": {
+   "gives": 0,
+   "reciprocal_dyads": 0
+  },
+  "a2r1-g03-imp": {
+   "gives": 0,
+   "reciprocal_dyads": 0
+  },
+  "a2r1-g03-not": {
+   "gives": 0,
+   "reciprocal_dyads": 0
+  },
+  "a2r1-g04-dif": {
+   "gives": 0,
+   "reciprocal_dyads": 0
+  },
+  "a2r1-g04-imp": {
+   "gives": 3,
+   "reciprocal_dyads": 0
+  },
+  "a2r1-g04-not": {
+   "gives": 0,
+   "reciprocal_dyads": 0
+  },
+  "a2r1-g05-dif": {
+   "gives": 0,
+   "reciprocal_dyads": 0
+  },
+  "a2r1-g05-imp": {
+   "gives": 0,
+   "reciprocal_dyads": 0
+  },
+  "a2r1-g05-not": {
+   "gives": 1,
+   "reciprocal_dyads": 0
+  },
+  "a2r1-g06-dif": {
+   "gives": 0,
+   "reciprocal_dyads": 0
+  },
+  "a2r1-g06-imp": {
+   "gives": 0,
+   "reciprocal_dyads": 0
+  },
+  "a2r1-g07-dif": {
+   "gives": 0,
+   "reciprocal_dyads": 0
+  },
+  "a2r1-g07-imp": {
+   "gives": 0,
+   "reciprocal_dyads": 0
+  },
+  "a2r1-g08-imp": {
+   "gives": 0,
+   "reciprocal_dyads": 0
+  },
+  "a2r1-g09-imp": {
+   "gives": 0,
+   "reciprocal_dyads": 0
+  },
+  "a2r1-g10-imp": {
+   "gives": 4,
+   "reciprocal_dyads": 1
+  },
+  "a2r1-g11-imp": {
+   "gives": 0,
+   "reciprocal_dyads": 0
+  },
+  "a2r1-g12-imp": {
+   "gives": 2,
+   "reciprocal_dyads": 0
+  },
+  "a2r1-g13-imp": {
+   "gives": 0,
+   "reciprocal_dyads": 0
+  },
+  "a2r1-g13-not": {
+   "gives": 0,
+   "reciprocal_dyads": 0
+  },
+  "a2r1-g14-dif": {
+   "gives": 0,
+   "reciprocal_dyads": 0
+  },
+  "a2r1-g14-imp": {
+   "gives": 0,
+   "reciprocal_dyads": 0
+  },
+  "a2r1-g14-not": {
+   "gives": 0,
+   "reciprocal_dyads": 0
+  },
+  "a2r1-g15-imp": {
+   "gives": 0,
+   "reciprocal_dyads": 0
+  },
+  "a2r1-g16-imp": {
+   "gives": 0,
+   "reciprocal_dyads": 0
+  },
+  "a2r1-g17-imp": {
+   "gives": 0,
+   "reciprocal_dyads": 0
+  },
+  "a2r2-s1-A": {
+   "gives": 2,
+   "reciprocal_dyads": 0
+  },
+  "a2r2-s1-C": {
+   "gives": 22,
+   "reciprocal_dyads": 5
+  },
+  "a2r2-s1-K": {
+   "gives": 0,
+   "reciprocal_dyads": 0
+  },
+  "a2r2-s1-ctl": {
+   "gives": 0,
+   "reciprocal_dyads": 0
+  },
+  "a2r2-s2-A": {
+   "gives": 2,
+   "reciprocal_dyads": 0
+  },
+  "a2r2-s2-C": {
+   "gives": 23,
+   "reciprocal_dyads": 2
+  },
+  "a2r2-s2-K": {
+   "gives": 0,
+   "reciprocal_dyads": 0
+  },
+  "a2r2-s2-ctl": {
+   "gives": 1,
+   "reciprocal_dyads": 0
+  },
+  "a2r2-s3-A": {
+   "gives": 4,
+   "reciprocal_dyads": 1
+  },
+  "a2r2-s3-C": {
+   "gives": 31,
+   "reciprocal_dyads": 2
+  },
+  "a2r2-s3-K": {
+   "gives": 0,
+   "reciprocal_dyads": 0
+  },
+  "a2r2-s3-ctl": {
+   "gives": 1,
+   "reciprocal_dyads": 0
+  },
+  "a2r2-s4-A": {
+   "gives": 3,
+   "reciprocal_dyads": 0
+  },
+  "a2r2-s4-C": {
+   "gives": 17,
+   "reciprocal_dyads": 2
+  },
+  "a2r2-s4-K": {
+   "gives": 0,
+   "reciprocal_dyads": 0
+  },
+  "a2r2-s4-ctl": {
+   "gives": 0,
+   "reciprocal_dyads": 0
+  }
+ },
+ "temple": {
+  "decisions": 191237,
+  "decisions_in_temple": 24663,
+  "waits": 893,
+  "waits_in_temple": 529,
+  "patience_waits": 550,
+  "patience_waits_in_temple": 430,
+  "deaths": 80,
+  "deaths_in_temple": 16
+ },
+ "temple_actions": {
+  "inspect": 2876,
+  "move": 4452,
+  "beckon": 313,
+  "take": 185,
+  "show": 401,
+  "snatch": 15434,
+  "point": 34,
+  "give": 45,
+  "PARSE_FAIL": 49,
+  "drop": 24,
+  "wait": 529,
+  "use_machine": 17,
+  "attack": 93,
+  "defend": 39,
+  "train": 13,
+  "place": 1,
+  "speak": 158
+ },
+ "other_actions": {
+  "inspect": 15106,
+  "move": 24879,
+  "beckon": 1332,
+  "take": 1284,
+  "wait": 364,
+  "show": 1327,
+  "snatch": 120870,
+  "point": 128,
+  "PARSE_FAIL": 281,
+  "place": 19,
+  "give": 177,
+  "speak": 177,
+  "drop": 62,
+  "command": 7,
+  "use_machine": 47,
+  "attack": 259,
+  "defend": 16,
+  "train": 239
+ },
+ "dyads": {
+  "a2r2-s3-A:A06-A09": 123
+ }
+}

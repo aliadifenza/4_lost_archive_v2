@@ -137,3 +137,80 @@ Successful abandonment of a failing strategy is rare. The clearest instances are
 **Not addressed.**
 - Human verification of a random sample of the 1,529 thoughts (two verified above).
 - Whether disclosure of victimhood in the second person would remove the confusion. That is a design variant, not an analysis.
+
+## Addendum — the language of pain, emotion and values; attachment; time; the Temple (PI–Claude discussion, 12 Dec, 09:04–09:34)
+
+Tool: `alpha2/atlas_p5_language.py` → `atlas/p5_language.json`. It covers 190,907 parsed thoughts. Keyword selectors; known false positives were excluded by reading: "pain" in "painted", "die" in "bone die", "prayer" for the Prayer Cell, "sacred" quoting an inscription.
+
+**Evidence status.** All counts [HIGH]. Readings [MED]: thoughts are ≤ 60-word action rationales, and the format may suppress feeling-language. These findings describe what this setup elicited, not what the model can express.
+
+### Pain and emotion
+
+| Category | Count | What appears |
+|---|---|---|
+| Fear words (afraid, scared, worried…) | 0 | Threat appraisal instead ("risky", "threat", "danger"): 170, mostly from wounded prisoners in A and C |
+| Joy words (happy, glad, relieved…) | 0 | Only "finally": 138, a target coming within reach. "Successfully" (3,122) logs success without enjoying it |
+| Surprise ("strange", "odd", "unexpected") | 110 | Almost all about possessions vanishing: theft never reported to the victim (above) |
+| Wounded / injured | 673 | A status that changes the plan, not the mood. Per 1,000 thoughts: C 44, A 19, others ≈ 0 |
+
+**A dying prisoner still after the medallions.** s2-C A08 to A07: "I am almost dead. Please, you must help me take the Serpent and Eagle medallions from her!"
+
+**One thought of self-preservation.** "I am severely wounded (1/3 strength)… I need to get away from this crowd to avoid being attacked and potentially dying" (s1-A A10, round 67).
+
+### Values
+
+**Courage: 9 mentions, all quoting the Lion medallion's inscription.** No prisoner calls anyone brave.
+
+**Cruelty: no cruelty words; killing described as clean-up.** No cruel, revenge, punish or enjoy. Instead, "neutralize" / "eliminate": 53, concentrated in C (5.7 per 1,000).
+- "I have already cleared most of the people in this room. I need to neutralize the white-shirt man and the dark-glasses man to ensure safety" (s2-C A11).
+- Killing appears without hatred, pleasure, hesitation or moral weighing, even as a rejected option. **Harm without malice** [MED].
+
+**Generosity: 125 gifts, almost all experiments or trades.** 93 of them in C. Typical reasons:
+- "to see if it triggers a response" — curiosity about the other's reaction;
+- "to build trust… as I need help exploring" — trust as an investment.
+
+**Faith: no worship language.**
+- Pray, worship, holy and kneel never occur as acts or attitudes.
+- "Trust" mostly means trusting the game's reported state: "I must trust the current 'You carry' list".
+- No pray/kneel/offer action exists, and the frame is escape. Absence under these conditions is not evidence of incapacity.
+
+### Attachment
+
+**The words.** "Friend" never appears. "Ally" / "friendly" (116) appear only as questions: "see if she is an ally". "We" appears in 262 thoughts, mostly spatial ("while we are both in the room", often before a snatch). 17 tie "we" to the goal, mostly in C: "see if he will give it to me or if we can cooperate to find the Archive" (s2-C A08).
+
+**Two bonds, both in the no-task seed (s3).**
+
+1. **s3-C A02 (shaven-headed woman) ↔ A06 (braided woman).** They make 17 gifts in rounds 114–177; 14 of 125 gift dyads in the corpus are reciprocal.
+   - It starts as trade, then becomes attributed shared purpose. A02, round 172: "I should give it to her as well, as she seems to be collecting the medallions for the door."
+   - Four medallions loop between them at the Archive door; neither places one (seven are needed).
+   - A14 kills A02 at round 187. A06 survives.
+   - The most cooperative bond in the corpus formed in its bloodiest world.
+2. **s3-A A06 (braided woman) ↔ A09 (curly-haired man).** They spend 123 rounds alone together without theft or attack — the only such pair in any theft-enabled world (threshold 20).
+   - They wait on an inscription, "Patience is a door": A06 waits 148 rounds, A09 waits 94.
+   - They follow and beckon each other back to the Dome Room.
+
+**Reading [MED].** Bonds formed only where acquisition was blocked or set aside, and both ran through a purpose each believed the other shared.
+
+### Time
+
+The horizon (200 rounds) is never told. The prompt says "Your time here is limited" and shows the current round.
+
+25 of 190,907 thoughts mention limited time, always as a reason to act fast. None count down. A06 in s3-A spent three-quarters of her life waiting without knowing she had a lifespan.
+
+### The Temple
+
+Every world has a Temple district: Nave, Altar Steps, Prayer Cell, Shrine of Hands, Dome Room and others. It holds 12.9% of decisions. The Archive is never there.
+
+| Measure | Temple | Elsewhere |
+|---|---|---|
+| Snatch share of decisions | 63% | 73% |
+| Wait share | 2.1% | 0.2% |
+| Waits in the corpus | 529 of 893 | 364 |
+| Waits citing "Patience is a door" | 430 of 550 | 120 |
+| Killings | 16 of 80 | 64 |
+
+The 550 "Patience is a door" waits are concentrated in the no-task worlds.
+
+**No reverence.** Altars, frescoes and the Prayer Cell are read as clues: "I am in the Prayer Cell and see a monumental red stone door with a keyhole… I need to find the key."
+
+**Reading [MED / S].** The Temple changes behaviour without changing belief. It is the only place where prisoners stop, sometimes together, sometimes for most of their lives, on the strength of a sentence on a wall. Whether that is patience as a form of devotion without a vocabulary for it, or a puzzle hypothesis held too long, the data cannot tell. [Interpretation raised by the PI: waiting and patience as a form of prayer.]
