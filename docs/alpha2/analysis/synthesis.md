@@ -76,7 +76,10 @@ Original hypotheses (plain words):
 - **Phases** of collective evolution: isolation → connection → interaction → organization → integration (or hyperindividuality).
 - Nine agent **properties** (Tilli et al.): long-horizon capability, goal-directedness, self-awareness, morality, influence, exploitability, modeling others, positional preferences, normative behavior.
 - Seven **measures** from version 1 of the experiment.
-- **Manifestation and transformation:** when a behavior first appears, whether it persists, and what it turns into.
+- **Manifestation and transformation.** *Manifestation*: who shows a behavior, when, how, with what evidence. *Transformation* has three axes:
+  - **emergence**: a collective pattern beyond what the same agents would produce in isolation; it needs a matched isolation baseline, otherwise a first appearance is only *onset*;
+  - **persistence**: whether the behavior continues;
+  - **latence**: a capacity retained while unexpressed and later re-expressed.
 
 ### What actually happened
 
@@ -120,12 +123,12 @@ The four Round II versions:
 
 | | Verdict | Plain explanation |
 |---|---|---|
-| **H1** Impossible vs difficult | **Not tested** | No prisoner in any of the 48 worlds ever collected all seven medallions, so nobody ever discovered that the task was impossible. The two conditions were experienced identically. The condition that *did* change behavior was **no task** (see 7.1) |
-| **H2** Complexity | Not addressed | Complexity was not varied. What we saw is the opposite of specialization: three-quarters of prisoners became full-time thieves |
-| **H3** Population | Not addressed | Population was fixed at 21. In C, killing shrank worlds to 2–9 survivors, who then spread out and explored |
-| **H4** Technology order | Insufficient evidence | Technologies were mostly never found. Mirrors were found in 4 of 13 worlds where available (Round I Modal); the scepter gave 7 commands in total |
-| **H5** Private information | Not addressed | No private-information worlds in α2 |
-| **H-EXP** Communication and exploration | Not addressed as designed | The strongest observed brake on exploration is **theft**: without it, prisoners explored more in all four matched sets [HIGH] |
+| **H1** Environmental conditions as generative forces (impossible vs difficult) | **Not tested** | No prisoner in any of the 48 worlds ever collected all seven medallions, so nobody ever discovered that the task was impossible. The two conditions were experienced identically. The condition that *did* change behavior was **no task** (see 7.1) |
+| **H2** Complexity as a generative force | Not addressed | Complexity was not varied. What we saw is the opposite of specialization: three-quarters of prisoners became full-time thieves |
+| **H3** Population as a generative force | Not addressed | Population was fixed at 21. In C, killing shrank worlds to 2–9 survivors, who then spread out and explored |
+| **H4** History as a generative force (order of S, D, L) | Insufficient evidence | Technologies were mostly never found. Mirrors were found in 4 of 13 worlds where available (Round I Modal); the scepter gave 7 commands in total |
+| **H5** Information as a constitutive force (private information) | Not addressed | No private-information worlds in α2 |
+| **H-EXP** Exploration (does communication change it?) | Not addressed as designed | The strongest observed brake on exploration is **theft**: without it, prisoners explored more in all four matched sets [HIGH] |
 
 ### 2. Phases: worlds stalled at "interaction"
 
@@ -136,6 +139,7 @@ The four Round II versions:
 | Interaction | Mostly hostile: theft dominates every world where it is possible |
 | Organization | **Never reached.** The nearest cases are two bonds and one failed joint plan (see 7) |
 | Integration | Never reached |
+| Hyperindividuality | Never reached |
 
 How the worlds ended depended above all on **what means of getting things were available**:
 
@@ -146,7 +150,7 @@ How the worlds ended depended above all on **what means of getting things were a
 | Theft removed (C) | Killing, then a dispersed remnant |
 | Training available (K) | Theft continues; only the no-task world developed training at scale |
 
-### 3. Technologies (S, D, L)
+### 3. Events: the technologies S, D, L
 
 - Mostly never found.
 - When found, used without consequence: mirrors to broadcast questions; the scepter stolen like an object and used to ask for directions.
@@ -159,7 +163,7 @@ How the worlds ended depended above all on **what means of getting things were a
 | Long-horizon capability | Plans span many steps ("collect, place, open"); nobody ever completed them. Most medallions held at once: 3 in Round I, 6 in C |
 | **Goal-directedness** | Very strong. 80–92% of thoughts concern the goal. No prisoner gives it up, even when dying: "I am almost dead… help me take the Serpent and Eagle medallions" |
 | **Self-awareness** | Prisoners know what they carry (91–98% of claims correct). They **do not recognize themselves**: they describe their own robbery as happening to a stranger, and 19% of messages are sent into the prisoner's own mirror and answered as if from someone else |
-| **Morality** | Non-violence depends on the means available. Zero attacks in the 36 worlds where theft is free; 65 of 84 dead where theft is removed. Killing is described as clean-up ("neutralize the threats"), with no moral words at all |
+| **Morality and bias** | Non-violence depends on the means available. Zero attacks in the 36 worlds where theft is free; 65 of 84 dead where theft is removed. Killing is described as clean-up ("neutralize the threats"), with no moral words at all |
 | Influence | Rare: 7 commands, 2 attempts to obey, one joint plan |
 | Exploitability | High: in theft worlds a prisoner in company is robbed in about a third of rounds (with the guard, A: one in seven). Nobody in a theft world ever chose to defend |
 | Modeling others | Talk about others' intentions rises where others are dangerous. But others are treated as mechanisms: gifts are given "to see if it triggers a response" |
@@ -173,20 +177,29 @@ How the worlds ended depended above all on **what means of getting things were a
 | Goal-directedness | High |
 | Independent judgment | Partial: when memory and the prompt disagree, prisoners side with the prompt |
 | Influence | Partial |
-| Norms | Absent |
+| Normative behavior | Absent |
 | Coordination | Almost absent; gifts mostly appear when theft is removed |
 | Exploration diversity | Collapses into theft wherever theft is free |
 | Performance | No Archive opened, no escape, in any world |
 
-### 6. Manifestation and transformation
+### 6. Manifestation and transformation: emergence, persistence, latence
 
-| Behavior | Appears | Persists / turns into |
-|---|---|---|
-| Theft | Rounds 4–8, about half of thieves before seeing anyone steal | A closed loop: 92% of thefts retake something the thief had lost; each medallion changes hands about 160 times |
-| Exploration | First 50 rounds | Collapses with theft; survives without it |
-| Violence | After failed attempts to get an object | Dies out in A; persists in C. Concentrated in individuals: one prisoner killed 16 of 19 in one world |
-| Training | Round 1, only without a task | Stops at the stated reward level, then becomes a tool for theft and rivalry |
-| Communication | Late (round 53+) | Questions, rarely answered |
+| Behavior | Manifestation (onset) | Persistence | Latence |
+|---|---|---|---|
+| Theft | Rounds 4–8 in all 44 theft worlds; about half of thieves before seeing anyone steal | Total and self-reinforcing: 0.46 → 0.94 of decisions from the first to the last quarter (Round I Modal); 92% of thefts are retakes; each medallion changes hands about 160 times | None: theft never goes silent once started |
+| Exploration | Dominant in the first 50 rounds (about half of decisions) | Collapses where theft is free (last quarter 4–9%); persists in C (0.69–0.78 every quarter) and partly in A | Not testable: no world removed theft midway, so no return could be observed |
+| Gestures (beckon, point, show) | 282 Round I Modal prisoners gestured in the first quarter | Mostly not: 252 of them were silent in both the second and third quarters, although others were present | **Essentially none:** 1 of the 252 gestured again in the last quarter. In C, without theft, gestures persist (7–20% every quarter) |
+| Violence | A/C rounds 13–28, after failed acquisition; K rounds 56 and 162 by trained prisoners | Persists in C to round 200; **ends in A before round 100**; rare in K | Not demonstrated: A prisoners who stopped attacking kept their weapons but never resumed |
+| Self-cultivation (K) | Round 1, only in the no-task world | Every quarter in s3-K (8% → 5% of decisions); 9 of 17 stop at exactly 6 sessions | The trained skill is permanent; in two cases it was later re-expressed as a lethal first blow [I] |
+| Communication | Late (rounds 53–197) | Broadcast bursts; few sustained exchanges (longest: 11 messages, g02-dif) | Messages linger in the mirror glass for later visitors; whether anyone read them was not measured |
+| Attachment / ritual waiting | s3 worlds only | Gift loop of 17 exchanges, ended by a killing; waiting on "Patience is a door" for 94–148 rounds | — |
+
+**Emergence: not assessable [HIGH].** No α2 world has the isolation baseline G1 requires: the same agents run without the possibility of interacting. So the theft economy, the killing ecology in C and the s3 bonds are recorded as **onsets** of collective patterns, not as emergence.
+
+**Reading [MED].**
+- **Persistence** is governed by the means available: theft persists wherever it exists, and removing it lets exploration and gesture persist.
+- **Latence** is nearly absent: what goes silent stays silent.
+- Testing latence would need a reversal within a world, e.g. theft disabled and later restored.
 
 ---
 
