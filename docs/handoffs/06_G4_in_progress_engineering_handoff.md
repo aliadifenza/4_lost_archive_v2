@@ -18,12 +18,12 @@ Deadline: **Sat 12 Dec 12:00 Brasília = 16:00 Berlin** (AIAF email 7 Dec): 3-mi
 4. **Unexplained GPU slowdown** (§4). Cost per world is uncertain until diagnosed.
 5. **Unconfirmed provisional defaults** from the fidelity review (decisions 1–5: silent worlds have no S/L but have gestures; dead agents' clues stay locked; confirmatory on generation 1 only, ≤3 generations; star clues private, map travels with medallions; horizon not told). Marked PROVISIONAL in code. They must be confirmed or changed at G5.
 6. **Unverified infrastructure:** how many H200s Modal runs at once; `modal run --detach` never used; Modal spend limit setting unverified; Adaption limit-increase reply pending.
-7. **Process risk:** the PI is exhausted ("10 hours watching you"). Batch decisions into one message, explain in plain words, never ask for permission on engineering.
+7. **Process risk:** PI attention is the scarce resource. Batch decisions into one message, explain in plain words, never ask for permission on engineering.
 
 ## 2. Rules that bind every action
 - **No spend without explicit PI authorization**, per run, with a cap. All authorizations granted so far are used up.
 - Claude cannot run Modal or Adaption: the PI runs one Terminal command per job. Deliver a zip via SendUserFile. The PI's command pattern: `cd ~/Downloads && unzip -o X.zip && cd X && ~/.local/bin/uvx --python 3.12 --from modal==1.7.0 modal run SCRIPT.py` (the Mac's Python 3.9 is too old). The Adaption key is typed by the PI via getpass and never stored. Don't request folder access on the Mac (it was denied once).
-- No multiple Adaption accounts to get around the limit. Send email only on the PI's explicit request, from aliadifenza@gmail.com.
+- No multiple Adaption accounts to get around the limit. Send email only on the PI's explicit request, from the PI's email.
 - Probe and test seeds (g4-p*, g4-t*, g4-c*, g4-b*, g4f-*, g4r-*) are excluded from G8.
 - Communication: ≤100 words per answer, plain words, storytelling before engineering, [HIGH/MED/LOW] labels, a one-line closer. The PI was angry at engineering-speak and at being asked permission for obvious engineering changes: **obvious engineering changes need no permission (PI, 10 Dec 19:13).** Changes to hypotheses, conditions or measures still go to the PI.
 - Before pushing, always pull with `--rebase --autostash` (Qualam and the PI push to `status.md` too). Running `fixtures_la3.py` rewrites `docs/g4/G4_la3_fixture_record.md`; `git checkout` it unless intended.

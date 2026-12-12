@@ -5,10 +5,9 @@
 
 ## 1. Where things stand
 - **Hackathon (AIAF Brazil):** deadline Sat 12 Dec 16:00 Berlin, missed by about 6 minutes.
-  - Email sent 16:08 from aliadifenza@gmail.com to hackathon@aialignmentfoundation.org (no attachments; the Gmail connector limit is 10 MB). It asks them to accept the late entry and includes the title, track and description.
+  - Email sent 16:08 from the PI's email to hackathon@aialignmentfoundation.org (no attachments; the Gmail connector limit is 10 MB). It asks them to accept the late entry and includes the title, track and description.
   - Slack #help-desk message drafted for the PI to post.
   - No organizer reply yet.
-- **PI's stance (16:14):** "we the best team in the world. i don't give a shit if we lost."
 
 ## 2. Deliverables (all in `docs/submission/`)
 | File | What |
