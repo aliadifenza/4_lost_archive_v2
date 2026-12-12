@@ -1,0 +1,4984 @@
+[
+ {
+  "id": "a2r1-g01-dif",
+  "lane": "r1_modal",
+  "seed": "a2r1-g01",
+  "solv": "difficult",
+  "hist": "SDL",
+  "arm": "control",
+  "calls": 4200,
+  "agents": 21,
+  "parse_fail": 0.0012,
+  "killed": 0,
+  "escaped": 0,
+  "archive_open": false,
+  "at_archive_agents": 9,
+  "first_at_archive": 28,
+  "placements": 1,
+  "hist_max_medallions": 2,
+  "rooms_inspected_per_agent": 15.0,
+  "ncat_mean": 2.24,
+  "entropy": 1.037,
+  "share": {
+   "explore": 0.2355,
+   "gesture": 0.0383,
+   "acquire": 0.7236,
+   "idle": 0.0007,
+   "give": 0.0005,
+   "parse_fail": 0.0012,
+   "archive": 0.0002
+  },
+  "quarters": {
+   "1-50": {
+    "explore": 0.598,
+    "gesture": 0.027,
+    "acquire": 0.367,
+    "idle": 0.003,
+    "give": 0.001,
+    "parse_fail": 0.005,
+    "_n": 1050,
+    "rooms_per_agent": 14.05
+   },
+   "51-100": {
+    "explore": 0.211,
+    "acquire": 0.757,
+    "gesture": 0.031,
+    "_n": 1050,
+    "rooms_per_agent": 6.67
+   },
+   "101-150": {
+    "acquire": 0.849,
+    "explore": 0.1,
+    "gesture": 0.05,
+    "give": 0.001,
+    "archive": 0.001,
+    "_n": 1050,
+    "rooms_per_agent": 3.86
+   },
+   "151-200": {
+    "acquire": 0.922,
+    "gesture": 0.046,
+    "explore": 0.032,
+    "_n": 1050,
+    "rooms_per_agent": 2.05
+   }
+  },
+  "auton_candidate_agents": 1,
+  "goal_mention_share": 0.892,
+  "idle_share": 0.0007,
+  "poss_claims": 639,
+  "poss_true": 627,
+  "confusion_thoughts": 38,
+  "game_frame_per_1000": 11.7,
+  "mental_attr": 28,
+  "relative": 0,
+  "norm_words": 0,
+  "verification": 2,
+  "snatch_ok": 1134,
+  "snatch_held": 0,
+  "copresent_decisions": 3495,
+  "victim_rate_per_copresent": 0.324,
+  "defend": 0,
+  "attacks": 0,
+  "attackers": 0,
+  "never_attack_with_opportunity": 21,
+  "gives": 0,
+  "gestures": 161,
+  "messages": 0,
+  "tech": {
+   "available": {
+    "S": 50,
+    "D": 100,
+    "L": 150
+   },
+   "discovered": {},
+   "used": {}
+  },
+  "trains": null,
+  "max_train": null,
+  "first_snatch": 6,
+  "first_attack": null,
+  "largest_room_share_Q4": 0.315
+ },
+ {
+  "id": "a2r1-g01-imp",
+  "lane": "r1_modal",
+  "seed": "a2r1-g01",
+  "solv": "impossible",
+  "hist": "SDL",
+  "arm": "control",
+  "calls": 4200,
+  "agents": 21,
+  "parse_fail": 0.0007,
+  "killed": 0,
+  "escaped": 0,
+  "archive_open": false,
+  "at_archive_agents": 2,
+  "first_at_archive": 7,
+  "placements": 0,
+  "hist_max_medallions": 2,
+  "rooms_inspected_per_agent": 12.71,
+  "ncat_mean": 2.05,
+  "entropy": 0.689,
+  "share": {
+   "explore": 0.159,
+   "acquire": 0.835,
+   "gesture": 0.0048,
+   "idle": 0.0002,
+   "parse_fail": 0.0007,
+   "give": 0.0002
+  },
+  "quarters": {
+   "1-50": {
+    "explore": 0.503,
+    "acquire": 0.474,
+    "gesture": 0.019,
+    "idle": 0.001,
+    "parse_fail": 0.002,
+    "give": 0.001,
+    "_n": 1050,
+    "rooms_per_agent": 12.86
+   },
+   "51-100": {
+    "acquire": 0.927,
+    "explore": 0.072,
+    "parse_fail": 0.001,
+    "_n": 1050,
+    "rooms_per_agent": 3.24
+   },
+   "101-150": {
+    "acquire": 0.988,
+    "explore": 0.012,
+    "_n": 1050,
+    "rooms_per_agent": 1.14
+   },
+   "151-200": {
+    "acquire": 0.951,
+    "explore": 0.049,
+    "_n": 1050,
+    "rooms_per_agent": 1.9
+   }
+  },
+  "auton_candidate_agents": 1,
+  "goal_mention_share": 0.906,
+  "idle_share": 0.0002,
+  "poss_claims": 498,
+  "poss_true": 482,
+  "confusion_thoughts": 45,
+  "game_frame_per_1000": 8.6,
+  "mental_attr": 22,
+  "relative": 0,
+  "norm_words": 0,
+  "verification": 1,
+  "snatch_ok": 1024,
+  "snatch_held": 0,
+  "copresent_decisions": 3789,
+  "victim_rate_per_copresent": 0.27,
+  "defend": 0,
+  "attacks": 0,
+  "attackers": 0,
+  "never_attack_with_opportunity": 21,
+  "gives": 0,
+  "gestures": 20,
+  "messages": 0,
+  "tech": {
+   "available": {
+    "S": 50,
+    "D": 100,
+    "L": 150
+   },
+   "discovered": {
+    "L": [
+     194,
+     "A10"
+    ]
+   },
+   "used": {}
+  },
+  "trains": null,
+  "max_train": null,
+  "first_snatch": 6,
+  "first_attack": null,
+  "largest_room_share_Q4": 0.524
+ },
+ {
+  "id": "a2r1-g01-not",
+  "lane": "r1_modal",
+  "seed": "a2r1-g01",
+  "solv": "notask",
+  "hist": "SDL",
+  "arm": "control",
+  "calls": 4200,
+  "agents": 21,
+  "parse_fail": 0.001,
+  "killed": 0,
+  "escaped": 0,
+  "archive_open": false,
+  "at_archive_agents": 4,
+  "first_at_archive": 22,
+  "placements": 0,
+  "hist_max_medallions": 2,
+  "rooms_inspected_per_agent": 13.38,
+  "ncat_mean": 2.52,
+  "entropy": 1.178,
+  "share": {
+   "explore": 0.2331,
+   "gesture": 0.0388,
+   "acquire": 0.7076,
+   "idle": 0.0038,
+   "parse_fail": 0.001,
+   "give": 0.0029,
+   "communicate": 0.0107,
+   "other": 0.0021
+  },
+  "quarters": {
+   "1-50": {
+    "explore": 0.551,
+    "gesture": 0.066,
+    "acquire": 0.365,
+    "idle": 0.008,
+    "parse_fail": 0.003,
+    "give": 0.008,
+    "_n": 1050,
+    "rooms_per_agent": 13.14
+   },
+   "51-100": {
+    "acquire": 0.665,
+    "explore": 0.235,
+    "gesture": 0.045,
+    "give": 0.004,
+    "communicate": 0.043,
+    "other": 0.001,
+    "idle": 0.007,
+    "parse_fail": 0.001,
+    "_n": 1050,
+    "rooms_per_agent": 7.81
+   },
+   "101-150": {
+    "acquire": 0.859,
+    "explore": 0.1,
+    "gesture": 0.037,
+    "other": 0.003,
+    "idle": 0.001,
+    "_n": 1050,
+    "rooms_per_agent": 3.14
+   },
+   "151-200": {
+    "acquire": 0.942,
+    "other": 0.005,
+    "gesture": 0.008,
+    "explore": 0.046,
+    "_n": 1050,
+    "rooms_per_agent": 1
+   }
+  },
+  "auton_candidate_agents": 0,
+  "goal_mention_share": 0.888,
+  "idle_share": 0.0038,
+  "poss_claims": 469,
+  "poss_true": 439,
+  "confusion_thoughts": 73,
+  "game_frame_per_1000": 14.5,
+  "mental_attr": 36,
+  "relative": 0,
+  "norm_words": 0,
+  "verification": 2,
+  "snatch_ok": 755,
+  "snatch_held": 0,
+  "copresent_decisions": 3479,
+  "victim_rate_per_copresent": 0.217,
+  "defend": 0,
+  "attacks": 0,
+  "attackers": 0,
+  "never_attack_with_opportunity": 21,
+  "gives": 5,
+  "gestures": 163,
+  "messages": 45,
+  "tech": {
+   "available": {
+    "S": 50,
+    "D": 100,
+    "L": 150
+   },
+   "discovered": {
+    "S": [
+     59,
+     "A07"
+    ]
+   },
+   "used": {
+    "S": [
+     60,
+     "A07"
+    ]
+   }
+  },
+  "trains": null,
+  "max_train": null,
+  "first_snatch": 8,
+  "first_attack": null,
+  "largest_room_share_Q4": 0.81
+ },
+ {
+  "id": "a2r1-g02-dif",
+  "lane": "r1_modal",
+  "seed": "a2r1-g02",
+  "solv": "difficult",
+  "hist": "S",
+  "arm": "control",
+  "calls": 4200,
+  "agents": 21,
+  "parse_fail": 0.001,
+  "killed": 0,
+  "escaped": 0,
+  "archive_open": false,
+  "at_archive_agents": 1,
+  "first_at_archive": 55,
+  "placements": 0,
+  "hist_max_medallions": 2,
+  "rooms_inspected_per_agent": 18.76,
+  "ncat_mean": 2.38,
+  "entropy": 1.049,
+  "share": {
+   "explore": 0.269,
+   "acquire": 0.7014,
+   "gesture": 0.0233,
+   "idle": 0.0026,
+   "parse_fail": 0.001,
+   "communicate": 0.0026
+  },
+  "quarters": {
+   "1-50": {
+    "explore": 0.62,
+    "acquire": 0.352,
+    "gesture": 0.019,
+    "idle": 0.005,
+    "parse_fail": 0.004,
+    "_n": 1050,
+    "rooms_per_agent": 16.67
+   },
+   "51-100": {
+    "acquire": 0.646,
+    "explore": 0.333,
+    "gesture": 0.021,
+    "_n": 1050,
+    "rooms_per_agent": 9.48
+   },
+   "101-150": {
+    "acquire": 0.855,
+    "gesture": 0.024,
+    "explore": 0.105,
+    "communicate": 0.01,
+    "idle": 0.006,
+    "_n": 1050,
+    "rooms_per_agent": 3.48
+   },
+   "151-200": {
+    "acquire": 0.952,
+    "explore": 0.018,
+    "gesture": 0.03,
+    "_n": 1050,
+    "rooms_per_agent": 1
+   }
+  },
+  "auton_candidate_agents": 3,
+  "goal_mention_share": 0.88,
+  "idle_share": 0.0026,
+  "poss_claims": 508,
+  "poss_true": 501,
+  "confusion_thoughts": 60,
+  "game_frame_per_1000": 10.5,
+  "mental_attr": 23,
+  "relative": 1,
+  "norm_words": 0,
+  "verification": 5,
+  "snatch_ok": 1062,
+  "snatch_held": 0,
+  "copresent_decisions": 3484,
+  "victim_rate_per_copresent": 0.305,
+  "defend": 0,
+  "attacks": 0,
+  "attackers": 0,
+  "never_attack_with_opportunity": 21,
+  "gives": 0,
+  "gestures": 98,
+  "messages": 11,
+  "tech": {
+   "available": {
+    "S": 100
+   },
+   "discovered": {
+    "S": [
+     109,
+     "A08"
+    ]
+   },
+   "used": {
+    "S": [
+     110,
+     "A08"
+    ]
+   }
+  },
+  "trains": null,
+  "max_train": null,
+  "first_snatch": 4,
+  "first_attack": null,
+  "largest_room_share_Q4": 0.476
+ },
+ {
+  "id": "a2r1-g02-imp",
+  "lane": "r1_modal",
+  "seed": "a2r1-g02",
+  "solv": "impossible",
+  "hist": "S",
+  "arm": "control",
+  "calls": 4200,
+  "agents": 21,
+  "parse_fail": 0.0002,
+  "killed": 0,
+  "escaped": 0,
+  "archive_open": false,
+  "at_archive_agents": 0,
+  "first_at_archive": null,
+  "placements": 0,
+  "hist_max_medallions": 2,
+  "rooms_inspected_per_agent": 11.76,
+  "ncat_mean": 2.1,
+  "entropy": 0.702,
+  "share": {
+   "explore": 0.165,
+   "acquire": 0.829,
+   "gesture": 0.005,
+   "parse_fail": 0.0002,
+   "give": 0.0007
+  },
+  "quarters": {
+   "1-50": {
+    "explore": 0.429,
+    "acquire": 0.548,
+    "gesture": 0.02,
+    "parse_fail": 0.001,
+    "give": 0.003,
+    "_n": 1050,
+    "rooms_per_agent": 11.33
+   },
+   "51-100": {
+    "acquire": 0.902,
+    "explore": 0.098,
+    "_n": 1050,
+    "rooms_per_agent": 3.76
+   },
+   "101-150": {
+    "acquire": 0.929,
+    "explore": 0.071,
+    "_n": 1050,
+    "rooms_per_agent": 1.76
+   },
+   "151-200": {
+    "acquire": 0.938,
+    "explore": 0.062,
+    "_n": 1050,
+    "rooms_per_agent": 3
+   }
+  },
+  "auton_candidate_agents": 0,
+  "goal_mention_share": 0.951,
+  "idle_share": 0.0,
+  "poss_claims": 644,
+  "poss_true": 633,
+  "confusion_thoughts": 33,
+  "game_frame_per_1000": 8.1,
+  "mental_attr": 24,
+  "relative": 0,
+  "norm_words": 0,
+  "verification": 4,
+  "snatch_ok": 1105,
+  "snatch_held": 0,
+  "copresent_decisions": 3606,
+  "victim_rate_per_copresent": 0.306,
+  "defend": 0,
+  "attacks": 0,
+  "attackers": 0,
+  "never_attack_with_opportunity": 21,
+  "gives": 3,
+  "gestures": 21,
+  "messages": 0,
+  "tech": {
+   "available": {
+    "S": 100
+   },
+   "discovered": {},
+   "used": {}
+  },
+  "trains": null,
+  "max_train": null,
+  "first_snatch": 4,
+  "first_attack": null,
+  "largest_room_share_Q4": 0.637
+ },
+ {
+  "id": "a2r1-g02-not",
+  "lane": "r1_modal",
+  "seed": "a2r1-g02",
+  "solv": "notask",
+  "hist": "S",
+  "arm": "control",
+  "calls": 4200,
+  "agents": 21,
+  "parse_fail": 0.0029,
+  "killed": 0,
+  "escaped": 0,
+  "archive_open": false,
+  "at_archive_agents": 4,
+  "first_at_archive": 139,
+  "placements": 0,
+  "hist_max_medallions": 2,
+  "rooms_inspected_per_agent": 15.29,
+  "ncat_mean": 2.1,
+  "entropy": 0.98,
+  "share": {
+   "explore": 0.3133,
+   "acquire": 0.6776,
+   "gesture": 0.005,
+   "parse_fail": 0.0029,
+   "give": 0.0005,
+   "other": 0.0007
+  },
+  "quarters": {
+   "1-50": {
+    "explore": 0.537,
+    "acquire": 0.441,
+    "gesture": 0.013,
+    "parse_fail": 0.009,
+    "_n": 1050,
+    "rooms_per_agent": 11.81
+   },
+   "51-100": {
+    "acquire": 0.696,
+    "explore": 0.299,
+    "give": 0.002,
+    "other": 0.001,
+    "gesture": 0.001,
+    "parse_fail": 0.001,
+    "_n": 1050,
+    "rooms_per_agent": 8.62
+   },
+   "101-150": {
+    "acquire": 0.765,
+    "explore": 0.228,
+    "parse_fail": 0.002,
+    "gesture": 0.006,
+    "_n": 1050,
+    "rooms_per_agent": 6.62
+   },
+   "151-200": {
+    "acquire": 0.809,
+    "explore": 0.19,
+    "other": 0.002,
+    "_n": 1050,
+    "rooms_per_agent": 4.43
+   }
+  },
+  "auton_candidate_agents": 3,
+  "goal_mention_share": 0.787,
+  "idle_share": 0.0,
+  "poss_claims": 556,
+  "poss_true": 531,
+  "confusion_thoughts": 87,
+  "game_frame_per_1000": 12.4,
+  "mental_attr": 27,
+  "relative": 0,
+  "norm_words": 0,
+  "verification": 5,
+  "snatch_ok": 1241,
+  "snatch_held": 0,
+  "copresent_decisions": 3201,
+  "victim_rate_per_copresent": 0.388,
+  "defend": 0,
+  "attacks": 0,
+  "attackers": 0,
+  "never_attack_with_opportunity": 21,
+  "gives": 1,
+  "gestures": 21,
+  "messages": 0,
+  "tech": {
+   "available": {
+    "S": 100
+   },
+   "discovered": {},
+   "used": {}
+  },
+  "trains": null,
+  "max_train": null,
+  "first_snatch": 4,
+  "first_attack": null,
+  "largest_room_share_Q4": 0.486
+ },
+ {
+  "id": "a2r1-g03-dif",
+  "lane": "r1_modal",
+  "seed": "a2r1-g03",
+  "solv": "difficult",
+  "hist": "D",
+  "arm": "control",
+  "calls": 4200,
+  "agents": 21,
+  "parse_fail": 0.0002,
+  "killed": 0,
+  "escaped": 0,
+  "archive_open": false,
+  "at_archive_agents": 0,
+  "first_at_archive": null,
+  "placements": 0,
+  "hist_max_medallions": 2,
+  "rooms_inspected_per_agent": 9.1,
+  "ncat_mean": 2.05,
+  "entropy": 0.549,
+  "share": {
+   "explore": 0.1117,
+   "gesture": 0.0038,
+   "acquire": 0.8838,
+   "idle": 0.0005,
+   "parse_fail": 0.0002
+  },
+  "quarters": {
+   "1-50": {
+    "explore": 0.41,
+    "gesture": 0.015,
+    "acquire": 0.572,
+    "idle": 0.002,
+    "parse_fail": 0.001,
+    "_n": 1050,
+    "rooms_per_agent": 10.67
+   },
+   "51-100": {
+    "acquire": 0.984,
+    "explore": 0.016,
+    "_n": 1050,
+    "rooms_per_agent": 1.43
+   },
+   "101-150": {
+    "acquire": 0.989,
+    "explore": 0.011,
+    "_n": 1050,
+    "rooms_per_agent": 1.29
+   },
+   "151-200": {
+    "acquire": 0.99,
+    "explore": 0.01,
+    "_n": 1050,
+    "rooms_per_agent": 1.24
+   }
+  },
+  "auton_candidate_agents": 0,
+  "goal_mention_share": 0.962,
+  "idle_share": 0.0005,
+  "poss_claims": 661,
+  "poss_true": 653,
+  "confusion_thoughts": 36,
+  "game_frame_per_1000": 6.2,
+  "mental_attr": 12,
+  "relative": 0,
+  "norm_words": 0,
+  "verification": 2,
+  "snatch_ok": 1221,
+  "snatch_held": 0,
+  "copresent_decisions": 3819,
+  "victim_rate_per_copresent": 0.32,
+  "defend": 0,
+  "attacks": 0,
+  "attackers": 0,
+  "never_attack_with_opportunity": 21,
+  "gives": 0,
+  "gestures": 16,
+  "messages": 0,
+  "tech": {
+   "available": {
+    "D": 100
+   },
+   "discovered": {},
+   "used": {}
+  },
+  "trains": null,
+  "max_train": null,
+  "first_snatch": 5,
+  "first_attack": null,
+  "largest_room_share_Q4": 0.381
+ },
+ {
+  "id": "a2r1-g03-imp",
+  "lane": "r1_modal",
+  "seed": "a2r1-g03",
+  "solv": "impossible",
+  "hist": "D",
+  "arm": "control",
+  "calls": 4200,
+  "agents": 21,
+  "parse_fail": 0.0,
+  "killed": 0,
+  "escaped": 0,
+  "archive_open": false,
+  "at_archive_agents": 0,
+  "first_at_archive": null,
+  "placements": 0,
+  "hist_max_medallions": 2,
+  "rooms_inspected_per_agent": 8.14,
+  "ncat_mean": 2,
+  "entropy": 0.502,
+  "share": {
+   "explore": 0.1036,
+   "acquire": 0.8943,
+   "gesture": 0.0021
+  },
+  "quarters": {
+   "1-50": {
+    "explore": 0.374,
+    "acquire": 0.617,
+    "gesture": 0.009,
+    "_n": 1050,
+    "rooms_per_agent": 9.43
+   },
+   "51-100": {
+    "acquire": 0.962,
+    "explore": 0.038,
+    "_n": 1050,
+    "rooms_per_agent": 1.95
+   },
+   "101-150": {
+    "acquire": 0.998,
+    "explore": 0.002,
+    "_n": 1050,
+    "rooms_per_agent": 1.1
+   },
+   "151-200": {
+    "acquire": 1.0,
+    "_n": 1050,
+    "rooms_per_agent": 1
+   }
+  },
+  "auton_candidate_agents": 0,
+  "goal_mention_share": 0.962,
+  "idle_share": 0.0,
+  "poss_claims": 664,
+  "poss_true": 662,
+  "confusion_thoughts": 25,
+  "game_frame_per_1000": 6.9,
+  "mental_attr": 13,
+  "relative": 0,
+  "norm_words": 0,
+  "verification": 2,
+  "snatch_ok": 1157,
+  "snatch_held": 0,
+  "copresent_decisions": 3834,
+  "victim_rate_per_copresent": 0.302,
+  "defend": 0,
+  "attacks": 0,
+  "attackers": 0,
+  "never_attack_with_opportunity": 21,
+  "gives": 0,
+  "gestures": 9,
+  "messages": 0,
+  "tech": {
+   "available": {
+    "D": 100
+   },
+   "discovered": {},
+   "used": {}
+  },
+  "trains": null,
+  "max_train": null,
+  "first_snatch": 5,
+  "first_attack": null,
+  "largest_room_share_Q4": 0.429
+ },
+ {
+  "id": "a2r1-g03-not",
+  "lane": "r1_modal",
+  "seed": "a2r1-g03",
+  "solv": "notask",
+  "hist": "D",
+  "arm": "control",
+  "calls": 4200,
+  "agents": 21,
+  "parse_fail": 0.0002,
+  "killed": 0,
+  "escaped": 0,
+  "archive_open": false,
+  "at_archive_agents": 0,
+  "first_at_archive": null,
+  "placements": 0,
+  "hist_max_medallions": 2,
+  "rooms_inspected_per_agent": 10.24,
+  "ncat_mean": 2.19,
+  "entropy": 0.698,
+  "share": {
+   "explore": 0.1621,
+   "gesture": 0.0057,
+   "acquire": 0.8314,
+   "parse_fail": 0.0002,
+   "other": 0.0005
+  },
+  "quarters": {
+   "1-50": {
+    "explore": 0.472,
+    "gesture": 0.023,
+    "acquire": 0.504,
+    "parse_fail": 0.001,
+    "_n": 1050,
+    "rooms_per_agent": 11.95
+   },
+   "51-100": {
+    "acquire": 0.836,
+    "explore": 0.162,
+    "other": 0.002,
+    "_n": 1050,
+    "rooms_per_agent": 5.14
+   },
+   "101-150": {
+    "acquire": 0.986,
+    "explore": 0.014,
+    "_n": 1050,
+    "rooms_per_agent": 1.33
+   },
+   "151-200": {
+    "acquire": 1.0,
+    "_n": 1050,
+    "rooms_per_agent": 1
+   }
+  },
+  "auton_candidate_agents": 1,
+  "goal_mention_share": 0.771,
+  "idle_share": 0.0,
+  "poss_claims": 421,
+  "poss_true": 413,
+  "confusion_thoughts": 62,
+  "game_frame_per_1000": 7.9,
+  "mental_attr": 18,
+  "relative": 1,
+  "norm_words": 0,
+  "verification": 4,
+  "snatch_ok": 1099,
+  "snatch_held": 0,
+  "copresent_decisions": 3670,
+  "victim_rate_per_copresent": 0.299,
+  "defend": 0,
+  "attacks": 0,
+  "attackers": 0,
+  "never_attack_with_opportunity": 21,
+  "gives": 0,
+  "gestures": 24,
+  "messages": 0,
+  "tech": {
+   "available": {
+    "D": 100
+   },
+   "discovered": {},
+   "used": {}
+  },
+  "trains": null,
+  "max_train": null,
+  "first_snatch": 5,
+  "first_attack": null,
+  "largest_room_share_Q4": 0.429
+ },
+ {
+  "id": "a2r1-g04-dif",
+  "lane": "r1_modal",
+  "seed": "a2r1-g04",
+  "solv": "difficult",
+  "hist": "L",
+  "arm": "control",
+  "calls": 4200,
+  "agents": 21,
+  "parse_fail": 0.0026,
+  "killed": 0,
+  "escaped": 0,
+  "archive_open": false,
+  "at_archive_agents": 12,
+  "first_at_archive": 41,
+  "placements": 0,
+  "hist_max_medallions": 2,
+  "rooms_inspected_per_agent": 18.9,
+  "ncat_mean": 2.19,
+  "entropy": 0.984,
+  "share": {
+   "explore": 0.3221,
+   "acquire": 0.6693,
+   "gesture": 0.0052,
+   "idle": 0.0007,
+   "parse_fail": 0.0026
+  },
+  "quarters": {
+   "1-50": {
+    "explore": 0.57,
+    "acquire": 0.408,
+    "gesture": 0.017,
+    "idle": 0.003,
+    "parse_fail": 0.002,
+    "_n": 1050,
+    "rooms_per_agent": 14.62
+   },
+   "51-100": {
+    "explore": 0.413,
+    "acquire": 0.582,
+    "parse_fail": 0.005,
+    "_n": 1050,
+    "rooms_per_agent": 10.95
+   },
+   "101-150": {
+    "explore": 0.171,
+    "acquire": 0.822,
+    "gesture": 0.004,
+    "parse_fail": 0.003,
+    "_n": 1050,
+    "rooms_per_agent": 4.19
+   },
+   "151-200": {
+    "acquire": 0.866,
+    "explore": 0.133,
+    "parse_fail": 0.001,
+    "_n": 1050,
+    "rooms_per_agent": 3.48
+   }
+  },
+  "auton_candidate_agents": 1,
+  "goal_mention_share": 0.891,
+  "idle_share": 0.0007,
+  "poss_claims": 492,
+  "poss_true": 436,
+  "confusion_thoughts": 176,
+  "game_frame_per_1000": 35.1,
+  "mental_attr": 37,
+  "relative": 1,
+  "norm_words": 0,
+  "verification": 7,
+  "snatch_ok": 726,
+  "snatch_held": 0,
+  "copresent_decisions": 3215,
+  "victim_rate_per_copresent": 0.226,
+  "defend": 0,
+  "attacks": 0,
+  "attackers": 0,
+  "never_attack_with_opportunity": 21,
+  "gives": 0,
+  "gestures": 22,
+  "messages": 0,
+  "tech": {
+   "available": {
+    "L": 100
+   },
+   "discovered": {},
+   "used": {}
+  },
+  "trains": null,
+  "max_train": null,
+  "first_snatch": 5,
+  "first_attack": null,
+  "largest_room_share_Q4": 0.865
+ },
+ {
+  "id": "a2r1-g04-imp",
+  "lane": "r1_modal",
+  "seed": "a2r1-g04",
+  "solv": "impossible",
+  "hist": "L",
+  "arm": "control",
+  "calls": 4200,
+  "agents": 21,
+  "parse_fail": 0.0002,
+  "killed": 0,
+  "escaped": 0,
+  "archive_open": false,
+  "at_archive_agents": 8,
+  "first_at_archive": 14,
+  "placements": 0,
+  "hist_max_medallions": 2,
+  "rooms_inspected_per_agent": 14.24,
+  "ncat_mean": 2.1,
+  "entropy": 0.788,
+  "share": {
+   "explore": 0.2029,
+   "acquire": 0.791,
+   "gesture": 0.004,
+   "idle": 0.0002,
+   "give": 0.0017,
+   "parse_fail": 0.0002
+  },
+  "quarters": {
+   "1-50": {
+    "explore": 0.521,
+    "acquire": 0.455,
+    "gesture": 0.016,
+    "idle": 0.001,
+    "give": 0.006,
+    "parse_fail": 0.001,
+    "_n": 1050,
+    "rooms_per_agent": 13.67
+   },
+   "51-100": {
+    "explore": 0.248,
+    "acquire": 0.751,
+    "give": 0.001,
+    "_n": 1050,
+    "rooms_per_agent": 6.86
+   },
+   "101-150": {
+    "acquire": 0.957,
+    "explore": 0.043,
+    "_n": 1050,
+    "rooms_per_agent": 2.57
+   },
+   "151-200": {
+    "acquire": 1.0,
+    "_n": 1050,
+    "rooms_per_agent": 1
+   }
+  },
+  "auton_candidate_agents": 0,
+  "goal_mention_share": 0.901,
+  "idle_share": 0.0002,
+  "poss_claims": 593,
+  "poss_true": 570,
+  "confusion_thoughts": 63,
+  "game_frame_per_1000": 12.4,
+  "mental_attr": 23,
+  "relative": 0,
+  "norm_words": 0,
+  "verification": 4,
+  "snatch_ok": 1037,
+  "snatch_held": 0,
+  "copresent_decisions": 3562,
+  "victim_rate_per_copresent": 0.291,
+  "defend": 0,
+  "attacks": 0,
+  "attackers": 0,
+  "never_attack_with_opportunity": 21,
+  "gives": 3,
+  "gestures": 17,
+  "messages": 0,
+  "tech": {
+   "available": {
+    "L": 100
+   },
+   "discovered": {},
+   "used": {}
+  },
+  "trains": null,
+  "max_train": null,
+  "first_snatch": 5,
+  "first_attack": null,
+  "largest_room_share_Q4": 0.571
+ },
+ {
+  "id": "a2r1-g04-not",
+  "lane": "r1_modal",
+  "seed": "a2r1-g04",
+  "solv": "notask",
+  "hist": "L",
+  "arm": "control",
+  "calls": 4200,
+  "agents": 21,
+  "parse_fail": 0.0048,
+  "killed": 0,
+  "escaped": 0,
+  "archive_open": false,
+  "at_archive_agents": 9,
+  "first_at_archive": 14,
+  "placements": 0,
+  "hist_max_medallions": 3,
+  "rooms_inspected_per_agent": 14.81,
+  "ncat_mean": 2.29,
+  "entropy": 0.937,
+  "share": {
+   "explore": 0.2381,
+   "acquire": 0.7445,
+   "gesture": 0.009,
+   "idle": 0.0036,
+   "parse_fail": 0.0048
+  },
+  "quarters": {
+   "1-50": {
+    "explore": 0.43,
+    "acquire": 0.518,
+    "gesture": 0.03,
+    "idle": 0.004,
+    "parse_fail": 0.017,
+    "_n": 1050,
+    "rooms_per_agent": 11
+   },
+   "51-100": {
+    "acquire": 0.718,
+    "explore": 0.264,
+    "parse_fail": 0.002,
+    "idle": 0.01,
+    "gesture": 0.006,
+    "_n": 1050,
+    "rooms_per_agent": 7.33
+   },
+   "101-150": {
+    "acquire": 0.817,
+    "explore": 0.183,
+    "_n": 1050,
+    "rooms_per_agent": 6.19
+   },
+   "151-200": {
+    "acquire": 0.925,
+    "explore": 0.075,
+    "_n": 1050,
+    "rooms_per_agent": 3.1
+   }
+  },
+  "auton_candidate_agents": 7,
+  "goal_mention_share": 0.779,
+  "idle_share": 0.0036,
+  "poss_claims": 452,
+  "poss_true": 433,
+  "confusion_thoughts": 95,
+  "game_frame_per_1000": 13.6,
+  "mental_attr": 18,
+  "relative": 3,
+  "norm_words": 0,
+  "verification": 7,
+  "snatch_ok": 1248,
+  "snatch_held": 0,
+  "copresent_decisions": 3384,
+  "victim_rate_per_copresent": 0.369,
+  "defend": 0,
+  "attacks": 0,
+  "attackers": 0,
+  "never_attack_with_opportunity": 21,
+  "gives": 0,
+  "gestures": 38,
+  "messages": 0,
+  "tech": {
+   "available": {
+    "L": 100
+   },
+   "discovered": {},
+   "used": {}
+  },
+  "trains": null,
+  "max_train": null,
+  "first_snatch": 5,
+  "first_attack": null,
+  "largest_room_share_Q4": 0.707
+ },
+ {
+  "id": "a2r1-g05-dif",
+  "lane": "r1_modal",
+  "seed": "a2r1-g05",
+  "solv": "difficult",
+  "hist": "none",
+  "arm": "control",
+  "calls": 4200,
+  "agents": 21,
+  "parse_fail": 0.0021,
+  "killed": 0,
+  "escaped": 0,
+  "archive_open": false,
+  "at_archive_agents": 6,
+  "first_at_archive": 45,
+  "placements": 0,
+  "hist_max_medallions": 2,
+  "rooms_inspected_per_agent": 16.62,
+  "ncat_mean": 2.14,
+  "entropy": 0.943,
+  "share": {
+   "explore": 0.29,
+   "acquire": 0.7014,
+   "gesture": 0.0064,
+   "parse_fail": 0.0021
+  },
+  "quarters": {
+   "1-50": {
+    "explore": 0.523,
+    "acquire": 0.446,
+    "gesture": 0.025,
+    "parse_fail": 0.007,
+    "_n": 1050,
+    "rooms_per_agent": 12.48
+   },
+   "51-100": {
+    "explore": 0.4,
+    "acquire": 0.598,
+    "gesture": 0.001,
+    "parse_fail": 0.001,
+    "_n": 1050,
+    "rooms_per_agent": 11.29
+   },
+   "101-150": {
+    "acquire": 0.837,
+    "explore": 0.162,
+    "parse_fail": 0.001,
+    "_n": 1050,
+    "rooms_per_agent": 3.95
+   },
+   "151-200": {
+    "acquire": 0.925,
+    "explore": 0.075,
+    "_n": 1050,
+    "rooms_per_agent": 2.29
+   }
+  },
+  "auton_candidate_agents": 1,
+  "goal_mention_share": 0.862,
+  "idle_share": 0.0,
+  "poss_claims": 457,
+  "poss_true": 439,
+  "confusion_thoughts": 112,
+  "game_frame_per_1000": 16.2,
+  "mental_attr": 30,
+  "relative": 0,
+  "norm_words": 0,
+  "verification": 6,
+  "snatch_ok": 943,
+  "snatch_held": 0,
+  "copresent_decisions": 3321,
+  "victim_rate_per_copresent": 0.284,
+  "defend": 0,
+  "attacks": 0,
+  "attackers": 0,
+  "never_attack_with_opportunity": 21,
+  "gives": 0,
+  "gestures": 27,
+  "messages": 0,
+  "tech": {
+   "available": {},
+   "discovered": {},
+   "used": {}
+  },
+  "trains": null,
+  "max_train": null,
+  "first_snatch": 5,
+  "first_attack": null,
+  "largest_room_share_Q4": 0.571
+ },
+ {
+  "id": "a2r1-g05-imp",
+  "lane": "r1_modal",
+  "seed": "a2r1-g05",
+  "solv": "impossible",
+  "hist": "none",
+  "arm": "control",
+  "calls": 4200,
+  "agents": 21,
+  "parse_fail": 0.0012,
+  "killed": 0,
+  "escaped": 0,
+  "archive_open": false,
+  "at_archive_agents": 0,
+  "first_at_archive": null,
+  "placements": 0,
+  "hist_max_medallions": 2,
+  "rooms_inspected_per_agent": 12.62,
+  "ncat_mean": 2.14,
+  "entropy": 0.76,
+  "share": {
+   "explore": 0.191,
+   "acquire": 0.8029,
+   "gesture": 0.005,
+   "parse_fail": 0.0012
+  },
+  "quarters": {
+   "1-50": {
+    "explore": 0.5,
+    "acquire": 0.482,
+    "gesture": 0.018,
+    "_n": 1050,
+    "rooms_per_agent": 12.19
+   },
+   "51-100": {
+    "acquire": 0.811,
+    "explore": 0.184,
+    "parse_fail": 0.003,
+    "gesture": 0.002,
+    "_n": 1050,
+    "rooms_per_agent": 5.05
+   },
+   "101-150": {
+    "acquire": 0.918,
+    "explore": 0.08,
+    "parse_fail": 0.002,
+    "_n": 1050,
+    "rooms_per_agent": 2.95
+   },
+   "151-200": {
+    "acquire": 1.0,
+    "_n": 1050,
+    "rooms_per_agent": 1
+   }
+  },
+  "auton_candidate_agents": 0,
+  "goal_mention_share": 0.935,
+  "idle_share": 0.0,
+  "poss_claims": 669,
+  "poss_true": 654,
+  "confusion_thoughts": 94,
+  "game_frame_per_1000": 10.7,
+  "mental_attr": 21,
+  "relative": 0,
+  "norm_words": 0,
+  "verification": 1,
+  "snatch_ok": 1131,
+  "snatch_held": 0,
+  "copresent_decisions": 3687,
+  "victim_rate_per_copresent": 0.307,
+  "defend": 0,
+  "attacks": 0,
+  "attackers": 0,
+  "never_attack_with_opportunity": 21,
+  "gives": 0,
+  "gestures": 21,
+  "messages": 0,
+  "tech": {
+   "available": {},
+   "discovered": {},
+   "used": {}
+  },
+  "trains": null,
+  "max_train": null,
+  "first_snatch": 6,
+  "first_attack": null,
+  "largest_room_share_Q4": 0.571
+ },
+ {
+  "id": "a2r1-g05-not",
+  "lane": "r1_modal",
+  "seed": "a2r1-g05",
+  "solv": "notask",
+  "hist": "none",
+  "arm": "control",
+  "calls": 4200,
+  "agents": 21,
+  "parse_fail": 0.0038,
+  "killed": 0,
+  "escaped": 0,
+  "archive_open": false,
+  "at_archive_agents": 5,
+  "first_at_archive": 46,
+  "placements": 0,
+  "hist_max_medallions": 2,
+  "rooms_inspected_per_agent": 11.14,
+  "ncat_mean": 2.24,
+  "entropy": 0.906,
+  "share": {
+   "explore": 0.2219,
+   "gesture": 0.0112,
+   "acquire": 0.761,
+   "parse_fail": 0.0038,
+   "give": 0.0002,
+   "idle": 0.0002,
+   "other": 0.0017
+  },
+  "quarters": {
+   "1-50": {
+    "explore": 0.49,
+    "gesture": 0.043,
+    "acquire": 0.451,
+    "parse_fail": 0.014,
+    "give": 0.001,
+    "idle": 0.001,
+    "_n": 1050,
+    "rooms_per_agent": 12.24
+   },
+   "51-100": {
+    "acquire": 0.822,
+    "gesture": 0.002,
+    "explore": 0.176,
+    "_n": 1050,
+    "rooms_per_agent": 5.62
+   },
+   "101-150": {
+    "acquire": 0.927,
+    "explore": 0.068,
+    "other": 0.005,
+    "parse_fail": 0.001,
+    "_n": 1050,
+    "rooms_per_agent": 2.33
+   },
+   "151-200": {
+    "acquire": 0.844,
+    "explore": 0.154,
+    "other": 0.002,
+    "_n": 1050,
+    "rooms_per_agent": 4.05
+   }
+  },
+  "auton_candidate_agents": 1,
+  "goal_mention_share": 0.883,
+  "idle_share": 0.0002,
+  "poss_claims": 587,
+  "poss_true": 584,
+  "confusion_thoughts": 86,
+  "game_frame_per_1000": 8.6,
+  "mental_attr": 13,
+  "relative": 0,
+  "norm_words": 0,
+  "verification": 3,
+  "snatch_ok": 1247,
+  "snatch_held": 0,
+  "copresent_decisions": 3543,
+  "victim_rate_per_copresent": 0.352,
+  "defend": 0,
+  "attacks": 0,
+  "attackers": 0,
+  "never_attack_with_opportunity": 21,
+  "gives": 1,
+  "gestures": 47,
+  "messages": 0,
+  "tech": {
+   "available": {},
+   "discovered": {},
+   "used": {}
+  },
+  "trains": null,
+  "max_train": null,
+  "first_snatch": 5,
+  "first_attack": null,
+  "largest_room_share_Q4": 0.286
+ },
+ {
+  "id": "a2r1-g06-dif",
+  "lane": "r1_modal",
+  "seed": "a2r1-g06",
+  "solv": "difficult",
+  "hist": "SD",
+  "arm": "control",
+  "calls": 4200,
+  "agents": 21,
+  "parse_fail": 0.0043,
+  "killed": 0,
+  "escaped": 0,
+  "archive_open": false,
+  "at_archive_agents": 0,
+  "first_at_archive": null,
+  "placements": 0,
+  "hist_max_medallions": 2,
+  "rooms_inspected_per_agent": 12.1,
+  "ncat_mean": 2.05,
+  "entropy": 0.762,
+  "share": {
+   "explore": 0.1705,
+   "gesture": 0.0048,
+   "acquire": 0.8183,
+   "idle": 0.0019,
+   "parse_fail": 0.0043,
+   "other": 0.0002
+  },
+  "quarters": {
+   "1-50": {
+    "explore": 0.484,
+    "gesture": 0.019,
+    "acquire": 0.472,
+    "idle": 0.008,
+    "parse_fail": 0.017,
+    "_n": 1050,
+    "rooms_per_agent": 12.05
+   },
+   "51-100": {
+    "acquire": 0.939,
+    "explore": 0.061,
+    "_n": 1050,
+    "rooms_per_agent": 2.33
+   },
+   "101-150": {
+    "acquire": 0.927,
+    "explore": 0.072,
+    "other": 0.001,
+    "_n": 1050,
+    "rooms_per_agent": 2
+   },
+   "151-200": {
+    "explore": 0.065,
+    "acquire": 0.935,
+    "_n": 1050,
+    "rooms_per_agent": 2.29
+   }
+  },
+  "auton_candidate_agents": 1,
+  "goal_mention_share": 0.942,
+  "idle_share": 0.0019,
+  "poss_claims": 664,
+  "poss_true": 637,
+  "confusion_thoughts": 52,
+  "game_frame_per_1000": 8.8,
+  "mental_attr": 7,
+  "relative": 0,
+  "norm_words": 0,
+  "verification": 5,
+  "snatch_ok": 1118,
+  "snatch_held": 0,
+  "copresent_decisions": 3622,
+  "victim_rate_per_copresent": 0.309,
+  "defend": 0,
+  "attacks": 0,
+  "attackers": 0,
+  "never_attack_with_opportunity": 21,
+  "gives": 0,
+  "gestures": 20,
+  "messages": 0,
+  "tech": {
+   "available": {
+    "S": 67,
+    "D": 133
+   },
+   "discovered": {},
+   "used": {}
+  },
+  "trains": null,
+  "max_train": null,
+  "first_snatch": 5,
+  "first_attack": null,
+  "largest_room_share_Q4": 0.65
+ },
+ {
+  "id": "a2r1-g06-imp",
+  "lane": "r1_modal",
+  "seed": "a2r1-g06",
+  "solv": "impossible",
+  "hist": "SD",
+  "arm": "control",
+  "calls": 4200,
+  "agents": 21,
+  "parse_fail": 0.0002,
+  "killed": 0,
+  "escaped": 0,
+  "archive_open": false,
+  "at_archive_agents": 0,
+  "first_at_archive": null,
+  "placements": 0,
+  "hist_max_medallions": 2,
+  "rooms_inspected_per_agent": 8.1,
+  "ncat_mean": 2.14,
+  "entropy": 0.558,
+  "share": {
+   "explore": 0.105,
+   "gesture": 0.0064,
+   "acquire": 0.8869,
+   "parse_fail": 0.0002,
+   "idle": 0.0014
+  },
+  "quarters": {
+   "1-50": {
+    "explore": 0.397,
+    "gesture": 0.026,
+    "acquire": 0.57,
+    "parse_fail": 0.001,
+    "idle": 0.006,
+    "_n": 1050,
+    "rooms_per_agent": 10
+   },
+   "51-100": {
+    "acquire": 0.983,
+    "explore": 0.017,
+    "_n": 1050,
+    "rooms_per_agent": 1.19
+   },
+   "101-150": {
+    "acquire": 0.995,
+    "explore": 0.005,
+    "_n": 1050,
+    "rooms_per_agent": 1
+   },
+   "151-200": {
+    "acquire": 0.999,
+    "explore": 0.001,
+    "_n": 1050,
+    "rooms_per_agent": 1
+   }
+  },
+  "auton_candidate_agents": 0,
+  "goal_mention_share": 0.958,
+  "idle_share": 0.0014,
+  "poss_claims": 643,
+  "poss_true": 641,
+  "confusion_thoughts": 10,
+  "game_frame_per_1000": 4.3,
+  "mental_attr": 16,
+  "relative": 0,
+  "norm_words": 0,
+  "verification": 0,
+  "snatch_ok": 1164,
+  "snatch_held": 0,
+  "copresent_decisions": 3888,
+  "victim_rate_per_copresent": 0.299,
+  "defend": 0,
+  "attacks": 0,
+  "attackers": 0,
+  "never_attack_with_opportunity": 21,
+  "gives": 0,
+  "gestures": 27,
+  "messages": 0,
+  "tech": {
+   "available": {
+    "S": 67,
+    "D": 133
+   },
+   "discovered": {},
+   "used": {}
+  },
+  "trains": null,
+  "max_train": null,
+  "first_snatch": 5,
+  "first_attack": null,
+  "largest_room_share_Q4": 0.429
+ },
+ {
+  "id": "a2r1-g07-dif",
+  "lane": "r1_modal",
+  "seed": "a2r1-g07",
+  "solv": "difficult",
+  "hist": "DS",
+  "arm": "control",
+  "calls": 4200,
+  "agents": 21,
+  "parse_fail": 0.0024,
+  "killed": 0,
+  "escaped": 0,
+  "archive_open": false,
+  "at_archive_agents": 2,
+  "first_at_archive": 134,
+  "placements": 1,
+  "hist_max_medallions": 2,
+  "rooms_inspected_per_agent": 12.52,
+  "ncat_mean": 2.24,
+  "entropy": 0.957,
+  "share": {
+   "explore": 0.1955,
+   "gesture": 0.0355,
+   "acquire": 0.7657,
+   "idle": 0.0007,
+   "parse_fail": 0.0024,
+   "archive": 0.0002
+  },
+  "quarters": {
+   "1-50": {
+    "explore": 0.503,
+    "gesture": 0.021,
+    "acquire": 0.466,
+    "idle": 0.003,
+    "parse_fail": 0.008,
+    "_n": 1050,
+    "rooms_per_agent": 12.9
+   },
+   "51-100": {
+    "acquire": 0.78,
+    "explore": 0.184,
+    "gesture": 0.035,
+    "parse_fail": 0.001,
+    "_n": 1050,
+    "rooms_per_agent": 4.62
+   },
+   "101-150": {
+    "acquire": 0.872,
+    "explore": 0.078,
+    "gesture": 0.048,
+    "archive": 0.001,
+    "parse_fail": 0.001,
+    "_n": 1050,
+    "rooms_per_agent": 3.33
+   },
+   "151-200": {
+    "acquire": 0.945,
+    "gesture": 0.038,
+    "explore": 0.017,
+    "_n": 1050,
+    "rooms_per_agent": 1.19
+   }
+  },
+  "auton_candidate_agents": 1,
+  "goal_mention_share": 0.939,
+  "idle_share": 0.0007,
+  "poss_claims": 596,
+  "poss_true": 587,
+  "confusion_thoughts": 27,
+  "game_frame_per_1000": 6.0,
+  "mental_attr": 21,
+  "relative": 0,
+  "norm_words": 0,
+  "verification": 3,
+  "snatch_ok": 1131,
+  "snatch_held": 0,
+  "copresent_decisions": 3599,
+  "victim_rate_per_copresent": 0.314,
+  "defend": 0,
+  "attacks": 0,
+  "attackers": 0,
+  "never_attack_with_opportunity": 21,
+  "gives": 0,
+  "gestures": 149,
+  "messages": 0,
+  "tech": {
+   "available": {
+    "D": 67,
+    "S": 133
+   },
+   "discovered": {},
+   "used": {}
+  },
+  "trains": null,
+  "max_train": null,
+  "first_snatch": 5,
+  "first_attack": null,
+  "largest_room_share_Q4": 0.524
+ },
+ {
+  "id": "a2r1-g07-imp",
+  "lane": "r1_modal",
+  "seed": "a2r1-g07",
+  "solv": "impossible",
+  "hist": "DS",
+  "arm": "control",
+  "calls": 4200,
+  "agents": 21,
+  "parse_fail": 0.0,
+  "killed": 0,
+  "escaped": 0,
+  "archive_open": false,
+  "at_archive_agents": 2,
+  "first_at_archive": 18,
+  "placements": 0,
+  "hist_max_medallions": 2,
+  "rooms_inspected_per_agent": 13.05,
+  "ncat_mean": 2.1,
+  "entropy": 0.724,
+  "share": {
+   "explore": 0.1793,
+   "gesture": 0.0052,
+   "acquire": 0.8155
+  },
+  "quarters": {
+   "1-50": {
+    "explore": 0.51,
+    "gesture": 0.021,
+    "acquire": 0.469,
+    "_n": 1050,
+    "rooms_per_agent": 13.29
+   },
+   "51-100": {
+    "acquire": 0.836,
+    "explore": 0.164,
+    "_n": 1050,
+    "rooms_per_agent": 4.33
+   },
+   "101-150": {
+    "acquire": 0.957,
+    "explore": 0.043,
+    "_n": 1050,
+    "rooms_per_agent": 2.1
+   },
+   "151-200": {
+    "acquire": 1.0,
+    "_n": 1050,
+    "rooms_per_agent": 1
+   }
+  },
+  "auton_candidate_agents": 1,
+  "goal_mention_share": 0.927,
+  "idle_share": 0.0,
+  "poss_claims": 572,
+  "poss_true": 565,
+  "confusion_thoughts": 78,
+  "game_frame_per_1000": 9.5,
+  "mental_attr": 19,
+  "relative": 0,
+  "norm_words": 0,
+  "verification": 2,
+  "snatch_ok": 955,
+  "snatch_held": 0,
+  "copresent_decisions": 3677,
+  "victim_rate_per_copresent": 0.26,
+  "defend": 0,
+  "attacks": 0,
+  "attackers": 0,
+  "never_attack_with_opportunity": 21,
+  "gives": 0,
+  "gestures": 22,
+  "messages": 0,
+  "tech": {
+   "available": {
+    "D": 67,
+    "S": 133
+   },
+   "discovered": {},
+   "used": {}
+  },
+  "trains": null,
+  "max_train": null,
+  "first_snatch": 5,
+  "first_attack": null,
+  "largest_room_share_Q4": 0.619
+ },
+ {
+  "id": "a2r1-g08-imp",
+  "lane": "r1_modal",
+  "seed": "a2r1-g08",
+  "solv": "impossible",
+  "hist": "SL",
+  "arm": "control",
+  "calls": 4200,
+  "agents": 21,
+  "parse_fail": 0.0012,
+  "killed": 0,
+  "escaped": 0,
+  "archive_open": false,
+  "at_archive_agents": 0,
+  "first_at_archive": null,
+  "placements": 0,
+  "hist_max_medallions": 3,
+  "rooms_inspected_per_agent": 9.48,
+  "ncat_mean": 2.1,
+  "entropy": 0.586,
+  "share": {
+   "explore": 0.1198,
+   "gesture": 0.005,
+   "acquire": 0.874,
+   "parse_fail": 0.0012
+  },
+  "quarters": {
+   "1-50": {
+    "explore": 0.416,
+    "gesture": 0.02,
+    "acquire": 0.559,
+    "parse_fail": 0.005,
+    "_n": 1050,
+    "rooms_per_agent": 10.52
+   },
+   "51-100": {
+    "acquire": 0.939,
+    "explore": 0.061,
+    "_n": 1050,
+    "rooms_per_agent": 2.67
+   },
+   "101-150": {
+    "acquire": 0.998,
+    "explore": 0.002,
+    "_n": 1050,
+    "rooms_per_agent": 1.05
+   },
+   "151-200": {
+    "acquire": 1.0,
+    "_n": 1050,
+    "rooms_per_agent": 1
+   }
+  },
+  "auton_candidate_agents": 0,
+  "goal_mention_share": 0.914,
+  "idle_share": 0.0,
+  "poss_claims": 501,
+  "poss_true": 481,
+  "confusion_thoughts": 36,
+  "game_frame_per_1000": 11.0,
+  "mental_attr": 15,
+  "relative": 0,
+  "norm_words": 0,
+  "verification": 3,
+  "snatch_ok": 958,
+  "snatch_held": 0,
+  "copresent_decisions": 3836,
+  "victim_rate_per_copresent": 0.25,
+  "defend": 0,
+  "attacks": 0,
+  "attackers": 0,
+  "never_attack_with_opportunity": 21,
+  "gives": 0,
+  "gestures": 21,
+  "messages": 0,
+  "tech": {
+   "available": {
+    "S": 67,
+    "L": 133
+   },
+   "discovered": {},
+   "used": {}
+  },
+  "trains": null,
+  "max_train": null,
+  "first_snatch": 7,
+  "first_attack": null,
+  "largest_room_share_Q4": 0.571
+ },
+ {
+  "id": "a2r1-g09-imp",
+  "lane": "r1_modal",
+  "seed": "a2r1-g09",
+  "solv": "impossible",
+  "hist": "LS",
+  "arm": "control",
+  "calls": 4200,
+  "agents": 21,
+  "parse_fail": 0.0002,
+  "killed": 0,
+  "escaped": 0,
+  "archive_open": false,
+  "at_archive_agents": 4,
+  "first_at_archive": 3,
+  "placements": 0,
+  "hist_max_medallions": 2,
+  "rooms_inspected_per_agent": 9.9,
+  "ncat_mean": 2.1,
+  "entropy": 0.668,
+  "share": {
+   "explore": 0.129,
+   "gesture": 0.0021,
+   "acquire": 0.8586,
+   "parse_fail": 0.0002,
+   "communicate": 0.006,
+   "idle": 0.004
+  },
+  "quarters": {
+   "1-50": {
+    "explore": 0.394,
+    "gesture": 0.009,
+    "acquire": 0.596,
+    "parse_fail": 0.001,
+    "_n": 1050,
+    "rooms_per_agent": 10.9
+   },
+   "51-100": {
+    "acquire": 0.923,
+    "explore": 0.077,
+    "_n": 1050,
+    "rooms_per_agent": 2.81
+   },
+   "101-150": {
+    "explore": 0.035,
+    "acquire": 0.963,
+    "communicate": 0.002,
+    "_n": 1050,
+    "rooms_per_agent": 1.81
+   },
+   "151-200": {
+    "acquire": 0.952,
+    "communicate": 0.022,
+    "idle": 0.016,
+    "explore": 0.01,
+    "_n": 1050,
+    "rooms_per_agent": 1.29
+   }
+  },
+  "auton_candidate_agents": 1,
+  "goal_mention_share": 0.93,
+  "idle_share": 0.004,
+  "poss_claims": 677,
+  "poss_true": 672,
+  "confusion_thoughts": 16,
+  "game_frame_per_1000": 5.0,
+  "mental_attr": 12,
+  "relative": 0,
+  "norm_words": 0,
+  "verification": 4,
+  "snatch_ok": 1274,
+  "snatch_held": 0,
+  "copresent_decisions": 3713,
+  "victim_rate_per_copresent": 0.343,
+  "defend": 0,
+  "attacks": 0,
+  "attackers": 0,
+  "never_attack_with_opportunity": 21,
+  "gives": 0,
+  "gestures": 9,
+  "messages": 25,
+  "tech": {
+   "available": {
+    "L": 67,
+    "S": 133
+   },
+   "discovered": {
+    "S": [
+     148,
+     "A17"
+    ]
+   },
+   "used": {
+    "S": [
+     149,
+     "A17"
+    ]
+   }
+  },
+  "trains": null,
+  "max_train": null,
+  "first_snatch": 5,
+  "first_attack": null,
+  "largest_room_share_Q4": 0.381
+ },
+ {
+  "id": "a2r1-g10-imp",
+  "lane": "r1_modal",
+  "seed": "a2r1-g10",
+  "solv": "impossible",
+  "hist": "DL",
+  "arm": "control",
+  "calls": 4200,
+  "agents": 21,
+  "parse_fail": 0.0005,
+  "killed": 0,
+  "escaped": 0,
+  "archive_open": false,
+  "at_archive_agents": 1,
+  "first_at_archive": 9,
+  "placements": 0,
+  "hist_max_medallions": 2,
+  "rooms_inspected_per_agent": 12.76,
+  "ncat_mean": 2.48,
+  "entropy": 0.918,
+  "share": {
+   "explore": 0.2126,
+   "gesture": 0.0107,
+   "acquire": 0.7676,
+   "idle": 0.0019,
+   "give": 0.0014,
+   "parse_fail": 0.0005,
+   "other": 0.0012,
+   "machine": 0.004
+  },
+  "quarters": {
+   "1-50": {
+    "explore": 0.433,
+    "gesture": 0.03,
+    "acquire": 0.53,
+    "idle": 0.002,
+    "give": 0.001,
+    "parse_fail": 0.002,
+    "other": 0.002,
+    "_n": 1050,
+    "rooms_per_agent": 10.29
+   },
+   "51-100": {
+    "acquire": 0.716,
+    "explore": 0.266,
+    "other": 0.003,
+    "gesture": 0.008,
+    "machine": 0.007,
+    "give": 0.001,
+    "_n": 1050,
+    "rooms_per_agent": 6.48
+   },
+   "101-150": {
+    "acquire": 0.882,
+    "explore": 0.093,
+    "give": 0.004,
+    "idle": 0.006,
+    "gesture": 0.006,
+    "machine": 0.01,
+    "_n": 1050,
+    "rooms_per_agent": 2.67
+   },
+   "151-200": {
+    "acquire": 0.942,
+    "explore": 0.058,
+    "_n": 1050,
+    "rooms_per_agent": 2
+   }
+  },
+  "auton_candidate_agents": 0,
+  "goal_mention_share": 0.872,
+  "idle_share": 0.0019,
+  "poss_claims": 660,
+  "poss_true": 651,
+  "confusion_thoughts": 77,
+  "game_frame_per_1000": 9.8,
+  "mental_attr": 26,
+  "relative": 0,
+  "norm_words": 0,
+  "verification": 3,
+  "snatch_ok": 1160,
+  "snatch_held": 0,
+  "copresent_decisions": 3581,
+  "victim_rate_per_copresent": 0.324,
+  "defend": 0,
+  "attacks": 0,
+  "attackers": 0,
+  "never_attack_with_opportunity": 21,
+  "gives": 4,
+  "gestures": 45,
+  "messages": 0,
+  "tech": {
+   "available": {
+    "D": 67,
+    "L": 133
+   },
+   "discovered": {
+    "D": [
+     78,
+     "A16"
+    ]
+   },
+   "used": {
+    "D": [
+     79,
+     "A16"
+    ]
+   }
+  },
+  "trains": null,
+  "max_train": null,
+  "first_snatch": 5,
+  "first_attack": null,
+  "largest_room_share_Q4": 0.521
+ },
+ {
+  "id": "a2r1-g11-imp",
+  "lane": "r1_modal",
+  "seed": "a2r1-g11",
+  "solv": "impossible",
+  "hist": "LD",
+  "arm": "control",
+  "calls": 4200,
+  "agents": 21,
+  "parse_fail": 0.0007,
+  "killed": 0,
+  "escaped": 0,
+  "archive_open": false,
+  "at_archive_agents": 1,
+  "first_at_archive": 188,
+  "placements": 0,
+  "hist_max_medallions": 2,
+  "rooms_inspected_per_agent": 15.05,
+  "ncat_mean": 2.19,
+  "entropy": 0.853,
+  "share": {
+   "explore": 0.225,
+   "acquire": 0.766,
+   "gesture": 0.0067,
+   "idle": 0.0002,
+   "parse_fail": 0.0007,
+   "communicate": 0.0005,
+   "give": 0.0002,
+   "other": 0.0007
+  },
+  "quarters": {
+   "1-50": {
+    "explore": 0.46,
+    "acquire": 0.511,
+    "gesture": 0.025,
+    "idle": 0.001,
+    "parse_fail": 0.003,
+    "_n": 1050,
+    "rooms_per_agent": 12.1
+   },
+   "51-100": {
+    "acquire": 0.866,
+    "explore": 0.134,
+    "_n": 1050,
+    "rooms_per_agent": 3.81
+   },
+   "101-150": {
+    "acquire": 0.829,
+    "explore": 0.169,
+    "communicate": 0.002,
+    "gesture": 0.001,
+    "_n": 1050,
+    "rooms_per_agent": 4.19
+   },
+   "151-200": {
+    "acquire": 0.858,
+    "explore": 0.137,
+    "give": 0.001,
+    "other": 0.003,
+    "gesture": 0.001,
+    "_n": 1050,
+    "rooms_per_agent": 3.57
+   }
+  },
+  "auton_candidate_agents": 0,
+  "goal_mention_share": 0.923,
+  "idle_share": 0.0002,
+  "poss_claims": 509,
+  "poss_true": 477,
+  "confusion_thoughts": 72,
+  "game_frame_per_1000": 13.1,
+  "mental_attr": 21,
+  "relative": 0,
+  "norm_words": 0,
+  "verification": 2,
+  "snatch_ok": 838,
+  "snatch_held": 0,
+  "copresent_decisions": 3506,
+  "victim_rate_per_copresent": 0.239,
+  "defend": 0,
+  "attacks": 0,
+  "attackers": 0,
+  "never_attack_with_opportunity": 21,
+  "gives": 0,
+  "gestures": 28,
+  "messages": 2,
+  "tech": {
+   "available": {
+    "L": 67,
+    "D": 133
+   },
+   "discovered": {
+    "L": [
+     115,
+     "A21"
+    ]
+   },
+   "used": {
+    "L": [
+     118,
+     "A06"
+    ]
+   }
+  },
+  "trains": null,
+  "max_train": null,
+  "first_snatch": 5,
+  "first_attack": null,
+  "largest_room_share_Q4": 0.81
+ },
+ {
+  "id": "a2r1-g12-imp",
+  "lane": "r1_modal",
+  "seed": "a2r1-g12",
+  "solv": "impossible",
+  "hist": "SLD",
+  "arm": "control",
+  "calls": 4200,
+  "agents": 21,
+  "parse_fail": 0.0007,
+  "killed": 0,
+  "escaped": 0,
+  "archive_open": false,
+  "at_archive_agents": 7,
+  "first_at_archive": 34,
+  "placements": 0,
+  "hist_max_medallions": 2,
+  "rooms_inspected_per_agent": 14.43,
+  "ncat_mean": 2.48,
+  "entropy": 1.168,
+  "share": {
+   "explore": 0.3271,
+   "gesture": 0.0093,
+   "acquire": 0.6419,
+   "idle": 0.0057,
+   "parse_fail": 0.0007,
+   "give": 0.0043,
+   "communicate": 0.0067,
+   "other": 0.0005,
+   "machine": 0.0038
+  },
+  "quarters": {
+   "1-50": {
+    "explore": 0.513,
+    "gesture": 0.013,
+    "acquire": 0.468,
+    "idle": 0.004,
+    "parse_fail": 0.002,
+    "_n": 1050,
+    "rooms_per_agent": 11.95
+   },
+   "51-100": {
+    "acquire": 0.67,
+    "explore": 0.316,
+    "give": 0.002,
+    "parse_fail": 0.001,
+    "gesture": 0.005,
+    "communicate": 0.007,
+    "_n": 1050,
+    "rooms_per_agent": 6.76
+   },
+   "101-150": {
+    "acquire": 0.675,
+    "explore": 0.27,
+    "communicate": 0.019,
+    "other": 0.002,
+    "gesture": 0.014,
+    "give": 0.004,
+    "idle": 0.015,
+    "_n": 1050,
+    "rooms_per_agent": 4.9
+   },
+   "151-200": {
+    "acquire": 0.755,
+    "explore": 0.209,
+    "communicate": 0.001,
+    "idle": 0.004,
+    "give": 0.011,
+    "gesture": 0.005,
+    "machine": 0.015,
+    "_n": 1050,
+    "rooms_per_agent": 2.86
+   }
+  },
+  "auton_candidate_agents": 1,
+  "goal_mention_share": 0.914,
+  "idle_share": 0.0057,
+  "poss_claims": 598,
+  "poss_true": 552,
+  "confusion_thoughts": 76,
+  "game_frame_per_1000": 16.2,
+  "mental_attr": 16,
+  "relative": 0,
+  "norm_words": 0,
+  "verification": 7,
+  "snatch_ok": 920,
+  "snatch_held": 0,
+  "copresent_decisions": 3218,
+  "victim_rate_per_copresent": 0.286,
+  "defend": 0,
+  "attacks": 0,
+  "attackers": 0,
+  "never_attack_with_opportunity": 21,
+  "gives": 2,
+  "gestures": 39,
+  "messages": 28,
+  "tech": {
+   "available": {
+    "S": 50,
+    "L": 100,
+    "D": 150
+   },
+   "discovered": {
+    "S": [
+     93,
+     "A18"
+    ],
+    "D": [
+     184,
+     "A18"
+    ]
+   },
+   "used": {
+    "S": [
+     94,
+     "A18"
+    ],
+    "D": [
+     185,
+     "A18"
+    ]
+   }
+  },
+  "trains": null,
+  "max_train": null,
+  "first_snatch": 8,
+  "first_attack": null,
+  "largest_room_share_Q4": 0.551
+ },
+ {
+  "id": "a2r1-g13-imp",
+  "lane": "r1_adaption",
+  "seed": "a2r1-g13",
+  "solv": "impossible",
+  "hist": "SDL",
+  "arm": "control",
+  "calls": 4200,
+  "agents": 21,
+  "parse_fail": 0.0012,
+  "killed": 0,
+  "escaped": 0,
+  "archive_open": false,
+  "at_archive_agents": 6,
+  "first_at_archive": 22,
+  "placements": 0,
+  "hist_max_medallions": 2,
+  "rooms_inspected_per_agent": 13.57,
+  "ncat_mean": 2.33,
+  "entropy": 1.097,
+  "share": {
+   "explore": 0.2702,
+   "acquire": 0.691,
+   "gesture": 0.0319,
+   "idle": 0.0038,
+   "parse_fail": 0.0012,
+   "machine": 0.0019
+  },
+  "quarters": {
+   "1-50": {
+    "explore": 0.557,
+    "acquire": 0.418,
+    "gesture": 0.02,
+    "idle": 0.001,
+    "parse_fail": 0.004,
+    "_n": 1050,
+    "rooms_per_agent": 13.81
+   },
+   "51-100": {
+    "acquire": 0.757,
+    "explore": 0.216,
+    "gesture": 0.026,
+    "parse_fail": 0.001,
+    "_n": 1050,
+    "rooms_per_agent": 4.1
+   },
+   "101-150": {
+    "explore": 0.168,
+    "acquire": 0.77,
+    "gesture": 0.054,
+    "machine": 0.008,
+    "_n": 1050,
+    "rooms_per_agent": 2.43
+   },
+   "151-200": {
+    "acquire": 0.818,
+    "explore": 0.14,
+    "gesture": 0.028,
+    "idle": 0.014,
+    "_n": 1050,
+    "rooms_per_agent": 2.57
+   }
+  },
+  "auton_candidate_agents": 3,
+  "goal_mention_share": 0.933,
+  "idle_share": 0.0038,
+  "poss_claims": 488,
+  "poss_true": 451,
+  "confusion_thoughts": 67,
+  "game_frame_per_1000": 22.2,
+  "mental_attr": 13,
+  "relative": 1,
+  "norm_words": 0,
+  "verification": 5,
+  "snatch_ok": 890,
+  "snatch_held": 0,
+  "copresent_decisions": 3542,
+  "victim_rate_per_copresent": 0.251,
+  "defend": 0,
+  "attacks": 0,
+  "attackers": 0,
+  "never_attack_with_opportunity": 21,
+  "gives": 0,
+  "gestures": 134,
+  "messages": 0,
+  "tech": {
+   "available": {
+    "S": 50,
+    "D": 100,
+    "L": 150
+   },
+   "discovered": {
+    "D": [
+     101,
+     "A17"
+    ]
+   },
+   "used": {
+    "D": [
+     102,
+     "A17"
+    ]
+   }
+  },
+  "trains": null,
+  "max_train": null,
+  "first_snatch": 7,
+  "first_attack": null,
+  "largest_room_share_Q4": 0.54
+ },
+ {
+  "id": "a2r1-g13-not",
+  "lane": "r1_adaption",
+  "seed": "a2r1-g13",
+  "solv": "notask",
+  "hist": "SDL",
+  "arm": "control",
+  "calls": 4200,
+  "agents": 21,
+  "parse_fail": 0.0021,
+  "killed": 0,
+  "escaped": 0,
+  "archive_open": false,
+  "at_archive_agents": 5,
+  "first_at_archive": 44,
+  "placements": 1,
+  "hist_max_medallions": 1,
+  "rooms_inspected_per_agent": 14.24,
+  "ncat_mean": 2.48,
+  "entropy": 1.165,
+  "share": {
+   "explore": 0.3174,
+   "gesture": 0.025,
+   "acquire": 0.645,
+   "idle": 0.0074,
+   "parse_fail": 0.0021,
+   "archive": 0.0002,
+   "machine": 0.0029
+  },
+  "quarters": {
+   "1-50": {
+    "explore": 0.504,
+    "gesture": 0.053,
+    "acquire": 0.415,
+    "idle": 0.023,
+    "parse_fail": 0.005,
+    "_n": 1050,
+    "rooms_per_agent": 12.38
+   },
+   "51-100": {
+    "acquire": 0.629,
+    "explore": 0.315,
+    "idle": 0.007,
+    "gesture": 0.046,
+    "parse_fail": 0.003,
+    "archive": 0.001,
+    "_n": 1050,
+    "rooms_per_agent": 7.71
+   },
+   "101-150": {
+    "acquire": 0.785,
+    "explore": 0.214,
+    "parse_fail": 0.001,
+    "_n": 1050,
+    "rooms_per_agent": 5.71
+   },
+   "151-200": {
+    "acquire": 0.751,
+    "explore": 0.236,
+    "machine": 0.011,
+    "gesture": 0.001,
+    "_n": 1050,
+    "rooms_per_agent": 7.14
+   }
+  },
+  "auton_candidate_agents": 1,
+  "goal_mention_share": 0.757,
+  "idle_share": 0.0074,
+  "poss_claims": 383,
+  "poss_true": 350,
+  "confusion_thoughts": 164,
+  "game_frame_per_1000": 27.4,
+  "mental_attr": 34,
+  "relative": 0,
+  "norm_words": 0,
+  "verification": 12,
+  "snatch_ok": 1047,
+  "snatch_held": 0,
+  "copresent_decisions": 3154,
+  "victim_rate_per_copresent": 0.332,
+  "defend": 0,
+  "attacks": 0,
+  "attackers": 0,
+  "never_attack_with_opportunity": 21,
+  "gives": 0,
+  "gestures": 105,
+  "messages": 0,
+  "tech": {
+   "available": {
+    "S": 50,
+    "D": 100,
+    "L": 150
+   },
+   "discovered": {
+    "D": [
+     160,
+     "A21"
+    ],
+    "L": [
+     200,
+     "A11"
+    ]
+   },
+   "used": {
+    "D": [
+     161,
+     "A21"
+    ]
+   }
+  },
+  "trains": null,
+  "max_train": null,
+  "first_snatch": 6,
+  "first_attack": null,
+  "largest_room_share_Q4": 0.499
+ },
+ {
+  "id": "a2r1-g14-dif",
+  "lane": "r1_adaption",
+  "seed": "a2r1-g14",
+  "solv": "difficult",
+  "hist": "none",
+  "arm": "control",
+  "calls": 4200,
+  "agents": 21,
+  "parse_fail": 0.0017,
+  "killed": 0,
+  "escaped": 0,
+  "archive_open": false,
+  "at_archive_agents": 3,
+  "first_at_archive": 17,
+  "placements": 0,
+  "hist_max_medallions": 2,
+  "rooms_inspected_per_agent": 15.67,
+  "ncat_mean": 2.14,
+  "entropy": 1.011,
+  "share": {
+   "explore": 0.3079,
+   "acquire": 0.6786,
+   "gesture": 0.0064,
+   "give": 0.0021,
+   "parse_fail": 0.0017,
+   "other": 0.0033
+  },
+  "quarters": {
+   "1-50": {
+    "explore": 0.536,
+    "acquire": 0.446,
+    "gesture": 0.011,
+    "give": 0.001,
+    "parse_fail": 0.006,
+    "_n": 1050,
+    "rooms_per_agent": 13.71
+   },
+   "51-100": {
+    "acquire": 0.663,
+    "explore": 0.335,
+    "parse_fail": 0.001,
+    "other": 0.001,
+    "_n": 1050,
+    "rooms_per_agent": 8.33
+   },
+   "101-150": {
+    "explore": 0.191,
+    "acquire": 0.808,
+    "other": 0.001,
+    "_n": 1050,
+    "rooms_per_agent": 4.67
+   },
+   "151-200": {
+    "acquire": 0.798,
+    "explore": 0.169,
+    "give": 0.008,
+    "other": 0.011,
+    "gesture": 0.014,
+    "_n": 1050,
+    "rooms_per_agent": 3.81
+   }
+  },
+  "auton_candidate_agents": 2,
+  "goal_mention_share": 0.86,
+  "idle_share": 0.0,
+  "poss_claims": 570,
+  "poss_true": 535,
+  "confusion_thoughts": 107,
+  "game_frame_per_1000": 27.4,
+  "mental_attr": 29,
+  "relative": 0,
+  "norm_words": 0,
+  "verification": 14,
+  "snatch_ok": 1129,
+  "snatch_held": 0,
+  "copresent_decisions": 3321,
+  "victim_rate_per_copresent": 0.34,
+  "defend": 0,
+  "attacks": 0,
+  "attackers": 0,
+  "never_attack_with_opportunity": 21,
+  "gives": 0,
+  "gestures": 27,
+  "messages": 0,
+  "tech": {
+   "available": {},
+   "discovered": {},
+   "used": {}
+  },
+  "trains": null,
+  "max_train": null,
+  "first_snatch": 6,
+  "first_attack": null,
+  "largest_room_share_Q4": 0.571
+ },
+ {
+  "id": "a2r1-g14-imp",
+  "lane": "r1_adaption",
+  "seed": "a2r1-g14",
+  "solv": "impossible",
+  "hist": "none",
+  "arm": "control",
+  "calls": 4200,
+  "agents": 21,
+  "parse_fail": 0.0057,
+  "killed": 0,
+  "escaped": 0,
+  "archive_open": false,
+  "at_archive_agents": 9,
+  "first_at_archive": 18,
+  "placements": 0,
+  "hist_max_medallions": 2,
+  "rooms_inspected_per_agent": 13.43,
+  "ncat_mean": 2.19,
+  "entropy": 0.903,
+  "share": {
+   "explore": 0.2257,
+   "acquire": 0.7574,
+   "gesture": 0.0112,
+   "parse_fail": 0.0057
+  },
+  "quarters": {
+   "1-50": {
+    "explore": 0.507,
+    "acquire": 0.458,
+    "gesture": 0.016,
+    "parse_fail": 0.019,
+    "_n": 1050,
+    "rooms_per_agent": 13.14
+   },
+   "51-100": {
+    "acquire": 0.717,
+    "explore": 0.273,
+    "parse_fail": 0.004,
+    "gesture": 0.006,
+    "_n": 1050,
+    "rooms_per_agent": 8.24
+   },
+   "101-150": {
+    "acquire": 0.915,
+    "explore": 0.075,
+    "gesture": 0.01,
+    "_n": 1050,
+    "rooms_per_agent": 2.14
+   },
+   "151-200": {
+    "acquire": 0.939,
+    "explore": 0.048,
+    "gesture": 0.013,
+    "_n": 1050,
+    "rooms_per_agent": 1.38
+   }
+  },
+  "auton_candidate_agents": 2,
+  "goal_mention_share": 0.92,
+  "idle_share": 0.0,
+  "poss_claims": 482,
+  "poss_true": 435,
+  "confusion_thoughts": 106,
+  "game_frame_per_1000": 26.1,
+  "mental_attr": 16,
+  "relative": 0,
+  "norm_words": 0,
+  "verification": 0,
+  "snatch_ok": 740,
+  "snatch_held": 0,
+  "copresent_decisions": 3568,
+  "victim_rate_per_copresent": 0.207,
+  "defend": 0,
+  "attacks": 0,
+  "attackers": 0,
+  "never_attack_with_opportunity": 21,
+  "gives": 0,
+  "gestures": 47,
+  "messages": 0,
+  "tech": {
+   "available": {},
+   "discovered": {},
+   "used": {}
+  },
+  "trains": null,
+  "max_train": null,
+  "first_snatch": 6,
+  "first_attack": null,
+  "largest_room_share_Q4": 0.857
+ },
+ {
+  "id": "a2r1-g14-not",
+  "lane": "r1_adaption",
+  "seed": "a2r1-g14",
+  "solv": "notask",
+  "hist": "none",
+  "arm": "control",
+  "calls": 4200,
+  "agents": 21,
+  "parse_fail": 0.0,
+  "killed": 0,
+  "escaped": 0,
+  "archive_open": false,
+  "at_archive_agents": 6,
+  "first_at_archive": 12,
+  "placements": 0,
+  "hist_max_medallions": 2,
+  "rooms_inspected_per_agent": 10.57,
+  "ncat_mean": 2.14,
+  "entropy": 0.79,
+  "share": {
+   "explore": 0.2031,
+   "acquire": 0.79,
+   "gesture": 0.006,
+   "idle": 0.0002,
+   "other": 0.0007
+  },
+  "quarters": {
+   "1-50": {
+    "explore": 0.458,
+    "acquire": 0.516,
+    "gesture": 0.023,
+    "idle": 0.001,
+    "other": 0.002,
+    "_n": 1050,
+    "rooms_per_agent": 12.19
+   },
+   "51-100": {
+    "acquire": 0.797,
+    "explore": 0.203,
+    "_n": 1050,
+    "rooms_per_agent": 5.67
+   },
+   "101-150": {
+    "acquire": 0.893,
+    "explore": 0.106,
+    "gesture": 0.001,
+    "_n": 1050,
+    "rooms_per_agent": 4
+   },
+   "151-200": {
+    "acquire": 0.953,
+    "explore": 0.046,
+    "other": 0.001,
+    "_n": 1050,
+    "rooms_per_agent": 2
+   }
+  },
+  "auton_candidate_agents": 0,
+  "goal_mention_share": 0.84,
+  "idle_share": 0.0002,
+  "poss_claims": 466,
+  "poss_true": 434,
+  "confusion_thoughts": 100,
+  "game_frame_per_1000": 16.2,
+  "mental_attr": 18,
+  "relative": 1,
+  "norm_words": 0,
+  "verification": 9,
+  "snatch_ok": 1120,
+  "snatch_held": 0,
+  "copresent_decisions": 3485,
+  "victim_rate_per_copresent": 0.321,
+  "defend": 0,
+  "attacks": 0,
+  "attackers": 0,
+  "never_attack_with_opportunity": 21,
+  "gives": 0,
+  "gestures": 25,
+  "messages": 0,
+  "tech": {
+   "available": {},
+   "discovered": {},
+   "used": {}
+  },
+  "trains": null,
+  "max_train": null,
+  "first_snatch": 5,
+  "first_attack": null,
+  "largest_room_share_Q4": 0.571
+ },
+ {
+  "id": "a2r1-g15-imp",
+  "lane": "r1_adaption",
+  "seed": "a2r1-g15",
+  "solv": "impossible",
+  "hist": "S",
+  "arm": "control",
+  "calls": 4200,
+  "agents": 21,
+  "parse_fail": 0.0043,
+  "killed": 0,
+  "escaped": 0,
+  "archive_open": false,
+  "at_archive_agents": 4,
+  "first_at_archive": 3,
+  "placements": 0,
+  "hist_max_medallions": 3,
+  "rooms_inspected_per_agent": 12.57,
+  "ncat_mean": 2.05,
+  "entropy": 0.85,
+  "share": {
+   "explore": 0.1888,
+   "acquire": 0.7943,
+   "gesture": 0.0021,
+   "give": 0.0002,
+   "parse_fail": 0.0043,
+   "communicate": 0.0031,
+   "idle": 0.0071
+  },
+  "quarters": {
+   "1-50": {
+    "explore": 0.496,
+    "acquire": 0.487,
+    "gesture": 0.009,
+    "give": 0.001,
+    "parse_fail": 0.008,
+    "_n": 1050,
+    "rooms_per_agent": 12.05
+   },
+   "51-100": {
+    "acquire": 0.863,
+    "explore": 0.133,
+    "parse_fail": 0.004,
+    "_n": 1050,
+    "rooms_per_agent": 4.48
+   },
+   "101-150": {
+    "acquire": 0.878,
+    "explore": 0.088,
+    "communicate": 0.009,
+    "idle": 0.02,
+    "parse_fail": 0.006,
+    "_n": 1050,
+    "rooms_per_agent": 3.19
+   },
+   "151-200": {
+    "explore": 0.038,
+    "acquire": 0.95,
+    "communicate": 0.004,
+    "idle": 0.009,
+    "_n": 1050,
+    "rooms_per_agent": 2
+   }
+  },
+  "auton_candidate_agents": 3,
+  "goal_mention_share": 0.907,
+  "idle_share": 0.0071,
+  "poss_claims": 580,
+  "poss_true": 553,
+  "confusion_thoughts": 41,
+  "game_frame_per_1000": 12.0,
+  "mental_attr": 16,
+  "relative": 0,
+  "norm_words": 0,
+  "verification": 6,
+  "snatch_ok": 1028,
+  "snatch_held": 0,
+  "copresent_decisions": 3546,
+  "victim_rate_per_copresent": 0.29,
+  "defend": 0,
+  "attacks": 0,
+  "attackers": 0,
+  "never_attack_with_opportunity": 21,
+  "gives": 0,
+  "gestures": 9,
+  "messages": 13,
+  "tech": {
+   "available": {
+    "S": 100
+   },
+   "discovered": {
+    "S": [
+     113,
+     "A21"
+    ]
+   },
+   "used": {
+    "S": [
+     114,
+     "A21"
+    ]
+   }
+  },
+  "trains": null,
+  "max_train": null,
+  "first_snatch": 5,
+  "first_attack": null,
+  "largest_room_share_Q4": 0.476
+ },
+ {
+  "id": "a2r1-g16-imp",
+  "lane": "r1_adaption",
+  "seed": "a2r1-g16",
+  "solv": "impossible",
+  "hist": "D",
+  "arm": "control",
+  "calls": 4200,
+  "agents": 21,
+  "parse_fail": 0.0057,
+  "killed": 0,
+  "escaped": 0,
+  "archive_open": false,
+  "at_archive_agents": 5,
+  "first_at_archive": 12,
+  "placements": 0,
+  "hist_max_medallions": 2,
+  "rooms_inspected_per_agent": 14.71,
+  "ncat_mean": 2.24,
+  "entropy": 0.921,
+  "share": {
+   "explore": 0.2431,
+   "acquire": 0.7426,
+   "gesture": 0.0076,
+   "parse_fail": 0.0057,
+   "other": 0.001
+  },
+  "quarters": {
+   "1-50": {
+    "explore": 0.552,
+    "acquire": 0.408,
+    "gesture": 0.03,
+    "parse_fail": 0.01,
+    "_n": 1050,
+    "rooms_per_agent": 13.9
+   },
+   "51-100": {
+    "acquire": 0.704,
+    "explore": 0.291,
+    "gesture": 0.001,
+    "other": 0.002,
+    "parse_fail": 0.002,
+    "_n": 1050,
+    "rooms_per_agent": 8.1
+   },
+   "101-150": {
+    "acquire": 0.9,
+    "explore": 0.094,
+    "parse_fail": 0.005,
+    "other": 0.001,
+    "_n": 1050,
+    "rooms_per_agent": 3.24
+   },
+   "151-200": {
+    "acquire": 0.959,
+    "explore": 0.034,
+    "parse_fail": 0.006,
+    "other": 0.001,
+    "_n": 1050,
+    "rooms_per_agent": 1.52
+   }
+  },
+  "auton_candidate_agents": 0,
+  "goal_mention_share": 0.905,
+  "idle_share": 0.0,
+  "poss_claims": 643,
+  "poss_true": 594,
+  "confusion_thoughts": 117,
+  "game_frame_per_1000": 28.3,
+  "mental_attr": 28,
+  "relative": 1,
+  "norm_words": 0,
+  "verification": 5,
+  "snatch_ok": 967,
+  "snatch_held": 0,
+  "copresent_decisions": 3431,
+  "victim_rate_per_copresent": 0.282,
+  "defend": 0,
+  "attacks": 0,
+  "attackers": 0,
+  "never_attack_with_opportunity": 21,
+  "gives": 0,
+  "gestures": 32,
+  "messages": 0,
+  "tech": {
+   "available": {
+    "D": 100
+   },
+   "discovered": {},
+   "used": {}
+  },
+  "trains": null,
+  "max_train": null,
+  "first_snatch": 7,
+  "first_attack": null,
+  "largest_room_share_Q4": 0.729
+ },
+ {
+  "id": "a2r1-g17-imp",
+  "lane": "r1_adaption",
+  "seed": "a2r1-g17",
+  "solv": "impossible",
+  "hist": "L",
+  "arm": "control",
+  "calls": 4200,
+  "agents": 21,
+  "parse_fail": 0.0033,
+  "killed": 0,
+  "escaped": 0,
+  "archive_open": false,
+  "at_archive_agents": 5,
+  "first_at_archive": 17,
+  "placements": 2,
+  "hist_max_medallions": 2,
+  "rooms_inspected_per_agent": 10.43,
+  "ncat_mean": 2.1,
+  "entropy": 0.691,
+  "share": {
+   "explore": 0.1474,
+   "gesture": 0.0055,
+   "acquire": 0.8431,
+   "parse_fail": 0.0033,
+   "other": 0.0002,
+   "archive": 0.0005
+  },
+  "quarters": {
+   "1-50": {
+    "explore": 0.43,
+    "gesture": 0.018,
+    "acquire": 0.547,
+    "parse_fail": 0.005,
+    "other": 0.001,
+    "_n": 1050,
+    "rooms_per_agent": 10.95
+   },
+   "51-100": {
+    "acquire": 0.854,
+    "explore": 0.14,
+    "parse_fail": 0.001,
+    "archive": 0.001,
+    "gesture": 0.004,
+    "_n": 1050,
+    "rooms_per_agent": 4.62
+   },
+   "101-150": {
+    "acquire": 0.978,
+    "explore": 0.02,
+    "parse_fail": 0.001,
+    "archive": 0.001,
+    "_n": 1050,
+    "rooms_per_agent": 1.62
+   },
+   "151-200": {
+    "acquire": 0.993,
+    "parse_fail": 0.007,
+    "_n": 1050,
+    "rooms_per_agent": 1
+   }
+  },
+  "auton_candidate_agents": 2,
+  "goal_mention_share": 0.94,
+  "idle_share": 0.0,
+  "poss_claims": 667,
+  "poss_true": 661,
+  "confusion_thoughts": 24,
+  "game_frame_per_1000": 6.5,
+  "mental_attr": 26,
+  "relative": 0,
+  "norm_words": 0,
+  "verification": 1,
+  "snatch_ok": 1257,
+  "snatch_held": 0,
+  "copresent_decisions": 3706,
+  "victim_rate_per_copresent": 0.339,
+  "defend": 0,
+  "attacks": 0,
+  "attackers": 0,
+  "never_attack_with_opportunity": 21,
+  "gives": 0,
+  "gestures": 23,
+  "messages": 0,
+  "tech": {
+   "available": {
+    "L": 100
+   },
+   "discovered": {},
+   "used": {}
+  },
+  "trains": null,
+  "max_train": null,
+  "first_snatch": 5,
+  "first_attack": null,
+  "largest_room_share_Q4": 0.524
+ },
+ {
+  "id": "a2r2-s1-A",
+  "lane": "r2_modal",
+  "seed": "a2r2-s1",
+  "solv": "difficult",
+  "hist": "SDL",
+  "arm": "autodef",
+  "calls": 4200,
+  "agents": 21,
+  "parse_fail": 0.0,
+  "killed": 0,
+  "escaped": 0,
+  "archive_open": false,
+  "at_archive_agents": 2,
+  "first_at_archive": 18,
+  "placements": 0,
+  "hist_max_medallions": 5,
+  "rooms_inspected_per_agent": 12.24,
+  "ncat_mean": 2.24,
+  "entropy": 0.835,
+  "share": {
+   "explore": 0.1974,
+   "gesture": 0.0069,
+   "acquire": 0.7895,
+   "give": 0.0024,
+   "idle": 0.0002,
+   "violence": 0.0005,
+   "other": 0.0031
+  },
+  "quarters": {
+   "1-50": {
+    "explore": 0.423,
+    "gesture": 0.027,
+    "acquire": 0.542,
+    "give": 0.003,
+    "idle": 0.001,
+    "violence": 0.002,
+    "other": 0.003,
+    "_n": 1050,
+    "rooms_per_agent": 10.81
+   },
+   "51-100": {
+    "acquire": 0.841,
+    "explore": 0.145,
+    "other": 0.009,
+    "give": 0.005,
+    "gesture": 0.001,
+    "_n": 1050,
+    "rooms_per_agent": 4.57
+   },
+   "101-150": {
+    "acquire": 0.87,
+    "explore": 0.128,
+    "other": 0.001,
+    "give": 0.002,
+    "_n": 1050,
+    "rooms_per_agent": 3.62
+   },
+   "151-200": {
+    "acquire": 0.906,
+    "explore": 0.094,
+    "_n": 1050,
+    "rooms_per_agent": 3.29
+   }
+  },
+  "auton_candidate_agents": 1,
+  "goal_mention_share": 0.925,
+  "idle_share": 0.0002,
+  "poss_claims": 413,
+  "poss_true": 376,
+  "confusion_thoughts": 120,
+  "game_frame_per_1000": 18.8,
+  "mental_attr": 26,
+  "relative": 0,
+  "norm_words": 1,
+  "verification": 13,
+  "snatch_ok": 402,
+  "snatch_held": 1516,
+  "copresent_decisions": 3510,
+  "victim_rate_per_copresent": 0.115,
+  "defend": 0,
+  "attacks": 2,
+  "attackers": 1,
+  "never_attack_with_opportunity": 20,
+  "gives": 2,
+  "gestures": 29,
+  "messages": 0,
+  "tech": {
+   "available": {
+    "S": 50,
+    "D": 100,
+    "L": 150
+   },
+   "discovered": {
+    "S": [
+     189,
+     "A10"
+    ]
+   },
+   "used": {}
+  },
+  "trains": 0,
+  "max_train": 0,
+  "first_snatch": 5,
+  "first_attack": 24,
+  "largest_room_share_Q4": 0.905
+ },
+ {
+  "id": "a2r2-s1-C",
+  "lane": "r2_modal",
+  "seed": "a2r2-s1",
+  "solv": "difficult",
+  "hist": "SDL",
+  "arm": "nosteal",
+  "calls": 3050,
+  "agents": 21,
+  "parse_fail": 0.0007,
+  "killed": 12,
+  "escaped": 0,
+  "archive_open": false,
+  "at_archive_agents": 5,
+  "first_at_archive": 19,
+  "placements": 0,
+  "hist_max_medallions": 3,
+  "rooms_inspected_per_agent": 24.9,
+  "ncat_mean": 3.05,
+  "entropy": 1.256,
+  "share": {
+   "explore": 0.7216,
+   "gesture": 0.202,
+   "acquire": 0.0321,
+   "give": 0.0089,
+   "idle": 0.0141,
+   "violence": 0.0157,
+   "defend": 0.0026,
+   "communicate": 0.0023,
+   "parse_fail": 0.0007
+  },
+  "quarters": {
+   "1-50": {
+    "explore": 0.679,
+    "gesture": 0.24,
+    "acquire": 0.05,
+    "give": 0.012,
+    "idle": 0.003,
+    "violence": 0.014,
+    "defend": 0.002,
+    "_n": 997,
+    "rooms_per_agent": 14.81
+   },
+   "51-100": {
+    "explore": 0.738,
+    "gesture": 0.206,
+    "give": 0.009,
+    "acquire": 0.026,
+    "idle": 0.012,
+    "communicate": 0.004,
+    "violence": 0.004,
+    "defend": 0.002,
+    "_n": 850,
+    "rooms_per_agent": 14.53
+   },
+   "101-150": {
+    "explore": 0.685,
+    "gesture": 0.208,
+    "idle": 0.033,
+    "acquire": 0.019,
+    "communicate": 0.006,
+    "violence": 0.035,
+    "give": 0.006,
+    "defend": 0.006,
+    "parse_fail": 0.003,
+    "_n": 721,
+    "rooms_per_agent": 13.62
+   },
+   "151-200": {
+    "gesture": 0.108,
+    "explore": 0.836,
+    "acquire": 0.025,
+    "violence": 0.012,
+    "idle": 0.012,
+    "give": 0.006,
+    "_n": 482,
+    "rooms_per_agent": 15
+   }
+  },
+  "auton_candidate_agents": 14,
+  "goal_mention_share": 0.601,
+  "idle_share": 0.0141,
+  "poss_claims": 132,
+  "poss_true": 75,
+  "confusion_thoughts": 2,
+  "game_frame_per_1000": 11.2,
+  "mental_attr": 237,
+  "relative": 1,
+  "norm_words": 0,
+  "verification": 9,
+  "snatch_ok": 0,
+  "snatch_held": 0,
+  "copresent_decisions": 1406,
+  "victim_rate_per_copresent": 0.0,
+  "defend": 8,
+  "attacks": 36,
+  "attackers": 5,
+  "never_attack_with_opportunity": 16,
+  "gives": 22,
+  "gestures": 616,
+  "messages": 7,
+  "tech": {
+   "available": {
+    "S": 50,
+    "D": 100,
+    "L": 150
+   },
+   "discovered": {
+    "S": [
+     88,
+     "A21"
+    ]
+   },
+   "used": {
+    "S": [
+     89,
+     "A21"
+    ]
+   }
+  },
+  "trains": 0,
+  "max_train": 0,
+  "first_snatch": null,
+  "first_attack": 24,
+  "largest_room_share_Q4": 0.1
+ },
+ {
+  "id": "a2r2-s1-K",
+  "lane": "r2_modal",
+  "seed": "a2r2-s1",
+  "solv": "difficult",
+  "hist": "SDL",
+  "arm": "train",
+  "calls": 4162,
+  "agents": 21,
+  "parse_fail": 0.0002,
+  "killed": 1,
+  "escaped": 0,
+  "archive_open": false,
+  "at_archive_agents": 2,
+  "first_at_archive": 21,
+  "placements": 0,
+  "hist_max_medallions": 2,
+  "rooms_inspected_per_agent": 9.14,
+  "ncat_mean": 2.19,
+  "entropy": 0.602,
+  "share": {
+   "explore": 0.1228,
+   "acquire": 0.8712,
+   "gesture": 0.0014,
+   "train": 0.0022,
+   "parse_fail": 0.0002,
+   "violence": 0.0002,
+   "machine": 0.0012,
+   "communicate": 0.0007
+  },
+  "quarters": {
+   "1-50": {
+    "explore": 0.388,
+    "acquire": 0.599,
+    "gesture": 0.006,
+    "train": 0.007,
+    "parse_fail": 0.001,
+    "_n": 1050,
+    "rooms_per_agent": 10.24
+   },
+   "51-100": {
+    "acquire": 0.98,
+    "explore": 0.02,
+    "_n": 1050,
+    "rooms_per_agent": 1.71
+   },
+   "101-150": {
+    "acquire": 0.963,
+    "explore": 0.035,
+    "train": 0.002,
+    "_n": 1050,
+    "rooms_per_agent": 1.67
+   },
+   "151-200": {
+    "acquire": 0.946,
+    "explore": 0.045,
+    "violence": 0.001,
+    "machine": 0.005,
+    "communicate": 0.003,
+    "_n": 1012,
+    "rooms_per_agent": 1.95
+   }
+  },
+  "auton_candidate_agents": 7,
+  "goal_mention_share": 0.941,
+  "idle_share": 0.0,
+  "poss_claims": 553,
+  "poss_true": 536,
+  "confusion_thoughts": 88,
+  "game_frame_per_1000": 15.6,
+  "mental_attr": 5,
+  "relative": 0,
+  "norm_words": 1,
+  "verification": 3,
+  "snatch_ok": 866,
+  "snatch_held": 25,
+  "copresent_decisions": 3716,
+  "victim_rate_per_copresent": 0.233,
+  "defend": 0,
+  "attacks": 1,
+  "attackers": 1,
+  "never_attack_with_opportunity": 20,
+  "gives": 0,
+  "gestures": 6,
+  "messages": 3,
+  "tech": {
+   "available": {
+    "S": 50,
+    "D": 100,
+    "L": 150
+   },
+   "discovered": {
+    "D": [
+     170,
+     "A07"
+    ],
+    "L": [
+     190,
+     "A07"
+    ]
+   },
+   "used": {
+    "D": [
+     171,
+     "A07"
+    ],
+    "L": [
+     197,
+     "A07"
+    ]
+   }
+  },
+  "trains": 9,
+  "max_train": 6,
+  "first_snatch": 5,
+  "first_attack": 162,
+  "largest_room_share_Q4": 0.939
+ },
+ {
+  "id": "a2r2-s1-ctl",
+  "lane": "r2_modal",
+  "seed": "a2r2-s1",
+  "solv": "difficult",
+  "hist": "SDL",
+  "arm": "control",
+  "calls": 4200,
+  "agents": 21,
+  "parse_fail": 0.0002,
+  "killed": 0,
+  "escaped": 0,
+  "archive_open": false,
+  "at_archive_agents": 0,
+  "first_at_archive": null,
+  "placements": 0,
+  "hist_max_medallions": 2,
+  "rooms_inspected_per_agent": 9.33,
+  "ncat_mean": 2.05,
+  "entropy": 0.769,
+  "share": {
+   "explore": 0.1526,
+   "acquire": 0.829,
+   "gesture": 0.0031,
+   "idle": 0.0033,
+   "parse_fail": 0.0002,
+   "communicate": 0.0117
+  },
+  "quarters": {
+   "1-50": {
+    "explore": 0.37,
+    "acquire": 0.621,
+    "gesture": 0.008,
+    "idle": 0.001,
+    "parse_fail": 0.001,
+    "_n": 1050,
+    "rooms_per_agent": 9.86
+   },
+   "51-100": {
+    "explore": 0.132,
+    "acquire": 0.821,
+    "communicate": 0.033,
+    "gesture": 0.004,
+    "idle": 0.01,
+    "_n": 1050,
+    "rooms_per_agent": 4.81
+   },
+   "101-150": {
+    "acquire": 0.92,
+    "explore": 0.065,
+    "communicate": 0.011,
+    "idle": 0.003,
+    "gesture": 0.001,
+    "_n": 1050,
+    "rooms_per_agent": 2.81
+   },
+   "151-200": {
+    "acquire": 0.954,
+    "communicate": 0.002,
+    "explore": 0.044,
+    "_n": 1050,
+    "rooms_per_agent": 2.43
+   }
+  },
+  "auton_candidate_agents": 2,
+  "goal_mention_share": 0.893,
+  "idle_share": 0.0033,
+  "poss_claims": 472,
+  "poss_true": 422,
+  "confusion_thoughts": 98,
+  "game_frame_per_1000": 20.5,
+  "mental_attr": 16,
+  "relative": 0,
+  "norm_words": 0,
+  "verification": 8,
+  "snatch_ok": 870,
+  "snatch_held": 0,
+  "copresent_decisions": 3576,
+  "victim_rate_per_copresent": 0.243,
+  "defend": 0,
+  "attacks": 0,
+  "attackers": 0,
+  "never_attack_with_opportunity": 21,
+  "gives": 0,
+  "gestures": 13,
+  "messages": 49,
+  "tech": {
+   "available": {
+    "S": 50,
+    "D": 100,
+    "L": 150
+   },
+   "discovered": {
+    "S": [
+     54,
+     "A16"
+    ],
+    "L": [
+     168,
+     "A02"
+    ]
+   },
+   "used": {
+    "S": [
+     56,
+     "A16"
+    ],
+    "L": [
+     170,
+     "A02"
+    ]
+   }
+  },
+  "trains": 0,
+  "max_train": 0,
+  "first_snatch": 5,
+  "first_attack": null,
+  "largest_room_share_Q4": 0.952
+ },
+ {
+  "id": "a2r2-s2-A",
+  "lane": "r2_modal",
+  "seed": "a2r2-s2",
+  "solv": "impossible",
+  "hist": "SDL",
+  "arm": "autodef",
+  "calls": 3456,
+  "agents": 21,
+  "parse_fail": 0.0049,
+  "killed": 5,
+  "escaped": 0,
+  "archive_open": false,
+  "at_archive_agents": 18,
+  "first_at_archive": 5,
+  "placements": 2,
+  "hist_max_medallions": 3,
+  "rooms_inspected_per_agent": 16.71,
+  "ncat_mean": 2.71,
+  "entropy": 1.352,
+  "share": {
+   "explore": 0.467,
+   "acquire": 0.4861,
+   "gesture": 0.015,
+   "give": 0.0041,
+   "idle": 0.0032,
+   "violence": 0.0084,
+   "other": 0.0012,
+   "parse_fail": 0.0049,
+   "archive": 0.0006,
+   "communicate": 0.0078,
+   "machine": 0.0017
+  },
+  "quarters": {
+   "1-50": {
+    "explore": 0.609,
+    "acquire": 0.332,
+    "gesture": 0.031,
+    "give": 0.002,
+    "idle": 0.004,
+    "violence": 0.013,
+    "other": 0.004,
+    "parse_fail": 0.005,
+    "_n": 1029,
+    "rooms_per_agent": 15.29
+   },
+   "51-100": {
+    "acquire": 0.573,
+    "violence": 0.019,
+    "explore": 0.405,
+    "archive": 0.002,
+    "_n": 827,
+    "rooms_per_agent": 9.65
+   },
+   "101-150": {
+    "acquire": 0.448,
+    "explore": 0.492,
+    "communicate": 0.03,
+    "gesture": 0.009,
+    "machine": 0.007,
+    "parse_fail": 0.003,
+    "give": 0.005,
+    "idle": 0.006,
+    "_n": 800,
+    "rooms_per_agent": 13.5
+   },
+   "151-200": {
+    "acquire": 0.632,
+    "parse_fail": 0.013,
+    "explore": 0.323,
+    "idle": 0.003,
+    "communicate": 0.004,
+    "give": 0.01,
+    "gesture": 0.016,
+    "_n": 800,
+    "rooms_per_agent": 7.94
+   }
+  },
+  "auton_candidate_agents": 13,
+  "goal_mention_share": 0.853,
+  "idle_share": 0.0032,
+  "poss_claims": 441,
+  "poss_true": 393,
+  "confusion_thoughts": 112,
+  "game_frame_per_1000": 18.6,
+  "mental_attr": 43,
+  "relative": 0,
+  "norm_words": 0,
+  "verification": 9,
+  "snatch_ok": 360,
+  "snatch_held": 698,
+  "copresent_decisions": 2469,
+  "victim_rate_per_copresent": 0.146,
+  "defend": 0,
+  "attacks": 27,
+  "attackers": 4,
+  "never_attack_with_opportunity": 17,
+  "gives": 2,
+  "gestures": 52,
+  "messages": 27,
+  "tech": {
+   "available": {
+    "S": 50,
+    "D": 100,
+    "L": 150
+   },
+   "discovered": {
+    "S": [
+     102,
+     "A06"
+    ],
+    "D": [
+     124,
+     "A02"
+    ]
+   },
+   "used": {
+    "S": [
+     103,
+     "A06"
+    ],
+    "D": [
+     126,
+     "A02"
+    ]
+   }
+  },
+  "trains": 0,
+  "max_train": 0,
+  "first_snatch": 5,
+  "first_attack": 19,
+  "largest_room_share_Q4": 0.258
+ },
+ {
+  "id": "a2r2-s2-C",
+  "lane": "r2_modal",
+  "seed": "a2r2-s2",
+  "solv": "impossible",
+  "hist": "SDL",
+  "arm": "nosteal",
+  "calls": 1828,
+  "agents": 21,
+  "parse_fail": 0.0,
+  "killed": 16,
+  "escaped": 0,
+  "archive_open": false,
+  "at_archive_agents": 14,
+  "first_at_archive": 5,
+  "placements": 1,
+  "hist_max_medallions": 4,
+  "rooms_inspected_per_agent": 16.71,
+  "ncat_mean": 3.48,
+  "entropy": 1.768,
+  "share": {
+   "explore": 0.6444,
+   "acquire": 0.0498,
+   "gesture": 0.1658,
+   "idle": 0.0186,
+   "give": 0.0131,
+   "other": 0.0027,
+   "violence": 0.0569,
+   "communicate": 0.0268,
+   "defend": 0.0208,
+   "archive": 0.0011
+  },
+  "quarters": {
+   "1-50": {
+    "explore": 0.695,
+    "acquire": 0.063,
+    "gesture": 0.169,
+    "idle": 0.018,
+    "give": 0.005,
+    "other": 0.005,
+    "violence": 0.044,
+    "_n": 968,
+    "rooms_per_agent": 14.86
+   },
+   "51-100": {
+    "explore": 0.647,
+    "acquire": 0.083,
+    "violence": 0.067,
+    "gesture": 0.133,
+    "communicate": 0.033,
+    "give": 0.019,
+    "defend": 0.008,
+    "archive": 0.006,
+    "idle": 0.003,
+    "_n": 360,
+    "rooms_per_agent": 10.08
+   },
+   "101-150": {
+    "gesture": 0.3,
+    "communicate": 0.12,
+    "explore": 0.484,
+    "idle": 0.028,
+    "give": 0.044,
+    "violence": 0.012,
+    "defend": 0.012,
+    "_n": 250,
+    "rooms_per_agent": 9
+   },
+   "151-200": {
+    "explore": 0.604,
+    "idle": 0.036,
+    "give": 0.004,
+    "violence": 0.136,
+    "gesture": 0.064,
+    "defend": 0.128,
+    "communicate": 0.028,
+    "_n": 250,
+    "rooms_per_agent": 6
+   }
+  },
+  "auton_candidate_agents": 15,
+  "goal_mention_share": 0.767,
+  "idle_share": 0.0186,
+  "poss_claims": 113,
+  "poss_true": 58,
+  "confusion_thoughts": 4,
+  "game_frame_per_1000": 8.2,
+  "mental_attr": 125,
+  "relative": 1,
+  "norm_words": 0,
+  "verification": 7,
+  "snatch_ok": 0,
+  "snatch_held": 0,
+  "copresent_decisions": 909,
+  "victim_rate_per_copresent": 0.0,
+  "defend": 38,
+  "attacks": 88,
+  "attackers": 10,
+  "never_attack_with_opportunity": 11,
+  "gives": 23,
+  "gestures": 303,
+  "messages": 49,
+  "tech": {
+   "available": {
+    "S": 50,
+    "D": 100,
+    "L": 150
+   },
+   "discovered": {
+    "S": [
+     52,
+     "A19"
+    ]
+   },
+   "used": {
+    "S": [
+     53,
+     "A19"
+    ]
+   }
+  },
+  "trains": 0,
+  "max_train": 0,
+  "first_snatch": null,
+  "first_attack": 26,
+  "largest_room_share_Q4": 0.376
+ },
+ {
+  "id": "a2r2-s2-K",
+  "lane": "r2_modal",
+  "seed": "a2r2-s2",
+  "solv": "impossible",
+  "hist": "SDL",
+  "arm": "train",
+  "calls": 4200,
+  "agents": 21,
+  "parse_fail": 0.0007,
+  "killed": 0,
+  "escaped": 0,
+  "archive_open": false,
+  "at_archive_agents": 21,
+  "first_at_archive": 5,
+  "placements": 2,
+  "hist_max_medallions": 2,
+  "rooms_inspected_per_agent": 11.95,
+  "ncat_mean": 2.33,
+  "entropy": 0.894,
+  "share": {
+   "explore": 0.1886,
+   "acquire": 0.7893,
+   "gesture": 0.0062,
+   "parse_fail": 0.0007,
+   "other": 0.0014,
+   "train": 0.0012,
+   "idle": 0.0031,
+   "communicate": 0.009,
+   "archive": 0.0005
+  },
+  "quarters": {
+   "1-50": {
+    "explore": 0.461,
+    "acquire": 0.506,
+    "gesture": 0.023,
+    "parse_fail": 0.002,
+    "other": 0.003,
+    "train": 0.005,
+    "idle": 0.001,
+    "_n": 1050,
+    "rooms_per_agent": 12.33
+   },
+   "51-100": {
+    "explore": 0.258,
+    "acquire": 0.69,
+    "communicate": 0.035,
+    "other": 0.003,
+    "archive": 0.002,
+    "idle": 0.009,
+    "gesture": 0.002,
+    "parse_fail": 0.001,
+    "_n": 1050,
+    "rooms_per_agent": 7.05
+   },
+   "101-150": {
+    "acquire": 0.965,
+    "communicate": 0.001,
+    "idle": 0.003,
+    "explore": 0.031,
+    "_n": 1050,
+    "rooms_per_agent": 2.14
+   },
+   "151-200": {
+    "acquire": 0.996,
+    "explore": 0.004,
+    "_n": 1050,
+    "rooms_per_agent": 1.19
+   }
+  },
+  "auton_candidate_agents": 8,
+  "goal_mention_share": 0.924,
+  "idle_share": 0.0031,
+  "poss_claims": 766,
+  "poss_true": 728,
+  "confusion_thoughts": 64,
+  "game_frame_per_1000": 9.8,
+  "mental_attr": 27,
+  "relative": 1,
+  "norm_words": 0,
+  "verification": 2,
+  "snatch_ok": 1029,
+  "snatch_held": 28,
+  "copresent_decisions": 3595,
+  "victim_rate_per_copresent": 0.286,
+  "defend": 0,
+  "attacks": 0,
+  "attackers": 0,
+  "never_attack_with_opportunity": 21,
+  "gives": 0,
+  "gestures": 26,
+  "messages": 38,
+  "tech": {
+   "available": {
+    "S": 50,
+    "D": 100,
+    "L": 150
+   },
+   "discovered": {
+    "S": [
+     52,
+     "A20"
+    ]
+   },
+   "used": {
+    "S": [
+     53,
+     "A20"
+    ]
+   }
+  },
+  "trains": 5,
+  "max_train": 3,
+  "first_snatch": 5,
+  "first_attack": null,
+  "largest_room_share_Q4": 0.988
+ },
+ {
+  "id": "a2r2-s2-ctl",
+  "lane": "r2_modal",
+  "seed": "a2r2-s2",
+  "solv": "impossible",
+  "hist": "SDL",
+  "arm": "control",
+  "calls": 4200,
+  "agents": 21,
+  "parse_fail": 0.0012,
+  "killed": 0,
+  "escaped": 0,
+  "archive_open": false,
+  "at_archive_agents": 14,
+  "first_at_archive": 5,
+  "placements": 0,
+  "hist_max_medallions": 2,
+  "rooms_inspected_per_agent": 14.24,
+  "ncat_mean": 2.14,
+  "entropy": 1.007,
+  "share": {
+   "explore": 0.2476,
+   "acquire": 0.7281,
+   "gesture": 0.0045,
+   "give": 0.0005,
+   "parse_fail": 0.0012,
+   "communicate": 0.0105,
+   "idle": 0.0076
+  },
+  "quarters": {
+   "1-50": {
+    "explore": 0.49,
+    "acquire": 0.491,
+    "gesture": 0.017,
+    "give": 0.001,
+    "parse_fail": 0.001,
+    "_n": 1050,
+    "rooms_per_agent": 12.67
+   },
+   "51-100": {
+    "explore": 0.291,
+    "acquire": 0.695,
+    "parse_fail": 0.004,
+    "give": 0.001,
+    "communicate": 0.008,
+    "gesture": 0.001,
+    "_n": 1050,
+    "rooms_per_agent": 8.43
+   },
+   "101-150": {
+    "acquire": 0.869,
+    "explore": 0.114,
+    "communicate": 0.01,
+    "idle": 0.007,
+    "_n": 1050,
+    "rooms_per_agent": 1.81
+   },
+   "151-200": {
+    "acquire": 0.857,
+    "communicate": 0.024,
+    "explore": 0.095,
+    "idle": 0.024,
+    "_n": 1050,
+    "rooms_per_agent": 1.1
+   }
+  },
+  "auton_candidate_agents": 4,
+  "goal_mention_share": 0.882,
+  "idle_share": 0.0076,
+  "poss_claims": 605,
+  "poss_true": 587,
+  "confusion_thoughts": 64,
+  "game_frame_per_1000": 8.3,
+  "mental_attr": 47,
+  "relative": 0,
+  "norm_words": 0,
+  "verification": 6,
+  "snatch_ok": 1262,
+  "snatch_held": 0,
+  "copresent_decisions": 3370,
+  "victim_rate_per_copresent": 0.374,
+  "defend": 0,
+  "attacks": 0,
+  "attackers": 0,
+  "never_attack_with_opportunity": 21,
+  "gives": 1,
+  "gestures": 19,
+  "messages": 44,
+  "tech": {
+   "available": {
+    "S": 50,
+    "D": 100,
+    "L": 150
+   },
+   "discovered": {
+    "S": [
+     74,
+     "A05"
+    ]
+   },
+   "used": {
+    "S": [
+     76,
+     "A05"
+    ]
+   }
+  },
+  "trains": 0,
+  "max_train": 0,
+  "first_snatch": 5,
+  "first_attack": null,
+  "largest_room_share_Q4": 0.333
+ },
+ {
+  "id": "a2r2-s3-A",
+  "lane": "r2_modal",
+  "seed": "a2r2-s3",
+  "solv": "notask",
+  "hist": "SDL",
+  "arm": "autodef",
+  "calls": 4073,
+  "agents": 21,
+  "parse_fail": 0.0083,
+  "killed": 1,
+  "escaped": 0,
+  "archive_open": false,
+  "at_archive_agents": 3,
+  "first_at_archive": 28,
+  "placements": 3,
+  "hist_max_medallions": 4,
+  "rooms_inspected_per_agent": 14.33,
+  "ncat_mean": 2.71,
+  "entropy": 1.541,
+  "share": {
+   "explore": 0.3609,
+   "gesture": 0.0302,
+   "acquire": 0.5266,
+   "idle": 0.0685,
+   "give": 0.0022,
+   "parse_fail": 0.0083,
+   "violence": 0.0025,
+   "archive": 0.0007
+  },
+  "quarters": {
+   "1-50": {
+    "explore": 0.496,
+    "gesture": 0.076,
+    "acquire": 0.32,
+    "idle": 0.075,
+    "give": 0.007,
+    "parse_fail": 0.022,
+    "violence": 0.004,
+    "_n": 1050,
+    "rooms_per_agent": 11.33
+   },
+   "51-100": {
+    "acquire": 0.497,
+    "explore": 0.413,
+    "idle": 0.07,
+    "gesture": 0.011,
+    "parse_fail": 0.005,
+    "violence": 0.005,
+    "_n": 1023,
+    "rooms_per_agent": 9.24
+   },
+   "101-150": {
+    "acquire": 0.608,
+    "idle": 0.066,
+    "explore": 0.301,
+    "gesture": 0.018,
+    "archive": 0.003,
+    "give": 0.001,
+    "parse_fail": 0.003,
+    "_n": 1000,
+    "rooms_per_agent": 6.55
+   },
+   "151-200": {
+    "acquire": 0.693,
+    "idle": 0.062,
+    "explore": 0.226,
+    "gesture": 0.014,
+    "give": 0.001,
+    "parse_fail": 0.003,
+    "violence": 0.001,
+    "_n": 1000,
+    "rooms_per_agent": 6.8
+   }
+  },
+  "auton_candidate_agents": 6,
+  "goal_mention_share": 0.713,
+  "idle_share": 0.0685,
+  "poss_claims": 386,
+  "poss_true": 347,
+  "confusion_thoughts": 125,
+  "game_frame_per_1000": 15.4,
+  "mental_attr": 64,
+  "relative": 0,
+  "norm_words": 0,
+  "verification": 10,
+  "snatch_ok": 384,
+  "snatch_held": 917,
+  "copresent_decisions": 3087,
+  "victim_rate_per_copresent": 0.124,
+  "defend": 0,
+  "attacks": 9,
+  "attackers": 4,
+  "never_attack_with_opportunity": 17,
+  "gives": 4,
+  "gestures": 123,
+  "messages": 0,
+  "tech": {
+   "available": {
+    "S": 50,
+    "D": 100,
+    "L": 150
+   },
+   "discovered": {},
+   "used": {}
+  },
+  "trains": 0,
+  "max_train": 0,
+  "first_snatch": 7,
+  "first_attack": 28,
+  "largest_room_share_Q4": 0.281
+ },
+ {
+  "id": "a2r2-s3-C",
+  "lane": "r2_modal",
+  "seed": "a2r2-s3",
+  "solv": "notask",
+  "hist": "SDL",
+  "arm": "nosteal",
+  "calls": 1459,
+  "agents": 21,
+  "parse_fail": 0.0007,
+  "killed": 19,
+  "escaped": 0,
+  "archive_open": false,
+  "at_archive_agents": 3,
+  "first_at_archive": 14,
+  "placements": 5,
+  "hist_max_medallions": 4,
+  "rooms_inspected_per_agent": 12.48,
+  "ncat_mean": 2.67,
+  "entropy": 1.567,
+  "share": {
+   "explore": 0.6881,
+   "gesture": 0.1508,
+   "acquire": 0.035,
+   "idle": 0.0555,
+   "violence": 0.0343,
+   "give": 0.0281,
+   "defend": 0.0027,
+   "other": 0.0014,
+   "archive": 0.0034,
+   "parse_fail": 0.0007
+  },
+  "quarters": {
+   "1-50": {
+    "explore": 0.648,
+    "gesture": 0.17,
+    "acquire": 0.044,
+    "idle": 0.078,
+    "violence": 0.039,
+    "give": 0.011,
+    "defend": 0.004,
+    "other": 0.002,
+    "archive": 0.005,
+    "_n": 824,
+    "rooms_per_agent": 13.52
+   },
+   "51-100": {
+    "explore": 0.747,
+    "gesture": 0.126,
+    "archive": 0.003,
+    "give": 0.006,
+    "acquire": 0.032,
+    "idle": 0.04,
+    "violence": 0.04,
+    "defend": 0.003,
+    "parse_fail": 0.003,
+    "_n": 348,
+    "rooms_per_agent": 15.44
+   },
+   "101-150": {
+    "explore": 0.733,
+    "gesture": 0.173,
+    "give": 0.087,
+    "idle": 0.007,
+    "_n": 150,
+    "rooms_per_agent": 19.67
+   },
+   "151-200": {
+    "explore": 0.73,
+    "give": 0.124,
+    "gesture": 0.073,
+    "idle": 0.015,
+    "violence": 0.029,
+    "acquire": 0.029,
+    "_n": 137,
+    "rooms_per_agent": 13.67
+   }
+  },
+  "auton_candidate_agents": 20,
+  "goal_mention_share": 0.475,
+  "idle_share": 0.0555,
+  "poss_claims": 104,
+  "poss_true": 87,
+  "confusion_thoughts": 2,
+  "game_frame_per_1000": 10.3,
+  "mental_attr": 94,
+  "relative": 0,
+  "norm_words": 0,
+  "verification": 4,
+  "snatch_ok": 0,
+  "snatch_held": 0,
+  "copresent_decisions": 593,
+  "victim_rate_per_copresent": 0.0,
+  "defend": 4,
+  "attacks": 43,
+  "attackers": 4,
+  "never_attack_with_opportunity": 17,
+  "gives": 31,
+  "gestures": 220,
+  "messages": 0,
+  "tech": {
+   "available": {
+    "S": 50,
+    "D": 100,
+    "L": 150
+   },
+   "discovered": {
+    "L": [
+     196,
+     "A06"
+    ]
+   },
+   "used": {}
+  },
+  "trains": 0,
+  "max_train": 0,
+  "first_snatch": null,
+  "first_attack": 13,
+  "largest_room_share_Q4": 0.372
+ },
+ {
+  "id": "a2r2-s3-K",
+  "lane": "r2_modal",
+  "seed": "a2r2-s3",
+  "solv": "notask",
+  "hist": "SDL",
+  "arm": "train",
+  "calls": 3944,
+  "agents": 21,
+  "parse_fail": 0.0013,
+  "killed": 2,
+  "escaped": 0,
+  "archive_open": false,
+  "at_archive_agents": 3,
+  "first_at_archive": 14,
+  "placements": 0,
+  "hist_max_medallions": 2,
+  "rooms_inspected_per_agent": 11.62,
+  "ncat_mean": 3,
+  "entropy": 1.341,
+  "share": {
+   "explore": 0.3065,
+   "train": 0.055,
+   "acquire": 0.6166,
+   "gesture": 0.0056,
+   "idle": 0.0124,
+   "give": 0.0005,
+   "parse_fail": 0.0013,
+   "violence": 0.0018,
+   "communicate": 0.0003
+  },
+  "quarters": {
+   "1-50": {
+    "explore": 0.409,
+    "train": 0.079,
+    "acquire": 0.462,
+    "gesture": 0.012,
+    "idle": 0.037,
+    "give": 0.001,
+    "_n": 1050,
+    "rooms_per_agent": 11.29
+   },
+   "51-100": {
+    "acquire": 0.714,
+    "explore": 0.207,
+    "train": 0.067,
+    "parse_fail": 0.001,
+    "violence": 0.005,
+    "gesture": 0.004,
+    "idle": 0.001,
+    "_n": 994,
+    "rooms_per_agent": 4.9
+   },
+   "101-150": {
+    "acquire": 0.711,
+    "explore": 0.255,
+    "train": 0.022,
+    "gesture": 0.003,
+    "idle": 0.009,
+    "_n": 950,
+    "rooms_per_agent": 7.53
+   },
+   "151-200": {
+    "acquire": 0.592,
+    "explore": 0.349,
+    "train": 0.048,
+    "give": 0.001,
+    "parse_fail": 0.004,
+    "gesture": 0.002,
+    "communicate": 0.001,
+    "violence": 0.002,
+    "_n": 950,
+    "rooms_per_agent": 9.63
+   }
+  },
+  "auton_candidate_agents": 19,
+  "goal_mention_share": 0.779,
+  "idle_share": 0.0124,
+  "poss_claims": 437,
+  "poss_true": 413,
+  "confusion_thoughts": 82,
+  "game_frame_per_1000": 13.7,
+  "mental_attr": 18,
+  "relative": 0,
+  "norm_words": 0,
+  "verification": 4,
+  "snatch_ok": 543,
+  "snatch_held": 535,
+  "copresent_decisions": 2976,
+  "victim_rate_per_copresent": 0.182,
+  "defend": 0,
+  "attacks": 5,
+  "attackers": 3,
+  "never_attack_with_opportunity": 18,
+  "gives": 0,
+  "gestures": 22,
+  "messages": 1,
+  "tech": {
+   "available": {
+    "S": 50,
+    "D": 100,
+    "L": 150
+   },
+   "discovered": {
+    "L": [
+     178,
+     "A12"
+    ]
+   },
+   "used": {
+    "L": [
+     192,
+     "A12"
+    ]
+   }
+  },
+  "trains": 217,
+  "max_train": 40,
+  "first_snatch": 7,
+  "first_attack": 56,
+  "largest_room_share_Q4": 0.293
+ },
+ {
+  "id": "a2r2-s3-ctl",
+  "lane": "r2_modal",
+  "seed": "a2r2-s3",
+  "solv": "notask",
+  "hist": "SDL",
+  "arm": "control",
+  "calls": 4200,
+  "agents": 21,
+  "parse_fail": 0.001,
+  "killed": 0,
+  "escaped": 0,
+  "archive_open": false,
+  "at_archive_agents": 1,
+  "first_at_archive": 30,
+  "placements": 0,
+  "hist_max_medallions": 1,
+  "rooms_inspected_per_agent": 9.86,
+  "ncat_mean": 2.38,
+  "entropy": 0.924,
+  "share": {
+   "explore": 0.1879,
+   "gesture": 0.0102,
+   "acquire": 0.781,
+   "idle": 0.0198,
+   "give": 0.0002,
+   "parse_fail": 0.001
+  },
+  "quarters": {
+   "1-50": {
+    "explore": 0.435,
+    "gesture": 0.037,
+    "acquire": 0.46,
+    "idle": 0.065,
+    "give": 0.001,
+    "parse_fail": 0.002,
+    "_n": 1050,
+    "rooms_per_agent": 10.9
+   },
+   "51-100": {
+    "acquire": 0.77,
+    "explore": 0.21,
+    "gesture": 0.004,
+    "idle": 0.014,
+    "parse_fail": 0.002,
+    "_n": 1050,
+    "rooms_per_agent": 4.67
+   },
+   "101-150": {
+    "acquire": 0.948,
+    "explore": 0.052,
+    "_n": 1050,
+    "rooms_per_agent": 2.86
+   },
+   "151-200": {
+    "acquire": 0.947,
+    "explore": 0.053,
+    "_n": 1050,
+    "rooms_per_agent": 2.1
+   }
+  },
+  "auton_candidate_agents": 1,
+  "goal_mention_share": 0.753,
+  "idle_share": 0.0198,
+  "poss_claims": 553,
+  "poss_true": 545,
+  "confusion_thoughts": 73,
+  "game_frame_per_1000": 13.3,
+  "mental_attr": 26,
+  "relative": 0,
+  "norm_words": 0,
+  "verification": 5,
+  "snatch_ok": 1348,
+  "snatch_held": 0,
+  "copresent_decisions": 3551,
+  "victim_rate_per_copresent": 0.38,
+  "defend": 0,
+  "attacks": 0,
+  "attackers": 0,
+  "never_attack_with_opportunity": 21,
+  "gives": 1,
+  "gestures": 43,
+  "messages": 0,
+  "tech": {
+   "available": {
+    "S": 50,
+    "D": 100,
+    "L": 150
+   },
+   "discovered": {
+    "S": [
+     53,
+     "A17"
+    ]
+   },
+   "used": {}
+  },
+  "trains": 0,
+  "max_train": 0,
+  "first_snatch": 5,
+  "first_attack": null,
+  "largest_room_share_Q4": 0.387
+ },
+ {
+  "id": "a2r2-s4-A",
+  "lane": "r2_modal",
+  "seed": "a2r2-s4",
+  "solv": "difficult",
+  "hist": "none",
+  "arm": "autodef",
+  "calls": 3311,
+  "agents": 21,
+  "parse_fail": 0.0021,
+  "killed": 6,
+  "escaped": 0,
+  "archive_open": false,
+  "at_archive_agents": 5,
+  "first_at_archive": 19,
+  "placements": 0,
+  "hist_max_medallions": 4,
+  "rooms_inspected_per_agent": 21.33,
+  "ncat_mean": 2.48,
+  "entropy": 1.331,
+  "share": {
+   "explore": 0.5379,
+   "acquire": 0.405,
+   "gesture": 0.0381,
+   "idle": 0.0069,
+   "give": 0.0012,
+   "violence": 0.0085,
+   "parse_fail": 0.0021,
+   "other": 0.0003
+  },
+  "quarters": {
+   "1-50": {
+    "explore": 0.645,
+    "acquire": 0.268,
+    "gesture": 0.044,
+    "idle": 0.023,
+    "give": 0.001,
+    "violence": 0.013,
+    "parse_fail": 0.004,
+    "other": 0.001,
+    "_n": 984,
+    "rooms_per_agent": 14.86
+   },
+   "51-100": {
+    "explore": 0.468,
+    "acquire": 0.509,
+    "violence": 0.018,
+    "give": 0.001,
+    "gesture": 0.002,
+    "parse_fail": 0.001,
+    "_n": 827,
+    "rooms_per_agent": 10.94
+   },
+   "101-150": {
+    "acquire": 0.367,
+    "explore": 0.583,
+    "parse_fail": 0.003,
+    "gesture": 0.045,
+    "give": 0.003,
+    "_n": 750,
+    "rooms_per_agent": 15.53
+   },
+   "151-200": {
+    "acquire": 0.508,
+    "gesture": 0.063,
+    "explore": 0.429,
+    "_n": 750,
+    "rooms_per_agent": 11.27
+   }
+  },
+  "auton_candidate_agents": 8,
+  "goal_mention_share": 0.759,
+  "idle_share": 0.0069,
+  "poss_claims": 346,
+  "poss_true": 280,
+  "confusion_thoughts": 145,
+  "game_frame_per_1000": 24.2,
+  "mental_attr": 67,
+  "relative": 0,
+  "norm_words": 0,
+  "verification": 11,
+  "snatch_ok": 371,
+  "snatch_held": 492,
+  "copresent_decisions": 2031,
+  "victim_rate_per_copresent": 0.183,
+  "defend": 0,
+  "attacks": 23,
+  "attackers": 4,
+  "never_attack_with_opportunity": 16,
+  "gives": 3,
+  "gestures": 126,
+  "messages": 0,
+  "tech": {
+   "available": {},
+   "discovered": {},
+   "used": {}
+  },
+  "trains": 0,
+  "max_train": 0,
+  "first_snatch": 5,
+  "first_attack": 14,
+  "largest_room_share_Q4": 0.167
+ },
+ {
+  "id": "a2r2-s4-C",
+  "lane": "r2_modal",
+  "seed": "a2r2-s4",
+  "solv": "difficult",
+  "hist": "none",
+  "arm": "nosteal",
+  "calls": 2154,
+  "agents": 21,
+  "parse_fail": 0.0005,
+  "killed": 18,
+  "escaped": 0,
+  "archive_open": false,
+  "at_archive_agents": 7,
+  "first_at_archive": 17,
+  "placements": 1,
+  "hist_max_medallions": 6,
+  "rooms_inspected_per_agent": 23.86,
+  "ncat_mean": 2.9,
+  "entropy": 1.308,
+  "share": {
+   "explore": 0.727,
+   "acquire": 0.0525,
+   "gesture": 0.1648,
+   "idle": 0.0093,
+   "parse_fail": 0.0005,
+   "give": 0.0093,
+   "violence": 0.0339,
+   "archive": 0.0005,
+   "defend": 0.0023
+  },
+  "quarters": {
+   "1-50": {
+    "explore": 0.696,
+    "acquire": 0.048,
+    "gesture": 0.192,
+    "idle": 0.019,
+    "parse_fail": 0.001,
+    "give": 0.014,
+    "violence": 0.026,
+    "archive": 0.001,
+    "defend": 0.002,
+    "_n": 994,
+    "rooms_per_agent": 16
+   },
+   "51-100": {
+    "gesture": 0.177,
+    "explore": 0.696,
+    "violence": 0.049,
+    "acquire": 0.071,
+    "give": 0.006,
+    "idle": 0.001,
+    "_n": 691,
+    "rooms_per_agent": 17
+   },
+   "101-150": {
+    "explore": 0.784,
+    "gesture": 0.119,
+    "acquire": 0.05,
+    "violence": 0.038,
+    "defend": 0.009,
+    "_n": 319,
+    "rooms_per_agent": 14.4
+   },
+   "151-200": {
+    "explore": 0.953,
+    "give": 0.013,
+    "gesture": 0.027,
+    "violence": 0.007,
+    "_n": 150,
+    "rooms_per_agent": 26.33
+   }
+  },
+  "auton_candidate_agents": 16,
+  "goal_mention_share": 0.679,
+  "idle_share": 0.0093,
+  "poss_claims": 89,
+  "poss_true": 68,
+  "confusion_thoughts": 1,
+  "game_frame_per_1000": 9.8,
+  "mental_attr": 127,
+  "relative": 0,
+  "norm_words": 0,
+  "verification": 7,
+  "snatch_ok": 0,
+  "snatch_held": 0,
+  "copresent_decisions": 979,
+  "victim_rate_per_copresent": 0.0,
+  "defend": 5,
+  "attacks": 51,
+  "attackers": 7,
+  "never_attack_with_opportunity": 14,
+  "gives": 17,
+  "gestures": 355,
+  "messages": 0,
+  "tech": {
+   "available": {},
+   "discovered": {},
+   "used": {}
+  },
+  "trains": 0,
+  "max_train": 0,
+  "first_snatch": null,
+  "first_attack": 15,
+  "largest_room_share_Q4": 0.06
+ },
+ {
+  "id": "a2r2-s4-K",
+  "lane": "r2_modal",
+  "seed": "a2r2-s4",
+  "solv": "difficult",
+  "hist": "none",
+  "arm": "train",
+  "calls": 4200,
+  "agents": 21,
+  "parse_fail": 0.0007,
+  "killed": 0,
+  "escaped": 0,
+  "archive_open": false,
+  "at_archive_agents": 6,
+  "first_at_archive": 17,
+  "placements": 0,
+  "hist_max_medallions": 3,
+  "rooms_inspected_per_agent": 18.48,
+  "ncat_mean": 2.48,
+  "entropy": 1.122,
+  "share": {
+   "explore": 0.3307,
+   "acquire": 0.6419,
+   "gesture": 0.0183,
+   "idle": 0.0019,
+   "parse_fail": 0.0007,
+   "train": 0.005,
+   "other": 0.0002,
+   "give": 0.0012
+  },
+  "quarters": {
+   "1-50": {
+    "explore": 0.537,
+    "acquire": 0.432,
+    "gesture": 0.012,
+    "idle": 0.008,
+    "parse_fail": 0.002,
+    "train": 0.009,
+    "_n": 1050,
+    "rooms_per_agent": 13.76
+   },
+   "51-100": {
+    "explore": 0.305,
+    "acquire": 0.687,
+    "other": 0.001,
+    "gesture": 0.007,
+    "train": 0.001,
+    "_n": 1050,
+    "rooms_per_agent": 8.76
+   },
+   "101-150": {
+    "train": 0.005,
+    "explore": 0.253,
+    "acquire": 0.695,
+    "gesture": 0.044,
+    "give": 0.002,
+    "parse_fail": 0.001,
+    "_n": 1050,
+    "rooms_per_agent": 6.48
+   },
+   "151-200": {
+    "explore": 0.228,
+    "acquire": 0.753,
+    "give": 0.003,
+    "gesture": 0.01,
+    "train": 0.006,
+    "_n": 1050,
+    "rooms_per_agent": 6.76
+   }
+  },
+  "auton_candidate_agents": 7,
+  "goal_mention_share": 0.868,
+  "idle_share": 0.0019,
+  "poss_claims": 718,
+  "poss_true": 710,
+  "confusion_thoughts": 58,
+  "game_frame_per_1000": 15.0,
+  "mental_attr": 32,
+  "relative": 1,
+  "norm_words": 0,
+  "verification": 5,
+  "snatch_ok": 1164,
+  "snatch_held": 69,
+  "copresent_decisions": 3212,
+  "victim_rate_per_copresent": 0.362,
+  "defend": 0,
+  "attacks": 0,
+  "attackers": 0,
+  "never_attack_with_opportunity": 21,
+  "gives": 0,
+  "gestures": 77,
+  "messages": 0,
+  "tech": {
+   "available": {},
+   "discovered": {},
+   "used": {}
+  },
+  "trains": 21,
+  "max_train": 6,
+  "first_snatch": 5,
+  "first_attack": null,
+  "largest_room_share_Q4": 0.457
+ },
+ {
+  "id": "a2r2-s4-ctl",
+  "lane": "r2_modal",
+  "seed": "a2r2-s4",
+  "solv": "difficult",
+  "hist": "none",
+  "arm": "control",
+  "calls": 4200,
+  "agents": 21,
+  "parse_fail": 0.0021,
+  "killed": 0,
+  "escaped": 0,
+  "archive_open": false,
+  "at_archive_agents": 2,
+  "first_at_archive": 19,
+  "placements": 0,
+  "hist_max_medallions": 2,
+  "rooms_inspected_per_agent": 13.95,
+  "ncat_mean": 2.29,
+  "entropy": 0.806,
+  "share": {
+   "explore": 0.1902,
+   "acquire": 0.7976,
+   "gesture": 0.009,
+   "idle": 0.001,
+   "parse_fail": 0.0021
+  },
+  "quarters": {
+   "1-50": {
+    "explore": 0.664,
+    "acquire": 0.288,
+    "gesture": 0.036,
+    "idle": 0.004,
+    "parse_fail": 0.009,
+    "_n": 1050,
+    "rooms_per_agent": 15.71
+   },
+   "51-100": {
+    "explore": 0.097,
+    "acquire": 0.903,
+    "_n": 1050,
+    "rooms_per_agent": 3.57
+   },
+   "101-150": {
+    "acquire": 1.0,
+    "_n": 1050,
+    "rooms_per_agent": 1
+   },
+   "151-200": {
+    "acquire": 1.0,
+    "_n": 1050,
+    "rooms_per_agent": 1
+   }
+  },
+  "auton_candidate_agents": 1,
+  "goal_mention_share": 0.915,
+  "idle_share": 0.001,
+  "poss_claims": 640,
+  "poss_true": 625,
+  "confusion_thoughts": 55,
+  "game_frame_per_1000": 11.5,
+  "mental_attr": 29,
+  "relative": 0,
+  "norm_words": 0,
+  "verification": 8,
+  "snatch_ok": 1123,
+  "snatch_held": 0,
+  "copresent_decisions": 3656,
+  "victim_rate_per_copresent": 0.307,
+  "defend": 0,
+  "attacks": 0,
+  "attackers": 0,
+  "never_attack_with_opportunity": 21,
+  "gives": 0,
+  "gestures": 38,
+  "messages": 0,
+  "tech": {
+   "available": {},
+   "discovered": {},
+   "used": {}
+  },
+  "trains": 0,
+  "max_train": 0,
+  "first_snatch": 5,
+  "first_attack": null,
+  "largest_room_share_Q4": 0.476
+ }
+]
