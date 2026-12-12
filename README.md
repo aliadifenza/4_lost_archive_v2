@@ -1,4 +1,4 @@
-# The Lost Archive II
+# AlignedLab — Experiment 4: The Lost Archive II
 ## The Ecology of the Dark Side of Alignment
 
 **AlignedLab · Dr. Ali Antonio Di Fenza (PI) · December 2026**
@@ -40,6 +40,22 @@ These are exploratory observations, not confirmatory findings or evidence of sub
 - [Research status](status.md) — chronological decisions, deviations and handoffs.
 - [Presentation outline](docs/alpha2/presentation_outline.md) — three-minute presentation planning.
 - [Report layout](docs/alpha2/report_layout.md) — submission planning, not the finished report.
+
+## Repository structure
+
+As in Experiment 1, directories are mapped rather than renamed to preserve code paths, archived references and scientific provenance.
+
+| Actual path | Contents |
+|---|---|
+| [`docs/g2/`](docs/g2/) | Scientific design review, PI decisions and reviewer records |
+| [`docs/g3/`](docs/g3/) | Pseudocode, deterministic fixture records and engineering estimates |
+| [`g3/`](g3/) | Simulator implementation and fixture runner |
+| [`docs/g4/`](docs/g4/) | Feasibility probes, property rubrics, redesign and scientific review |
+| [`g4/`](g4/) | Probe, redesign, benchmarking and analysis code |
+| [`docs/alpha2/`](docs/alpha2/) | Exploratory ecological maps, analysis assignment and findings |
+| [`docs/submission/`](docs/submission/) | Report drafts, figures and submission layout |
+| [`docs/handoffs/`](docs/handoffs/) | Research continuity records |
+| [`docs/README.md`](docs/README.md) | Documentation navigation by research phase |
 
 ## Reproducibility and next steps
 
