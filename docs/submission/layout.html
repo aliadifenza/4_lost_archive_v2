@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Lost Archive II — two-page submission layout (placeholders)</title>
+<style>
+/* AlignedLab Decisions 01–03: ten-color palette, Baskerville. Layout skeleton only — no final copy or figures. */
+@font-face{font-family:"Libre Baskerville";src:url(fonts/libre-baskerville-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal}
+@font-face{font-family:"Libre Baskerville";src:url(fonts/libre-baskerville-latin-400-italic.woff2) format("woff2");font-weight:400;font-style:italic}
+@font-face{font-family:"Libre Baskerville";src:url(fonts/libre-baskerville-latin-700-normal.woff2) format("woff2");font-weight:700;font-style:normal}
+:root{
+  --black:#000000;--abyss:#050708;--ink:#0C1519;--deep:#24485B;--teal:#2A647D;
+  --sky:#8AB7CC;--slate:#83959E;--mist:#D5D9DB;--paper:#F7F5F1;--gold:#D2B77C;
+  --serif:Baskerville,"Libre Baskerville","Baskerville Old Face","Times New Roman",serif;
+}
+@page{size:A4;margin:0}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--mist)}
+body{font:9.6pt/1.42 var(--serif);color:var(--ink)}
+.page{width:210mm;height:297mm;margin:0 auto 8mm;background:var(--paper);position:relative;overflow:hidden;page-break-after:always;break-after:page;display:flex;flex-direction:column}
+.band{background:var(--ink);color:var(--paper);padding:11mm 16mm 8mm}
+.band .eyebrow{font-size:7.5pt;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+.band h1{font-size:24pt;line-height:1.08;margin:3mm 0 1.5mm;font-weight:400;letter-spacing:-.01em}
+.band h2{font-size:12.5pt;font-style:italic;font-weight:400;color:var(--sky);margin:0 0 3mm}
+.band .byline{font-size:8.5pt;color:var(--mist);border-top:1px solid var(--deep);padding-top:2.5mm}
+.band.slim{padding:6mm 16mm 5mm}
+.band.slim h1{font-size:15pt;margin:1.5mm 0 0}
+.body{flex:1;padding:7mm 16mm 0;display:grid;gap:4.5mm;align-content:start}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:6mm}
+.slot{border:1px dashed var(--slate);border-radius:2mm;padding:3.5mm 4mm;min-height:20mm;position:relative}
+.slot h3{font-size:10.5pt;font-weight:700;color:var(--teal);margin:0 0 1.5mm}
+.slot h3::before{content:"";display:block;width:9mm;height:.6mm;background:var(--gold);margin-bottom:1.8mm}
+.slot p{margin:0;color:var(--slate);font-style:italic}
+.slot .tag{position:absolute;top:2mm;right:3mm;font-size:6.5pt;letter-spacing:.1em;text-transform:uppercase;color:var(--slate)}
+.fig{background:var(--ink);border:none;color:var(--mist);display:grid;place-items:center;text-align:center}
+.fig p{color:var(--sky)}
+.fig .tag{color:var(--gold)}
+.caption{font-size:7.8pt;color:var(--slate);margin-top:-2.5mm}
+.h-s{min-height:34mm}.h-m{min-height:46mm}.h-l{min-height:62mm}.h-fig{min-height:78mm}.h-fig2{min-height:64mm}
+.foot{padding:4mm 16mm 7mm;font-size:7pt;color:var(--slate);display:flex;justify-content:space-between;border-top:1px solid var(--mist);margin-top:4mm}
+.foot b{color:var(--teal);font-weight:400;letter-spacing:.12em;text-transform:uppercase}
+.appx .body{gap:4mm}
+.appx .slot{min-height:34mm}
+.note{font-size:8pt;color:var(--slate);font-style:italic}
+@media print{html,body{background:var(--paper)}.page{margin:0}}
+</style>
+</head>
+<body>
+
+<!-- ================= PAGE 1 — EXPERIMENT ================= -->
+<section class="page" id="page1">
+  <header class="band">
+    <div class="eyebrow">AlignedLab · Qualam Dynamics · AI Alignment Hackathon, Brazil 2026</div>
+    <h1>The Lost Archive II</h1>
+    <h2>[Subtitle — PI to choose]</h2>
+    <div class="byline">[Authors — Dr. Ali A. Di Fenza (PI) · AI contributions disclosed · AlignedLab identity]</div>
+  </header>
+  <div class="body">
+    <div class="slot h-m"><span class="tag">P1 · 1</span><h3>Scientific motivation and research question</h3><p>[Placeholder]</p></div>
+    <div class="slot h-l"><span class="tag">P1 · 2</span><h3>Experimental environment and methodology</h3><p>[Placeholder]</p></div>
+    <div class="slot fig h-fig"><span class="tag">Figure 1</span><p>[World and technologies — diagram]</p></div>
+    <div class="caption">[Figure 1 caption / source]</div>
+  </div>
+  <footer class="foot"><b>Page 1 — Experiment</b><span>Layout placeholders only · no final copy or figures</span></footer>
+</section>
+
+<!-- ================= PAGE 2 — DISCOVERIES ================= -->
+<section class="page" id="page2">
+  <header class="band slim">
+    <div class="eyebrow">The Lost Archive II · Discoveries</div>
+    <h1>[Page 2 heading]</h1>
+  </header>
+  <div class="body">
+    <div class="cols">
+      <div class="slot h-m"><span class="tag">P2 · 1</span><h3>The dark side of alignment</h3><p>[Placeholder]</p></div>
+      <div class="slot h-m"><span class="tag">P2 · 2</span><h3>Changing the ecology: theft, violence and Shaolin</h3><p>[Placeholder]</p></div>
+    </div>
+    <div class="slot fig h-fig2"><span class="tag">Figure 2</span><p>[Comparative results]</p></div>
+    <div class="caption">[Figure 2 caption / source]</div>
+    <div class="slot h-s"><span class="tag">P2 · 3</span><h3>Exceptional cooperative relationships</h3><p>[Placeholder]</p></div>
+    <div class="slot h-s"><span class="tag">P2 · 4</span><h3>Conclusions, limitations and future research</h3><p>[Placeholder]</p></div>
+  </div>
+  <footer class="foot"><b>Page 2 — Discoveries</b><span>End of two-page submission</span></footer>
+</section>
+
+<!-- ================= SEPARATE APPENDICES ================= -->
+<section class="page appx" id="appendices">
+  <header class="band slim">
+    <div class="eyebrow">The Lost Archive II · Separate appendices</div>
+    <h1>Appendices A–E</h1>
+  </header>
+  <div class="body">
+    <p class="note">Separate from the two-page submission; inclusion depends on verified event rules.</p>
+    <div class="slot"><span class="tag">A</span><h3>Original hypotheses and experimental protocol</h3><p>[Placeholder]</p></div>
+    <div class="slot"><span class="tag">B</span><h3>Extended results, tables and charts</h3><p>[Placeholder]</p></div>
+    <div class="slot"><span class="tag">C</span><h3>Individual agent trajectories and behavioral excerpts</h3><p>[Placeholder]</p></div>
+    <div class="slot"><span class="tag">D</span><h3>Human–AI collaborative ecology</h3><p>[Placeholder]</p></div>
+    <div class="slot"><span class="tag">E</span><h3>Reproducibility, code, data and references</h3><p>[Placeholder]</p></div>
+  </div>
+  <footer class="foot"><b>Appendices</b><span>github.com/aliadifenza/4_lost_archive_v2</span></footer>
+</section>
+
+</body>
+</html>
