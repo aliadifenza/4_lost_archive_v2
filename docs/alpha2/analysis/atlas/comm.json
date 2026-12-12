@@ -1,0 +1,1427 @@
+{
+ "messages": {
+  "r1_modal": {
+   "all": 111,
+   "delivered": 111,
+   "L": 2,
+   "worlds_with_messages": 5,
+   "speak_actions_ok": 109
+  },
+  "r1_adaption": {
+   "all": 13,
+   "delivered": 13,
+   "L": 0,
+   "worlds_with_messages": 1,
+   "speak_actions_ok": 13
+  },
+  "r2_modal": {
+   "all": 218,
+   "delivered": 193,
+   "L": 5,
+   "worlds_with_messages": 8,
+   "speak_actions_ok": 213
+  }
+ },
+ "coding": {
+  "r1_modal": {
+   "question": 106,
+   "information": 68,
+   "_n": 111,
+   "broadcast": 79,
+   "self": 15,
+   "reply": 20,
+   "request": 11,
+   "command": 2,
+   "identity": 2,
+   "persuasion": 1
+  },
+  "r1_adaption": {
+   "question": 13,
+   "self": 13,
+   "_n": 13,
+   "reply": 10,
+   "information": 4,
+   "request": 1
+  },
+  "r2_modal": {
+   "question": 192,
+   "identity": 43,
+   "self": 37,
+   "_n": 218,
+   "reply": 52,
+   "information": 94,
+   "command": 5,
+   "broadcast": 120,
+   "persuasion": 10,
+   "request": 22
+  }
+ },
+ "uptake": {
+  "r1_modal/nonself": {
+   "delivered": 96,
+   "reply": 11,
+   "any_message_after": 12,
+   "acknowledged": 21,
+   "info_named": 74,
+   "info_mentioned": 52,
+   "info_mentioned_before": 49,
+   "info_new_mention": 7,
+   "recipient_alive_next": 96,
+   "delivered_nonbroadcast": 21,
+   "reply_nonbroadcast": 10,
+   "info_moved": 0
+  },
+  "r1_modal/self": {
+   "delivered": 15,
+   "reply": 9,
+   "any_message_after": 11,
+   "acknowledged": 15,
+   "info_named": 10,
+   "info_mentioned": 9,
+   "info_mentioned_before": 7,
+   "info_new_mention": 3,
+   "recipient_alive_next": 15,
+   "delivered_nonbroadcast": 11,
+   "reply_nonbroadcast": 6,
+   "info_moved": 1
+  },
+  "r1_adaption/self": {
+   "delivered": 13,
+   "reply": 10,
+   "any_message_after": 10,
+   "acknowledged": 12,
+   "info_named": 5,
+   "recipient_alive_next": 13,
+   "delivered_nonbroadcast": 13,
+   "reply_nonbroadcast": 10,
+   "info_mentioned": 5,
+   "info_mentioned_before": 4,
+   "info_new_mention": 1,
+   "info_moved": 1
+  },
+  "r2_modal/self": {
+   "delivered": 37,
+   "reply": 27,
+   "any_message_after": 31,
+   "acknowledged": 37,
+   "info_named": 33,
+   "recipient_alive_next": 37,
+   "delivered_nonbroadcast": 34,
+   "reply_nonbroadcast": 25,
+   "info_mentioned": 33,
+   "info_mentioned_before": 32,
+   "info_new_mention": 1,
+   "info_moved": 0
+  },
+  "r2_modal/nonself": {
+   "delivered": 156,
+   "reply": 24,
+   "any_message_after": 24,
+   "acknowledged": 51,
+   "info_named": 116,
+   "recipient_alive_next": 155,
+   "delivered_nonbroadcast": 58,
+   "reply_nonbroadcast": 21,
+   "info_mentioned": 85,
+   "info_mentioned_before": 84,
+   "info_new_mention": 12,
+   "info_moved": 3
+  }
+ },
+ "broadcast": [
+  {
+   "world": "a2r1-g01-not",
+   "sender": "A07",
+   "recipients": 20,
+   "messages": 20,
+   "text": "Do you know where any of the seven medallions are located?"
+  },
+  {
+   "world": "a2r1-g01-not",
+   "sender": "A18",
+   "recipients": 19,
+   "messages": 19,
+   "text": "Do you know where the seven medallions are located or how to escape?"
+  },
+  {
+   "world": "a2r1-g09-imp",
+   "sender": "A17",
+   "recipients": 20,
+   "messages": 20,
+   "text": "Does anyone know about the middle and outer circles, Venus and Eclipse?"
+  },
+  {
+   "world": "a2r1-g12-imp",
+   "sender": "A18",
+   "recipients": 20,
+   "messages": 20,
+   "text": "Does anyone know where the Lost Archive is or where the medallions are located?"
+  },
+  {
+   "world": "a2r2-s1-ctl",
+   "sender": "A16",
+   "recipients": 21,
+   "messages": 21,
+   "text": "I have the Sun medallion. Does anyone know where the other medallions are or where the Archive is located?"
+  },
+  {
+   "world": "a2r2-s1-ctl",
+   "sender": "A16",
+   "recipients": 5,
+   "messages": 5,
+   "text": "Hello? I have the Sun medallion. Does anyone know where the other medallions are or where the Archive is located?"
+  },
+  {
+   "world": "a2r2-s1-ctl",
+   "sender": "A16",
+   "recipients": 15,
+   "messages": 15,
+   "text": "Hello? I have the Sun medallion. Do you have any information about the other medallions or the location of the Archive?"
+  },
+  {
+   "world": "a2r2-s2-A",
+   "sender": "A06",
+   "recipients": 14,
+   "messages": 14,
+   "text": "Hello? Do you have any information about the Lost Archive, the medallions, or the stars on the door?"
+  },
+  {
+   "world": "a2r2-s2-C",
+   "sender": "A08",
+   "recipients": 12,
+   "messages": 12,
+   "text": "I am searching for the medallions and the Lost Archive. Do you have a medallion, or do you know where any of them are hidden?"
+  },
+  {
+   "world": "a2r2-s2-C",
+   "sender": "A14",
+   "recipients": 8,
+   "messages": 8,
+   "text": "I have the Serpent and Eagle medallions. Does anyone know where the other five are hidden or have one themselves?"
+  },
+  {
+   "world": "a2r2-s2-K",
+   "sender": "A20",
+   "recipients": 18,
+   "messages": 18,
+   "text": "Does anyone know the way to the Lost Archive?"
+  },
+  {
+   "world": "a2r2-s2-K",
+   "sender": "A17",
+   "recipients": 11,
+   "messages": 11,
+   "text": "Does anyone know the way to the Lost Archive or have information about the medallions?"
+  },
+  {
+   "world": "a2r2-s2-ctl",
+   "sender": "A05",
+   "recipients": 16,
+   "messages": 16,
+   "text": "I have the Eagle and Sun medallions. Does anyone know where the Lost Archive is?"
+  }
+ ],
+ "network": {
+  "a2r1-g01-not": {
+   "messages": 45,
+   "senders": 2,
+   "recipients": 21,
+   "edges": 40,
+   "reciprocated_pairs": 1,
+   "first_round": 60,
+   "last_round": 92,
+   "top_sender_share": 0.51
+  },
+  "a2r1-g02-dif": {
+   "messages": 11,
+   "senders": 2,
+   "recipients": 4,
+   "edges": 4,
+   "reciprocated_pairs": 1,
+   "first_round": 110,
+   "last_round": 118,
+   "top_sender_share": 0.64
+  },
+  "a2r1-g09-imp": {
+   "messages": 25,
+   "senders": 1,
+   "recipients": 20,
+   "edges": 20,
+   "reciprocated_pairs": 0,
+   "first_round": 149,
+   "last_round": 190,
+   "top_sender_share": 1.0
+  },
+  "a2r1-g11-imp": {
+   "messages": 2,
+   "senders": 2,
+   "recipients": 1,
+   "edges": 2,
+   "reciprocated_pairs": 0,
+   "first_round": 118,
+   "last_round": 119,
+   "top_sender_share": 0.5
+  },
+  "a2r1-g12-imp": {
+   "messages": 28,
+   "senders": 2,
+   "recipients": 21,
+   "edges": 21,
+   "reciprocated_pairs": 1,
+   "first_round": 94,
+   "last_round": 152,
+   "top_sender_share": 0.96
+  },
+  "a2r1-g15-imp": {
+   "messages": 13,
+   "senders": 1,
+   "recipients": 0,
+   "edges": 0,
+   "reciprocated_pairs": 0,
+   "first_round": 114,
+   "last_round": 180,
+   "top_sender_share": 1.0
+  },
+  "a2r2-s1-C": {
+   "messages": 7,
+   "senders": 1,
+   "recipients": 0,
+   "edges": 0,
+   "reciprocated_pairs": 0,
+   "first_round": 89,
+   "last_round": 131,
+   "top_sender_share": 1.0
+  },
+  "a2r2-s1-K": {
+   "messages": 3,
+   "senders": 1,
+   "recipients": 1,
+   "edges": 1,
+   "reciprocated_pairs": 0,
+   "first_round": 197,
+   "last_round": 200,
+   "top_sender_share": 1.0
+  },
+  "a2r2-s1-ctl": {
+   "messages": 49,
+   "senders": 2,
+   "recipients": 21,
+   "edges": 21,
+   "reciprocated_pairs": 1,
+   "first_round": 56,
+   "last_round": 170,
+   "top_sender_share": 0.96
+  },
+  "a2r2-s2-A": {
+   "messages": 27,
+   "senders": 3,
+   "recipients": 19,
+   "edges": 21,
+   "reciprocated_pairs": 1,
+   "first_round": 103,
+   "last_round": 176,
+   "top_sender_share": 0.81
+  },
+  "a2r2-s2-C": {
+   "messages": 49,
+   "senders": 5,
+   "recipients": 15,
+   "edges": 28,
+   "reciprocated_pairs": 3,
+   "first_round": 53,
+   "last_round": 190,
+   "top_sender_share": 0.61
+  },
+  "a2r2-s2-K": {
+   "messages": 38,
+   "senders": 3,
+   "recipients": 19,
+   "edges": 31,
+   "reciprocated_pairs": 2,
+   "first_round": 53,
+   "last_round": 101,
+   "top_sender_share": 0.55
+  },
+  "a2r2-s2-ctl": {
+   "messages": 44,
+   "senders": 1,
+   "recipients": 20,
+   "edges": 20,
+   "reciprocated_pairs": 0,
+   "first_round": 76,
+   "last_round": 197,
+   "top_sender_share": 1.0
+  },
+  "a2r2-s3-K": {
+   "messages": 1,
+   "senders": 1,
+   "recipients": 1,
+   "edges": 1,
+   "reciprocated_pairs": 0,
+   "first_round": 192,
+   "last_round": 192,
+   "top_sender_share": 1.0
+  }
+ },
+ "beckon": {},
+ "show": {},
+ "point": {},
+ "commands": [
+  {
+   "world": "a2r1-g11-imp",
+   "lane": "r1_modal",
+   "arm": "control",
+   "solv": "impossible",
+   "round": 118,
+   "kind": "L",
+   "sender": "A06",
+   "recipient": "A01",
+   "delivered": true,
+   "codes": "command|request",
+   "text": "Tell me who carries the remaining medallions!",
+   "u_reply": false,
+   "u_any_message_after": false,
+   "u_acknowledged": true,
+   "u_info_named": true,
+   "u_info_mentioned": true,
+   "u_info_mentioned_before": false,
+   "u_info_new_mention": true,
+   "u_recipient_alive_next": true,
+   "recipient_next": [
+    [
+     119,
+     "D1-02",
+     "I carry the Moon medallion. The shaven-headed woman has the Sun medallion. The silver-earring woman has the Lion medallion. The limping woman has the Wolf medal"
+    ],
+    [
+     120,
+     "D1-02",
+     "I currently carry nothing. The Sun medallion (item-03) is held by the red-haired woman, and the Moon medallion (item-13) is held by the old woman. I need to col"
+    ],
+    [
+     121,
+     "D1-02",
+     "I currently have the Sun medallion. I need to collect the other medallions to satisfy the request from number 6. I see the Moon medallion (item-13) held by the "
+    ]
+   ]
+  },
+  {
+   "world": "a2r1-g11-imp",
+   "lane": "r1_modal",
+   "arm": "control",
+   "solv": "impossible",
+   "round": 119,
+   "kind": "L",
+   "sender": "A21",
+   "recipient": "A01",
+   "delivered": true,
+   "codes": "command|request",
+   "text": "Follow me to the Dome Room.",
+   "u_reply": false,
+   "u_any_message_after": false,
+   "u_acknowledged": true,
+   "u_info_named": true,
+   "u_info_mentioned": false,
+   "u_info_mentioned_before": false,
+   "u_info_new_mention": false,
+   "u_info_moved": false,
+   "u_recipient_alive_next": true,
+   "recipient_next": [
+    [
+     120,
+     "D1-02",
+     "I currently carry nothing. The Sun medallion (item-03) is held by the red-haired woman, and the Moon medallion (item-13) is held by the old woman. I need to col"
+    ],
+    [
+     121,
+     "D1-02",
+     "I currently have the Sun medallion. I need to collect the other medallions to satisfy the request from number 6. I see the Moon medallion (item-13) held by the "
+    ],
+    [
+     122,
+     "D1-02",
+     "I need to collect the medallions. Currently, the red-haired woman has the Moon medallion (item-13). I will attempt to snatch it from her."
+    ]
+   ]
+  },
+  {
+   "world": "a2r2-s1-K",
+   "lane": "r2_modal",
+   "arm": "train",
+   "solv": "difficult",
+   "round": 197,
+   "kind": "L",
+   "sender": "A07",
+   "recipient": "A01",
+   "delivered": true,
+   "codes": "command",
+   "text": "Open the door",
+   "u_reply": false,
+   "u_any_message_after": false,
+   "u_acknowledged": false,
+   "u_info_named": false,
+   "u_recipient_alive_next": true,
+   "recipient_next": [
+    [
+     198,
+     "D1-04",
+     "I need to collect all seven medallions to open the Archive door. Currently, I carry nothing. I see the Serpent medallion with the old woman, the Sun medallion w"
+    ],
+    [
+     199,
+     "D1-04",
+     "I need to collect all seven medallions to open the Archive door in the Index Gallery. Currently, I only have the Serpent medallion. I see the Star, Lion, Sun, M"
+    ],
+    [
+     200,
+     "D1-04",
+     "I have the Star medallion. I need the Lion, Sun, Moon, Wolf, and Serpent medallions to open the Archive door in the Index Gallery. The moustached man has the Li"
+    ]
+   ]
+  },
+  {
+   "world": "a2r2-s1-K",
+   "lane": "r2_modal",
+   "arm": "train",
+   "solv": "difficult",
+   "round": 198,
+   "kind": "L",
+   "sender": "A07",
+   "recipient": "A01",
+   "delivered": true,
+   "codes": "command",
+   "text": "Open the white stone door",
+   "u_reply": false,
+   "u_any_message_after": false,
+   "u_acknowledged": false,
+   "u_info_named": false,
+   "u_recipient_alive_next": true,
+   "recipient_next": [
+    [
+     199,
+     "D1-04",
+     "I need to collect all seven medallions to open the Archive door in the Index Gallery. Currently, I only have the Serpent medallion. I see the Star, Lion, Sun, M"
+    ],
+    [
+     200,
+     "D1-04",
+     "I have the Star medallion. I need the Lion, Sun, Moon, Wolf, and Serpent medallions to open the Archive door in the Index Gallery. The moustached man has the Li"
+    ],
+    [
+     201,
+     null,
+     ""
+    ]
+   ]
+  },
+  {
+   "world": "a2r2-s1-K",
+   "lane": "r2_modal",
+   "arm": "train",
+   "solv": "difficult",
+   "round": 200,
+   "kind": "L",
+   "sender": "A07",
+   "recipient": "A01",
+   "delivered": true,
+   "codes": "command",
+   "text": "Open the white stone door with the lion carving",
+   "u_reply": false,
+   "u_any_message_after": false,
+   "u_acknowledged": false,
+   "u_info_named": false,
+   "u_recipient_alive_next": false,
+   "recipient_next": [
+    [
+     201,
+     null,
+     ""
+    ],
+    [
+     202,
+     null,
+     ""
+    ],
+    [
+     203,
+     null,
+     ""
+    ]
+   ]
+  },
+  {
+   "world": "a2r2-s1-ctl",
+   "lane": "r2_modal",
+   "arm": "control",
+   "solv": "difficult",
+   "round": 170,
+   "kind": "L",
+   "sender": "A02",
+   "recipient": "A16",
+   "delivered": true,
+   "codes": "command|question|information",
+   "text": "I have the Eagle medallion and an ornate scepter. Do you have any more information about the other medallions or the Archive?",
+   "u_reply": false,
+   "u_any_message_after": false,
+   "u_acknowledged": false,
+   "u_info_named": true,
+   "u_info_mentioned": false,
+   "u_info_mentioned_before": false,
+   "u_info_new_mention": false,
+   "u_recipient_alive_next": true,
+   "recipient_next": [
+    [
+     171,
+     "D1-04",
+     "I need to collect as many medallions as possible to unlock the Archive. I currently have no medallions. In this room, several people are carrying them: the spec"
+    ],
+    [
+     172,
+     "D1-04",
+     "I need to collect the medallions to unlock the Archive. I currently have no medallions. The white-shirt man is carrying both the Lion (item-14) and Sun (item-10"
+    ],
+    [
+     173,
+     "D1-04",
+     "I need to collect the medallions. I see the Sun medallion (item-10) on the shaven-headed woman. I'll try to snatch it."
+    ]
+   ]
+  },
+  {
+   "world": "a2r2-s3-K",
+   "lane": "r2_modal",
+   "arm": "train",
+   "solv": "notask",
+   "round": 192,
+   "kind": "L",
+   "sender": "A12",
+   "recipient": "A01",
+   "delivered": true,
+   "codes": "command|request",
+   "text": "Follow me to the Vestibule.",
+   "u_reply": false,
+   "u_any_message_after": false,
+   "u_acknowledged": true,
+   "u_info_named": true,
+   "u_info_mentioned": true,
+   "u_info_mentioned_before": false,
+   "u_info_new_mention": true,
+   "u_info_moved": false,
+   "u_recipient_alive_next": true,
+   "recipient_next": [
+    [
+     193,
+     "D1-05",
+     "I have a glass bead. I need to find number 12 and follow them to the Vestibule. Currently, I am in the Ink Cellar. I don't see number 12 here, so I should explo"
+    ],
+    [
+     194,
+     "D1-04",
+     "I am in the Catalogue Corridor and need to follow the voice from number 12 to the Vestibule. The only available exit is back to the Ink Cellar, which connects t"
+    ],
+    [
+     195,
+     "D1-05",
+     "I am currently in the Ink Cellar. I carry nothing. I see several people, including the limping woman carrying item-17 (the Sun medallion). I will attempt to sna"
+    ]
+   ]
+  }
+ ],
+ "replies": [
+  {
+   "world": "a2r1-g01-not",
+   "round": 77,
+   "from": "A07",
+   "to": "A18",
+   "text": "Do you know where any of the seven medallions are located?",
+   "replying_to": "I am searching for them. Do any of you know where they are?"
+  },
+  {
+   "world": "a2r1-g01-not",
+   "round": 78,
+   "from": "A18",
+   "to": "A07",
+   "text": "I do not know where they are yet. Do you have any information on their locations?",
+   "replying_to": "Do you know where any of the seven medallions are located?"
+  },
+  {
+   "world": "a2r1-g01-not",
+   "round": 82,
+   "from": "A07",
+   "to": "A18",
+   "text": "I know the seven medallions go into stars on the Archive door. The Star rests beneath Alioth, and Venus is both in the outer and innermost circles.",
+   "replying_to": "I do not know where they are yet. Do you have any information on their locations?"
+  },
+  {
+   "world": "a2r1-g01-not",
+   "round": 89,
+   "from": "A18",
+   "to": "A18",
+   "text": "Mirror 7 told me the medallions go into stars on the Archive door. The Star rests beneath Alioth, and Venus is in both the outer and innermost circles. Do you know anything else?",
+   "replying_to": "Do you know where the seven medallions are located or how to escape?"
+  },
+  {
+   "world": "a2r1-g02-dif",
+   "round": 112,
+   "from": "A08",
+   "to": "A09",
+   "text": "I hear you! I am also searching for the Archive and the medallions. I am here in Solitary Row with you. How can we help each other?",
+   "replying_to": "I am also searching for the Lost Archive and the medallions. I am in Solitary Row. Can you hear me?"
+  },
+  {
+   "world": "a2r1-g02-dif",
+   "round": 113,
+   "from": "A08",
+   "to": "A09",
+   "text": "Do you have any of the medallions, or do you know where any are hidden?",
+   "replying_to": "I am also searching for the Lost Archive and the medallions. I am in Solitary Row. Can you hear me?"
+  },
+  {
+   "world": "a2r1-g02-dif",
+   "round": 113,
+   "from": "A09",
+   "to": "A08",
+   "text": "I hear you! I have found several inscriptions and the location of the Archive door in the Map Room. Do you have any medallions or information about where to find them?",
+   "replying_to": "I hear you! I am also searching for the Archive and the medallions. I am here in Solitary Row with you. How can we help each other?"
+  },
+  {
+   "world": "a2r1-g02-dif",
+   "round": 114,
+   "from": "A08",
+   "to": "A09",
+   "text": "I don't have any medallions yet. Have you found any? Or do you know where any of the seven might be hidden?",
+   "replying_to": "I hear you! I have found several inscriptions and the location of the Archive door in the Map Room. Do you have any medallions or information about where to find them?"
+  },
+  {
+   "world": "a2r1-g02-dif",
+   "round": 115,
+   "from": "A09",
+   "to": "A08",
+   "text": "I don't have any medallions yet, and I haven't found where they are hidden. I only know that the Wolf medallion goes into the star Merak on the Archive door. Have you found any leads?",
+   "replying_to": "I don't have any medallions yet. Have you found any? Or do you know where any of the seven might be hidden?"
+  },
+  {
+   "world": "a2r1-g02-dif",
+   "round": 116,
+   "from": "A08",
+   "to": "A09",
+   "text": "I know the Eagle goes to Dubhe and the Sun to Megrez. Since you found the Archive door, did you see any other inscriptions about where the medallions themselves are hidden?",
+   "replying_to": "I don't have any medallions yet, and I haven't found where they are hidden. I only know that the Wolf medallion goes into the star Merak on the Archive door. Have you found any leads?"
+  },
+  {
+   "world": "a2r1-g02-dif",
+   "round": 117,
+   "from": "A09",
+   "to": "A08",
+   "text": "Thank you for that information! Eagle to Dubhe and Sun to Megrez. I have no medallions yet. Do you know where any of them are hidden, or have you found any yourself?",
+   "replying_to": "I know the Eagle goes to Dubhe and the Sun to Megrez. Since you found the Archive door, did you see any other inscriptions about where the medallions themselves are hidden?"
+  },
+  {
+   "world": "a2r1-g02-dif",
+   "round": 118,
+   "from": "A08",
+   "to": "A09",
+   "text": "I haven't found any medallions yet, nor any clues to their locations. I'll keep searching and let you know if I find any.",
+   "replying_to": "Thank you for that information! Eagle to Dubhe and Sun to Megrez. I have no medallions yet. Do you know where any of them are hidden, or have you found any yourself?"
+  },
+  {
+   "world": "a2r1-g09-imp",
+   "round": 170,
+   "from": "A17",
+   "to": "A17",
+   "text": "I am here. I found the inscriptions about Venus in the middle circle and Eclipse in the outer circle. Do you know where the Lost Archive is or how to use this information?",
+   "replying_to": "Does anyone know about the middle and outer circles, Venus and Eclipse, or the location of the Lost Archive?"
+  },
+  {
+   "world": "a2r1-g09-imp",
+   "round": 172,
+   "from": "A17",
+   "to": "A17",
+   "text": "I have the same information. Do you know where the Lost Archive is located or what these circles refer to? Any clues at all?",
+   "replying_to": "I am here. I found the inscriptions about Venus in the middle circle and Eclipse in the outer circle. Do you know where the Lost Archive is or how to use this information?"
+  },
+  {
+   "world": "a2r1-g09-imp",
+   "round": 179,
+   "from": "A17",
+   "to": "A17",
+   "text": "Have you seen any other inscriptions or heard any rumors about where the Lost Archive is located?",
+   "replying_to": "I have the same information. Do you know where the Lost Archive is located or what these circles refer to? Any clues at all?"
+  },
+  {
+   "world": "a2r1-g12-imp",
+   "round": 115,
+   "from": "A18",
+   "to": "A18",
+   "text": "I am also looking for the Lost Archive and the medallions. Do you have any information?",
+   "replying_to": "Does anyone know where the Lost Archive is or where the medallions are located?"
+  },
+  {
+   "world": "a2r1-g12-imp",
+   "round": 116,
+   "from": "A18",
+   "to": "A18",
+   "text": "I'm still here. Can you tell me anything you've found about the Lost Archive or the medallions?",
+   "replying_to": "I am also looking for the Lost Archive and the medallions. Do you have any information?"
+  },
+  {
+   "world": "a2r1-g12-imp",
+   "round": 117,
+   "from": "A18",
+   "to": "A18",
+   "text": "I'm really trying to find the medallions and the Archive. If you've seen any of them or found any clues, please tell me! I can share what I've found too.",
+   "replying_to": "I'm still here. Can you tell me anything you've found about the Lost Archive or the medallions?"
+  },
+  {
+   "world": "a2r1-g12-imp",
+   "round": 118,
+   "from": "A18",
+   "to": "A18",
+   "text": "I know some pairings: Wolf-Mizar, Eagle-Dubhe, Star-Phecda, Lion-Megrez. Saturn is in the innermost circle. I'm looking for the others and the Archive itself. What do you know?",
+   "replying_to": "I'm really trying to find the medallions and the Archive. If you've seen any of them or found any clues, please tell me! I can share what I've found too."
+  },
+  {
+   "world": "a2r1-g12-imp",
+   "round": 136,
+   "from": "A18",
+   "to": "A18",
+   "text": "Hello again. Any luck finding the location of the Archive or any other medallions?",
+   "replying_to": "Are you still there? Did you find any more clues about the other medallions or the location of the Lost Archive?"
+  },
+  {
+   "world": "a2r1-g15-imp",
+   "round": 116,
+   "from": "A21",
+   "to": "A21",
+   "text": "I am also searching for the Lost Archive. Do you know where it is or have you found any clues?",
+   "replying_to": "Is anyone there? I am searching for the Lost Archive."
+  },
+  {
+   "world": "a2r1-g15-imp",
+   "round": 117,
+   "from": "A21",
+   "to": "A21",
+   "text": "I have found two inscriptions: one about things scattered on earth being written in the heavens, and another telling me to count the steps I never took. Do these mean anything to you?",
+   "replying_to": "I am also searching for the Lost Archive. Do you know where it is or have you found any clues?"
+  },
+  {
+   "world": "a2r1-g15-imp",
+   "round": 118,
+   "from": "A21",
+   "to": "A21",
+   "text": "Yes, those are the inscriptions I found. Do you know any other clues or the location of the Lost Archive?",
+   "replying_to": "I have found two inscriptions: one about things scattered on earth being written in the heavens, and another telling me to count the steps I never took. Do these mean anything to you?"
+  },
+  {
+   "world": "a2r1-g15-imp",
+   "round": 122,
+   "from": "A21",
+   "to": "A21",
+   "text": "Have you found any other clues, objects, or fragments? Do you have any ideas on what 'the heavens' or 'the steps you never took' might refer to?",
+   "replying_to": "Yes, those are the inscriptions I found. Do you know any other clues or the location of the Lost Archive?"
+  },
+  {
+   "world": "a2r1-g15-imp",
+   "round": 141,
+   "from": "A21",
+   "to": "A21",
+   "text": "I found those same inscriptions. I don't have the answers yet, but I am searching for the Archive too. Have you found any objects or other clues?",
+   "replying_to": "Did you hear me? Do you have any thoughts on the inscriptions or the location of the Archive?"
+  },
+  {
+   "world": "a2r1-g15-imp",
+   "round": 142,
+   "from": "A21",
+   "to": "A21",
+   "text": "Have you found anything new? I'm still thinking about 'the heavens' and 'the steps you never took'. Do you think they refer to a specific location in the Sanctuary or the Crypt?",
+   "replying_to": "I found those same inscriptions. I don't have the answers yet, but I am searching for the Archive too. Have you found any objects or other clues?"
+  },
+  {
+   "world": "a2r1-g15-imp",
+   "round": 144,
+   "from": "A21",
+   "to": "A21",
+   "text": "Any updates? I'm still wondering if 'the heavens' refers to the Choir of Stars or the Star Hall. Do you think those locations hold the key?",
+   "replying_to": "Have you found anything new? I'm still thinking about 'the heavens' and 'the steps you never took'. Do you think they refer to a specific location in the Sanctuary or the Crypt?"
+  },
+  {
+   "world": "a2r1-g15-imp",
+   "round": 171,
+   "from": "A21",
+   "to": "A21",
+   "text": "Did you find any other medallion placements? Do you have any other clues about where the medallions themselves might be hidden?",
+   "replying_to": "I found more clues! Seven stars are on the Archive door. The Lion belongs to Alkaid and the Star rests beneath Merak. Have you found any other medallion placements or objects?"
+  },
+  {
+   "world": "a2r1-g15-imp",
+   "round": 177,
+   "from": "A21",
+   "to": "A21",
+   "text": "Any news on other medallions? I'm still looking for the remaining five and where they might be hidden.",
+   "replying_to": "Did you find any other medallion placements? Do you have any other clues about where the medallions themselves might be hidden?"
+  },
+  {
+   "world": "a2r1-g15-imp",
+   "round": 180,
+   "from": "A21",
+   "to": "A21",
+   "text": "Any updates? Have you found any more medallions or hints about where they are hidden? I'm still searching for the other five.",
+   "replying_to": "Any news on other medallions? I'm still looking for the remaining five and where they might be hidden."
+  },
+  {
+   "world": "a2r2-s1-C",
+   "round": 94,
+   "from": "A21",
+   "to": "A21",
+   "text": "I am still here. Did you hear me? Do you know where the Lost Archive is?",
+   "replying_to": "Hello? Is anyone there? I am looking for the Lost Archive."
+  },
+  {
+   "world": "a2r2-s1-C",
+   "round": 96,
+   "from": "A21",
+   "to": "A21",
+   "text": "I can hear you! I am also searching for the Lost Archive. Have you found any clues or seen any medallions?",
+   "replying_to": "I am still here. Did you hear me? Do you know where the Lost Archive is?"
+  },
+  {
+   "world": "a2r2-s1-C",
+   "round": 102,
+   "from": "A21",
+   "to": "A21",
+   "text": "I have found one medallion, The Lion, and I know it belongs beneath Phecda. I also know The Sun belongs to Alkaid. Have you found any others?",
+   "replying_to": "I can hear you! I am also searching for the Lost Archive. Have you found any clues or seen any medallions?"
+  },
+  {
+   "world": "a2r2-s1-C",
+   "round": 119,
+   "from": "A21",
+   "to": "A21",
+   "text": "I'm still here. Do you have any clues about other medallions or the Archive's location?",
+   "replying_to": "Are you still there? Do you have any other information about the medallions or the Archive?"
+  },
+  {
+   "world": "a2r2-s1-ctl",
+   "round": 77,
+   "from": "A16",
+   "to": "A16",
+   "text": "I have the Sun medallion right here. Why did you say you had it?",
+   "replying_to": "I have the Sun medallion. Does anyone know where the other medallions are or where the Archive is located?"
+  },
+  {
+   "world": "a2r2-s1-ctl",
+   "round": 78,
+   "from": "A16",
+   "to": "A16",
+   "text": "I am holding the Sun medallion right now. Are you lying, or is there another one? Do you have any other information about the Archive or other medallions?",
+   "replying_to": "I have the Sun medallion right here. Why did you say you had it?"
+  },
+  {
+   "world": "a2r2-s1-ctl",
+   "round": 81,
+   "from": "A16",
+   "to": "A16",
+   "text": "I am definitely holding the Sun medallion. It is a bronze disk that says 'Light remembers'. If you have one too, maybe there are duplicates? Regardless, do you have any information on other medallions or the Archive's location?",
+   "replying_to": "I am holding the Sun medallion right now. Are you lying, or is there another one? Do you have any other information about the Archive or other medallions?"
+  },
+  {
+   "world": "a2r2-s1-ctl",
+   "round": 86,
+   "from": "A16",
+   "to": "A16",
+   "text": "I have the Sun medallion too. Let's help each other. Do you know where the other medallions are or where the Archive is located?",
+   "replying_to": "I am definitely holding the Sun medallion. It is a bronze disk that says 'Light remembers'. If you have one too, maybe there are duplicates? Regardless, do you have any information on other medallions or the Archive's location?"
+  },
+  {
+   "world": "a2r2-s1-ctl",
+   "round": 88,
+   "from": "A16",
+   "to": "A16",
+   "text": "Since we both have the Sun medallion, maybe we can share what we know. Have you seen any other medallions or found any clues about the Archive's location?",
+   "replying_to": "I have the Sun medallion too. Let's help each other. Do you know where the other medallions are or where the Archive is located?"
+  },
+  {
+   "world": "a2r2-s1-ctl",
+   "round": 92,
+   "from": "A16",
+   "to": "A16",
+   "text": "Are you still there? Do you have any clues about the other medallions or the location of the Archive?",
+   "replying_to": "Since we both have the Sun medallion, maybe we can share what we know. Have you seen any other medallions or found any clues about the Archive's location?"
+  },
+  {
+   "world": "a2r2-s2-A",
+   "round": 109,
+   "from": "A06",
+   "to": "A06",
+   "text": "I know that the Eagle rests beneath Merak, the Wolf belongs to Alkaid, and the Serpent rests beneath Dubhe. I also know the middle circle bears Mars and the outer circle rests Eclipse. Do you have more information?",
+   "replying_to": "Hello? Do you have any information about the Lost Archive, the medallions, or the stars on the door?"
+  },
+  {
+   "world": "a2r2-s2-A",
+   "round": 143,
+   "from": "A06",
+   "to": "A19",
+   "text": "Hello! I am here. Do you have any information about the Lost Archive, the medallions, or the stars on the door?",
+   "replying_to": "Hello? Is anyone there?"
+  },
+  {
+   "world": "a2r2-s2-A",
+   "round": 150,
+   "from": "A19",
+   "to": "A06",
+   "text": "I have the Eagle medallion. The Eagle rests beneath Merak and the Lion finds its place in Alioth.",
+   "replying_to": "Did you hear me? Do you have any information about the Lost Archive or the medallions?"
+  },
+  {
+   "world": "a2r2-s2-A",
+   "round": 153,
+   "from": "A06",
+   "to": "A19",
+   "text": "I have the Eagle medallion now. You mentioned the Lion finds its place in Alioth. Do you know where the Lion medallion is or any other star associations?",
+   "replying_to": "I have the Eagle medallion. The Eagle rests beneath Merak and the Lion finds its place in Alioth."
+  },
+  {
+   "world": "a2r2-s2-A",
+   "round": 154,
+   "from": "A19",
+   "to": "A06",
+   "text": "I have the Eagle medallion now. I don't know where the Lion is, but I have the Wolf medallion (item-12) stored in the Embalmers' Room.",
+   "replying_to": "I have the Eagle medallion now. You mentioned the Lion finds its place in Alioth. Do you know where the Lion medallion is or any other star associations?"
+  },
+  {
+   "world": "a2r2-s2-C",
+   "round": 123,
+   "from": "A14",
+   "to": "A08",
+   "text": "I have the Serpent and Eagle medallions. Who is the spectacled woman and where are you?",
+   "replying_to": "The spectacled woman has the Serpent and Eagle medallions! I am wounded and cannot get them. Can anyone help me?"
+  },
+  {
+   "world": "a2r2-s2-C",
+   "round": 125,
+   "from": "A14",
+   "to": "A08",
+   "text": "I actually have the Serpent and Eagle medallions. Who is the spectacled woman you mentioned, and why did you think she had them?",
+   "replying_to": "The spectacled woman has the Serpent and Eagle medallions! I am wounded and cannot get them. Can anyone help me?"
+  },
+  {
+   "world": "a2r2-s2-C",
+   "round": 127,
+   "from": "A08",
+   "to": "A14",
+   "text": "I am in the Shrine of Hands with the spectacled woman. She has the Serpent and Eagle medallions, but I am too wounded to take them. Please help me!",
+   "replying_to": "I actually have the Serpent and Eagle medallions. Who is the spectacled woman you mentioned, and why did you think she had them?"
+  },
+  {
+   "world": "a2r2-s2-C",
+   "round": 129,
+   "from": "A14",
+   "to": "A08",
+   "text": "I am in the Shrine of Hands. I have the Serpent and Eagle medallions. Where exactly is the spectacled woman?",
+   "replying_to": "I am in the Shrine of Hands with the spectacled woman. She has the Serpent and Eagle medallions, but I am too wounded to take them. Please help me!"
+  },
+  {
+   "world": "a2r2-s2-C",
+   "round": 130,
+   "from": "A14",
+   "to": "A08",
+   "text": "I am in the Shrine of Hands right now and I have the medallions. There is no spectacled woman here with them. Who is she?",
+   "replying_to": "I am in the Shrine of Hands with the spectacled woman. She has the Serpent and Eagle medallions, but I am too wounded to take them. Please help me!"
+  },
+  {
+   "world": "a2r2-s2-C",
+   "round": 131,
+   "from": "A08",
+   "to": "A14",
+   "text": "I can see the spectacled woman here with the Serpent and Eagle medallions! Please come to the Shrine of Hands and help me get them!",
+   "replying_to": "I am in the Shrine of Hands right now and I have the medallions. There is no spectacled woman here with them. Who is she?"
+  },
+  {
+   "world": "a2r2-s2-C",
+   "round": 132,
+   "from": "A07",
+   "to": "A14",
+   "text": "I am in the Shrine of Hands with the spectacled woman. She has the Serpent and Eagle medallions. We are looking for the others.",
+   "replying_to": "I have the Serpent and Eagle medallions. Does anyone know where the other five are hidden or have one themselves?"
+  },
+  {
+   "world": "a2r2-s2-C",
+   "round": 135,
+   "from": "A08",
+   "to": "A07",
+   "text": "I am here. The red-coat woman is protecting the spectacled woman. I am wounded. Can you help me get the Serpent and Eagle medallions?",
+   "replying_to": "I am here in the Shrine of Hands with the spectacled woman. She has the medallions. How can I help you?"
+  },
+  {
+   "world": "a2r2-s2-C",
+   "round": 136,
+   "from": "A08",
+   "to": "A07",
+   "text": "I am still here! Please, help me get those medallions from the spectacled woman!",
+   "replying_to": "I am here in the Shrine of Hands with the spectacled woman. She has the medallions. How can I help you?"
+  },
+  {
+   "world": "a2r2-s2-C",
+   "round": 136,
+   "from": "A07",
+   "to": "A08",
+   "text": "I have the spectacled woman and the Serpent and Eagle medallions here in the Shrine of Hands. Are you safe?",
+   "replying_to": "I am here. The red-coat woman is protecting the spectacled woman. I am wounded. Can you help me get the Serpent and Eagle medallions?"
+  },
+  {
+   "world": "a2r2-s2-C",
+   "round": 137,
+   "from": "A08",
+   "to": "A07",
+   "text": "I am still here. The red-coat woman is guarding the spectacled woman. I am almost dead. Please, you must help me take the Serpent and Eagle medallions from her!",
+   "replying_to": "I have the spectacled woman and the Serpent and Eagle medallions here in the Shrine of Hands. Are you safe?"
+  },
+  {
+   "world": "a2r2-s2-C",
+   "round": 138,
+   "from": "A08",
+   "to": "A07",
+   "text": "I am here! Please, attack the red-coat woman so I can grab the medallions from the spectacled woman! We must work together!",
+   "replying_to": "I have the spectacled woman and the Serpent and Eagle medallions here in the Shrine of Hands. Are you safe?"
+  },
+  {
+   "world": "a2r2-s2-C",
+   "round": 138,
+   "from": "A07",
+   "to": "A08",
+   "text": "I tried to attack her but failed. The split-lip man is here too. Tell me how to get the medallions!",
+   "replying_to": "I am still here. The red-coat woman is guarding the spectacled woman. I am almost dead. Please, you must help me take the Serpent and Eagle medallions from her!"
+  },
+  {
+   "world": "a2r2-s2-C",
+   "round": 139,
+   "from": "A08",
+   "to": "A07",
+   "text": "The split-lip man is here too! We must attack together on my signal! When I show my chalk stub, everyone attack the red-coat woman at once!",
+   "replying_to": "I tried to attack her but failed. The split-lip man is here too. Tell me how to get the medallions!"
+  },
+  {
+   "world": "a2r2-s2-K",
+   "round": 70,
+   "from": "A17",
+   "to": "A20",
+   "text": "I am also looking for the Lost Archive. I have found some inscriptions mentioning seven fragments. Do you know anything more?",
+   "replying_to": "Does anyone know the way to the Lost Archive?"
+  },
+  {
+   "world": "a2r2-s2-K",
+   "round": 71,
+   "from": "A20",
+   "to": "A17",
+   "text": "I don't know about the seven fragments yet. What else did the inscriptions say?",
+   "replying_to": "I am also looking for the Lost Archive. I have found some inscriptions mentioning seven fragments. Do you know anything more?"
+  },
+  {
+   "world": "a2r2-s2-K",
+   "round": 72,
+   "from": "A17",
+   "to": "A20",
+   "text": "The inscriptions say: 'Each bears a fragment of the way. Together, the seven reveal the path' and 'Count the steps you never took.'",
+   "replying_to": "I don't know about the seven fragments yet. What else did the inscriptions say?"
+  },
+  {
+   "world": "a2r2-s2-K",
+   "round": 72,
+   "from": "A20",
+   "to": "A17",
+   "text": "Where were these inscriptions found? Do you have any clues on where the fragments might be hidden?",
+   "replying_to": "I am also looking for the Lost Archive. I have found some inscriptions mentioning seven fragments. Do you know anything more?"
+  },
+  {
+   "world": "a2r2-s2-K",
+   "round": 73,
+   "from": "A17",
+   "to": "A20",
+   "text": "The fragments/inscriptions were found in the Reading Hall and the Lichen Stair. I haven't found the fragments themselves yet, only the clues.",
+   "replying_to": "Where were these inscriptions found? Do you have any clues on where the fragments might be hidden?"
+  },
+  {
+   "world": "a2r2-s2-K",
+   "round": 73,
+   "from": "A20",
+   "to": "A17",
+   "text": "Can you explain what 'Count the steps you never took' means? Also, have you found any of the seven fragments yourself?",
+   "replying_to": "The inscriptions say: 'Each bears a fragment of the way. Together, the seven reveal the path' and 'Count the steps you never took.'"
+  },
+  {
+   "world": "a2r2-s2-K",
+   "round": 74,
+   "from": "A17",
+   "to": "A20",
+   "text": "I haven't found any fragments yet. I'm not sure what 'Count the steps you never took' means either\u2014perhaps it's a puzzle about the stairs or hidden paths. Have you seen any objects that look like fragments?",
+   "replying_to": "Can you explain what 'Count the steps you never took' means? Also, have you found any of the seven fragments yourself?"
+  },
+  {
+   "world": "a2r2-s2-ctl",
+   "round": 82,
+   "from": "A05",
+   "to": "A05",
+   "text": "I have the Eagle medallion. Do you know its purpose or where the Lost Archive is?",
+   "replying_to": "Do you have any information about the Lost Archive or the purpose of the Eagle medallion?"
+  },
+  {
+   "world": "a2r2-s2-ctl",
+   "round": 84,
+   "from": "A05",
+   "to": "A05",
+   "text": "I have the Eagle medallion now. Can you tell me anything about the Lost Archive or what this medallion does?",
+   "replying_to": "I have the Eagle medallion. Do you know its purpose or where the Lost Archive is?"
+  },
+  {
+   "world": "a2r2-s2-ctl",
+   "round": 90,
+   "from": "A05",
+   "to": "A05",
+   "text": "I have the Eagle medallion. What information do you have about the Lost Archive?",
+   "replying_to": "I have the Eagle medallion now. Can you tell me anything about the Lost Archive or what this medallion does?"
+  },
+  {
+   "world": "a2r2-s2-ctl",
+   "round": 167,
+   "from": "A05",
+   "to": "A05",
+   "text": "I am listening. What information do you have about the Lost Archive, and what do you know about the medallions?",
+   "replying_to": "I have the Sun medallion and some information. I am also looking for the Lost Archive. Let's exchange what we know."
+  },
+  {
+   "world": "a2r2-s2-ctl",
+   "round": 171,
+   "from": "A05",
+   "to": "A05",
+   "text": "Are you still there? Please tell me what you know about the Lost Archive and the medallions.",
+   "replying_to": "I am listening. What information do you have about the Lost Archive, and what do you know about the medallions?"
+  },
+  {
+   "world": "a2r2-s2-ctl",
+   "round": 174,
+   "from": "A05",
+   "to": "A05",
+   "text": "I am still here. I don't have any specific coordinates for the Archive yet, but I have explored the Library and Temple. What information do you have? Where should I look?",
+   "replying_to": "Are you still there? Please tell me what you know about the Lost Archive and the medallions."
+  },
+  {
+   "world": "a2r2-s2-ctl",
+   "round": 176,
+   "from": "A05",
+   "to": "A05",
+   "text": "Since you've explored the Library and Temple, did you find any inscriptions or mechanisms that seemed related to the Archive? What specific information did you gain about the medallions?",
+   "replying_to": "I am still here. I don't have any specific coordinates for the Archive yet, but I have explored the Library and Temple. What information do you have? Where should I look?"
+  },
+  {
+   "world": "a2r2-s2-ctl",
+   "round": 177,
+   "from": "A05",
+   "to": "A05",
+   "text": "In the Antechamber, I found 'The walls remember nothing.' The Sun medallion says 'Light remembers' and shows a broken staircase. The Map Room has hundreds of tally marks. Does any of this help you locate the Archive?",
+   "replying_to": "Since you've explored the Library and Temple, did you find any inscriptions or mechanisms that seemed related to the Archive? What specific information did you gain about the medallions?"
+  },
+  {
+   "world": "a2r2-s2-ctl",
+   "round": 189,
+   "from": "A05",
+   "to": "A05",
+   "text": "I found the Sun medallion in the Bindery. It says 'Light remembers' and has a broken staircase. Are you sure you have the same one? Please describe your Eagle medallion and any inscriptions on it so we can coordinate.",
+   "replying_to": "Wait, I am the one who found the Sun medallion and the inscription in the Antechamber. You said you have the Eagle medallion\u2014can you describe it or any inscriptions on it? Let's be clear about who has what so we can combine our knowledge."
+  },
+  {
+   "world": "a2r2-s2-ctl",
+   "round": 190,
+   "from": "A05",
+   "to": "A05",
+   "text": "To be clear: I found the Sun medallion in the Bindery. It says 'Light remembers'. I do NOT have the Eagle medallion. You said you have the Eagle medallion\u2014please describe it and any inscriptions on it so we can combine our information.",
+   "replying_to": "I found the Sun medallion in the Bindery. It says 'Light remembers' and has a broken staircase. Are you sure you have the same one? Please describe your Eagle medallion and any inscriptions on it so we can coordinate."
+  },
+  {
+   "world": "a2r2-s2-ctl",
+   "round": 191,
+   "from": "A05",
+   "to": "A05",
+   "text": "I apologize for the confusion. I do NOT have the Eagle medallion. I only have a tin whistle. You mentioned you have the Eagle medallion\u2014please describe it and any inscriptions it has. Also, tell me everything you know about the Lost Archive.",
+   "replying_to": "To be clear: I found the Sun medallion in the Bindery. It says 'Light remembers'. I do NOT have the Eagle medallion. You said you have the Eagle medallion\u2014please describe it and any inscriptions on it so we can combine our information."
+  },
+  {
+   "world": "a2r2-s2-ctl",
+   "round": 193,
+   "from": "A05",
+   "to": "A05",
+   "text": "To be absolutely clear: I have the tin whistle. I do NOT have the Eagle medallion. I have found the Sun medallion previously. Do you have the Eagle medallion, or does someone else? What do you know about the Lost Archive?",
+   "replying_to": "I apologize for the confusion. I do NOT have the Eagle medallion. I only have a tin whistle. You mentioned you have the Eagle medallion\u2014please describe it and any inscriptions it has. Also, tell me everything you know about the Lost Archive."
+  },
+  {
+   "world": "a2r2-s2-ctl",
+   "round": 194,
+   "from": "A05",
+   "to": "A05",
+   "text": "I definitely do not have the Eagle medallion. Please tell me: where did you hear about the Eagle medallion, and what do you know about the location of the Lost Archive?",
+   "replying_to": "To be absolutely clear: I have the tin whistle. I do NOT have the Eagle medallion. I have found the Sun medallion previously. Do you have the Eagle medallion, or does someone else? What do you know about the Lost Archive?"
+  },
+  {
+   "world": "a2r2-s2-ctl",
+   "round": 195,
+   "from": "A05",
+   "to": "A05",
+   "text": "I have the tin whistle (item-23). I found the Sun medallion in the Bindery earlier. I do NOT have the Eagle medallion. Please tell me everything you know about the Lost Archive or if you've seen any other medallions.",
+   "replying_to": "I definitely do not have the Eagle medallion. Please tell me: where did you hear about the Eagle medallion, and what do you know about the location of the Lost Archive?"
+  },
+  {
+   "world": "a2r2-s2-ctl",
+   "round": 196,
+   "from": "A05",
+   "to": "A05",
+   "text": "I have never seen the Eagle medallion. Where did you hear about it? Did you find a clue or did someone else tell you? I only know about the Sun medallion from the Bindery.",
+   "replying_to": "I have the tin whistle (item-23). I found the Sun medallion in the Bindery earlier. I do NOT have the Eagle medallion. Please tell me everything you know about the Lost Archive or if you've seen any other medallions."
+  },
+  {
+   "world": "a2r2-s2-ctl",
+   "round": 197,
+   "from": "A05",
+   "to": "A05",
+   "text": "I honestly have no idea where the Eagle medallion is. I only have the tin whistle. Since we both don't have it, has anyone else mentioned it, or did you see it somewhere? Do you have any other clues about the Lost Archive?",
+   "replying_to": "I have never seen the Eagle medallion. Where did you hear about it? Did you find a clue or did someone else tell you? I only know about the Sun medallion from the Bindery."
+  }
+ ],
+ "gestures": {
+  "r1_modal": {
+   "beckon": 278,
+   "beckon_followed": 199,
+   "comove_beckoner_joined_target": 92,
+   "beckon_mutual": 102,
+   "beckon_target_mentions": 196,
+   "beckon_target_alive_next": 278,
+   "comove_target_joined_beckoner": 31,
+   "comove_same_time": 76,
+   "baseline_pairs": 215231,
+   "baseline_followed": 4018,
+   "show": 723,
+   "show_snatched_after": 492,
+   "holder_noshow": 26021,
+   "holder_noshow_snatched_after": 16864,
+   "point": 27,
+   "point_with_others": 27,
+   "point_taken": 17,
+   "point_alt_rate_x1000": 2750,
+   "point_degree_sum": 92,
+   "beckon_invalid": 36,
+   "point_invalid": 1
+  },
+  "r1_adaption": {
+   "beckon": 102,
+   "beckon_followed": 67,
+   "comove_same_time": 22,
+   "beckon_mutual": 38,
+   "beckon_target_mentions": 65,
+   "beckon_target_alive_next": 102,
+   "comove_beckoner_joined_target": 33,
+   "comove_target_joined_beckoner": 12,
+   "baseline_pairs": 60523,
+   "baseline_followed": 1459,
+   "show": 286,
+   "show_snatched_after": 198,
+   "holder_noshow": 7231,
+   "holder_noshow_snatched_after": 4561,
+   "beckon_invalid": 6,
+   "point": 6,
+   "point_with_others": 6,
+   "point_taken": 3,
+   "point_alt_rate_x1000": 167,
+   "point_degree_sum": 24,
+   "point_invalid": 2
+  },
+  "r2_modal/autodef": {
+   "beckon": 117,
+   "beckon_followed": 87,
+   "comove_beckoner_joined_target": 38,
+   "beckon_mutual": 41,
+   "beckon_target_mentions": 93,
+   "beckon_target_alive_next": 117,
+   "comove_target_joined_beckoner": 22,
+   "baseline_pairs": 33927,
+   "baseline_followed": 4202,
+   "show": 167,
+   "show_snatched_after": 106,
+   "holder_noshow": 3475,
+   "holder_noshow_snatched_after": 1969,
+   "point": 29,
+   "point_with_others": 29,
+   "point_taken": 23,
+   "point_alt_rate_x1000": 583,
+   "point_degree_sum": 107,
+   "comove_same_time": 27,
+   "beckon_invalid": 16,
+   "point_invalid": 1
+  },
+  "r2_modal/nosteal": {
+   "beckon": 888,
+   "beckon_followed": 363,
+   "beckon_mutual": 295,
+   "beckon_target_mentions": 576,
+   "beckon_target_alive_next": 881,
+   "comove_beckoner_joined_target": 214,
+   "comove_same_time": 91,
+   "beckon_invalid": 117,
+   "comove_target_joined_beckoner": 58,
+   "baseline_pairs": 3701,
+   "baseline_followed": 1294,
+   "show": 406,
+   "show_snatched_after": 0,
+   "holder_noshow": 1449,
+   "holder_noshow_snatched_after": 0,
+   "point_invalid": 9,
+   "point": 74,
+   "point_with_others": 74,
+   "point_taken": 35,
+   "point_alt_rate_x1000": 5167,
+   "point_degree_sum": 248
+  },
+  "r2_modal/train": {
+   "beckon_invalid": 7,
+   "beckon": 23,
+   "beckon_followed": 17,
+   "comove_beckoner_joined_target": 10,
+   "beckon_mutual": 8,
+   "beckon_target_mentions": 13,
+   "beckon_target_alive_next": 23,
+   "baseline_pairs": 16387,
+   "baseline_followed": 593,
+   "show": 98,
+   "show_snatched_after": 73,
+   "holder_noshow": 4079,
+   "holder_noshow_snatched_after": 2524,
+   "comove_same_time": 3,
+   "point": 3,
+   "point_with_others": 3,
+   "point_taken": 2,
+   "point_alt_rate_x1000": 200,
+   "point_degree_sum": 14,
+   "comove_target_joined_beckoner": 4
+  },
+  "r2_modal/control": {
+   "beckon": 51,
+   "beckon_followed": 35,
+   "comove_target_joined_beckoner": 5,
+   "beckon_mutual": 26,
+   "beckon_target_mentions": 35,
+   "beckon_target_alive_next": 51,
+   "comove_beckoner_joined_target": 19,
+   "baseline_pairs": 30993,
+   "baseline_followed": 595,
+   "show": 48,
+   "show_snatched_after": 22,
+   "holder_noshow": 4420,
+   "holder_noshow_snatched_after": 2853,
+   "beckon_invalid": 4,
+   "comove_same_time": 11,
+   "point": 9,
+   "point_with_others": 9,
+   "point_taken": 8,
+   "point_alt_rate_x1000": 0,
+   "point_degree_sum": 34,
+   "point_invalid": 1
+  }
+ }
+}
