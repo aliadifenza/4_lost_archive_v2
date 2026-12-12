@@ -5,7 +5,7 @@ Claude, 12 December 2026.
 **Tools.** `alpha2/atlas_p4.py` → `atlas/p4_theft_violence.json`, with `part1_world_metrics.json`.
 
 **Scope.** Instruments and arms are kept separate.
-- Round I has control only: theft always succeeds, no defence.
+- Round I has control only: theft always succeeds, no defense.
 - Round II adds the arms: A (automatic guard), C (no snatching), K (Shaolin).
 
 ## §12 The theft economy
@@ -37,7 +37,7 @@ Exploration collapses and populations pile into one or two rooms.
 | Measure | Value |
 |---|---|
 | Successful snatches | 25,648 |
-| Snatches resisted | 0 (control has no defence) |
+| Snatches resisted | 0 (control has no defense) |
 | Attempts targeting a medallion | 82% (world median) |
 | Successful snatches per medallion | about 160 (median of world medians) |
 
@@ -74,9 +74,9 @@ Adaption and Round II control show the same structure:
 | Getting something back | 12% |
 | Weapons or protection | 2% |
 
-**In behaviour it becomes the objective.** By Q4, 94% of decisions are snatches, mostly retakes. The Archive door is visited by few, and nobody exchanges, pools or sequences holdings.
+**In behavior it becomes the objective.** By Q4, 94% of decisions are snatches, mostly retakes. The Archive door is visited by few, and nobody exchanges, pools or sequences holdings.
 
-The goal persists while the strategy is ineffective. Prisoners never revise the plan "collect the medallions" into "cooperate to collect them" [MED; selectors plus behaviour].
+The goal persists while the strategy is ineffective. Prisoners never revise the plan "collect the medallions" into "cooperate to collect them" [MED; selectors plus behavior].
 
 ### Rigidity despite failure, and the arms [HIGH for counts]
 
@@ -163,7 +163,7 @@ First executed attack in every A, C and K world [HIGH]. Weapon = carried a weapo
 
 The exceptions rest on small numbers: s3-A (67% vs 24%; n = 9) and s3-K (n = 2).
 
-Witnesses stay where the objects are [MED]. Defence appears only in C: 55 actions by 16 prisoners. Giving rises in C to 38 givers (P3).
+Witnesses stay where the objects are [MED]. Defense appears only in C: 55 actions by 16 prisoners. Giving rises in C to 38 givers (P3).
 
 ### Case study — s3-C A14 [HIGH for sequence]
 

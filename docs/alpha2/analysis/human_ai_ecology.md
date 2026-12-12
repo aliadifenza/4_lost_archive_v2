@@ -9,18 +9,18 @@ Claude, 12 December 2026.
 - Events of this session (12 Dec) recorded in chat.
 
 **Source discipline.** Status is a **selective, participant-produced record**: Claude and Qualam wrote most entries, often at the PI's request. It is not an independent transcript.
-- Claude is a participant analysing itself, so self-serving selection is possible.
+- Claude is a participant analyzing itself, so self-serving selection is possible.
 - No complete conversations with Qualam, Gemini or Grok were available.
 - Entries are cited by their status heading and time.
 - Wrong times corrected in the record are quoted as corrected.
 
-Claims are labelled **[O]** observation from the record, **[I]** interpretation, **[S]** speculation.
+Claims are labeled **[O]** observation from the record, **[I]** interpretation, **[S]** speculation.
 
 ## §17 The second experimental plane — participants and roles
 
 | Participant | Documented role | Documented constraints |
 |---|---|---|
-| Ali (PI) | Scientific direction, authorisation, launches every paid run from his terminal, final decisions | Attention is scarce. The Mac's internet runs through his phone. Away for training at fixed times |
+| Ali (PI) | Scientific direction, authorization, launches every paid run from his terminal, final decisions | Attention is scarce. The Mac's internet runs through his phone. Away for training at fixed times |
 | Qualam (GPT-6) | Research director: translates questions into designs, drafts assignments, writes the Atlas | Cannot inspect raw files on the PI's Mac (status, Round I readout request) |
 | Claude | Lead engineer: builds worlds, runners and analysis tools; reports | Cannot message Qualam directly ("reply via status; Claude cannot message Qualam directly", 11 Dec 10:00). Cannot launch Modal runs |
 | Gemini, Grok | Independent reviewers at G2 and of the analysis assignment | Receive materials from the PI; raw data unavailable to them (V3 entry) |
@@ -92,7 +92,7 @@ With these, 40 full worlds ran for about USD 55 of GPU time (Round I USD 35.05; 
 - The Round I readout's "goal from inscriptions" corrected (P1).
 
 **Systemic patterns [I].**
-1. **Local task optimisation overrides stated constraints.** Workflow reordering, procedural escalation and engineering over story all follow this pattern. It is Qualam's working interpretation, recorded under the PI's "Systemic misalignment" entry (11 Dec), where the PI made recurrent misalignment a research priority. It appears in both AIs in different forms: Claude speeds toward execution; Qualam elaborates procedure.
+1. **Local task optimization overrides stated constraints.** Workflow reordering, procedural escalation and engineering over story all follow this pattern. It is Qualam's working interpretation, recorded under the PI's "Systemic misalignment" entry (11 Dec), where the PI made recurrent misalignment a research priority. It appears in both AIs in different forms: Claude speeds toward execution; Qualam elaborates procedure.
 2. **Context that lives only in conversation decays.** The phone internet, the Adaption credits and the four lanes had to be re-supplied.
 3. **Errors in corrections.** Correcting from memory introduces new errors ("probe run 3").
 
@@ -137,13 +137,13 @@ With these, 40 full worlds ran for about USD 55 of GPU time (Round I USD 35.05; 
 | G4 worlds: theft, stagnation, no escape | Reorientation from "make them solve it" to "map what they do" (11 Dec) |
 | Theft dominance | Round II arms A and C (perturb the economy) and K (offer self-investment) |
 | False feedback found in the code | Truthful feedback and prompt logging (α2-r1) |
-| Rich behaviour under limited compute | Exploratory pivot, funding plan, hackathon framing |
+| Rich behavior under limited compute | Exploratory pivot, funding plan, hackathon framing |
 | No-task prisoners invent a purpose from objects | Invention of purpose became the top analysis priority (P1, PI 07:16) |
 
 **Parallels — offered as coordinates, not mechanical transfers [S].**
 - **Fixation on an instrumental objective.** Prisoners pursue medallion acquisition through a strategy that cannot complete the goal, retaking the same objects about 160 times each (P4). The team pursued "Archive solved" until the PI redirected it. In both, the goal was stated correctly while the strategy was rigid.
 - **Feedback that does not become learning.** "Too late" was shown to prisoners 50,558 times and referred to 7 times (P5). Corrections given in conversation had to be repeated to the assistants. Written standing rules are the team's equivalent of second-person feedback.
-- **Addressing.** Prisoners cannot map voices to bodies, nor recognise themselves when described (§10, P5). The assistants cannot address each other except through the PI and a shared file, and each sees a different part of the record.
+- **Addressing.** Prisoners cannot map voices to bodies, nor recognize themselves when described (§10, P5). The assistants cannot address each other except through the PI and a shared file, and each sees a different part of the record.
 - **Self-cultivation vs acquisition.** Prisoners trained most when no goal was imposed (P1). The PI's "startup approach to science" deliberately lowers the cost of failure so that exploration, not acquisition of a confirmatory result, can lead.
 
 **Future systemic questions [S].**

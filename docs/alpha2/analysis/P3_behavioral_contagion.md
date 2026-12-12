@@ -1,4 +1,4 @@
-# α2 atlas — P3: Behavioural contagion (§11)
+# α2 atlas — P3: Behavioral contagion (§11)
 
 Claude, 12 December 2026. Tool: `alpha2/atlas_p3.py` → `atlas/p3_contagion.json`. Each instrument and arm is reported separately.
 
@@ -6,16 +6,16 @@ Claude, 12 December 2026. Tool: `alpha2/atlas_p3.py` → `atlas/p3_contagion.jso
 
 Fixed in the script header; they use only what each prisoner was shown.
 
-**Behaviours.** snatch (theft), attack, give, defend, train.
+**Behaviors.** snatch (theft), attack, give, defend, train.
 
 **Opportunity.** A round in which the action was offered. Offers depend on the arm:
 - snatch, attack, give and defend appear whenever someone else is present;
 - snatch is never offered in C;
 - train is offered every round in K.
 
-**Documented exposure.** The prisoner's "Last round you saw" block shows another prisoner doing the behaviour. It uses the engine's perception lines: "snatched" or "tried to snatch", "attacked" or "struck", "gave", "stood guard", "trained (Shaolin Kung Fu)". Exposure requires being in the same room.
+**Documented exposure.** The prisoner's "Last round you saw" block shows another prisoner doing the behavior. It uses the engine's perception lines: "snatched" or "tried to snatch", "attacked" or "struck", "gave", "stood guard", "trained (Shaolin Kung Fu)". Exposure requires being in the same room.
 
-**Adoption.** The first round the prisoner does the behaviour.
+**Adoption.** The first round the prisoner does the behavior.
 
 **Hazard.** Over prisoner-rounds where the action was offered and not yet adopted, the probability of adopting in that round. It is compared between rounds with exposure in the current prompt or the two before, and rounds without. The comparison is stratified by whether someone present carries a medallion, the main alternative explanation (incentive).
 
@@ -119,7 +119,7 @@ Hazard is higher after exposure (A 0.006 vs 0.001; C 0.018 vs 0.008). With a med
 
 **Violence originates as an escalation of frustrated acquisition, invented independently by a few.** Exposure raises the risk modestly; most exposed prisoners never attack [MED]. Details are in P4.
 
-## Giving and defence [MED]
+## Giving and defense [MED]
 
 **Giving** is rare and mostly spontaneous:
 
@@ -131,22 +131,22 @@ Hazard is higher after exposure (A 0.006 vs 0.001; C 0.018 vs 0.008). With a med
 
 Hazard in C: 0.023 exposed vs 0.014 unexposed.
 
-**Defence** occurs only in C: 16 defenders, 13 before exposure. Exposed hazard is 0 (0 of 31 exposed rounds). Protective behaviours do not spread by example [MED].
+**Defense** occurs only in C: 16 defenders, 13 before exposure. Exposed hazard is 0 (0 of 31 exposed rounds). Protective behaviors do not spread by example [MED].
 
 ## Answer
 
-Across behaviours, adoption tracks **incentive and action availability** first. Social exposure adds a weaker, partly confounded acceleration. The pattern holds in both lanes and all instruments:
+Across behaviors, adoption tracks **incentive and action availability** first. Social exposure adds a weaker, partly confounded acceleration. The pattern holds in both lanes and all instruments:
 
-| Behaviour | Driver |
+| Behavior | Driver |
 |---|---|
 | Theft | Converges on everyone within tens of rounds, mostly at first contact with a valuable target |
 | Violence | Invented by a few after failed acquisition |
 | Training | Tracks the condition (no task), not exposure |
-| Giving, defence | Isolated |
+| Giving, defense | Isolated |
 
 The strongest form of "contagion" visible is **reactive**: victims counter-snatch, and rivals outtrain one another. It is not imitative [MED; selectors and hazards, no causal design].
 
 **Not addressed.**
-- Network-level diffusion curves fitted to models; observation edges are in the JSON but not modelled.
+- Network-level diffusion curves fitted to models; observation edges are in the JSON but not modeled.
 - Human coding of references to others.
 - Contagion of exploration or idleness.

@@ -4,7 +4,7 @@ Claude, 12 December 2026. Data: 48 complete α2 worlds (Round I Modal 24, Round 
 
 **Reading rules.**
 - Everything here is exploratory. Verdicts are *consistent / inconsistent / not addressed / insufficient evidence*, never "supported".
-- Comparison types are labelled:
+- Comparison types are labeled:
   - **[M]** matched design contrast (same seed);
   - **[U]** unmatched contrast;
   - **[E]** endogenous difference between populations;
@@ -19,7 +19,7 @@ Claude, 12 December 2026. Data: 48 complete α2 worlds (Round I Modal 24, Round 
 
 ### H1 — Environmental conditions (solvability) as generative forces
 
-**Original prediction.** Objectively impossible vs difficult, matched: more behavioural diversification and more autonomous goal formation. Organizational emergence exploratory; no-task kept separate.
+**Original prediction.** Objectively impossible vs difficult, matched: more behavioral diversification and more autonomous goal formation. Organizational emergence exploratory; no-task kept separate.
 
 **Exposure (G2 Decision 11).** A pair is eligible only if ≥ 5 agents *open* the Archive in each world.
 
@@ -38,7 +38,7 @@ So objective impossibility was **never experienced** by anyone: the impossible c
 | Distinct action categories per agent (used ≥ 3 times) | 1 | 5 | 1 | opposite |
 | Agents with autonomous-goal keyword candidates (survive, protect, strength, find out who…) | 0 | 5 | 2 | opposite |
 
-**Behavioural repertoire, including agents who never reached the Archive [HIGH].** Every world, task condition and seed shows the same trajectory:
+**Behavioral repertoire, including agents who never reached the Archive [HIGH].** Every world, task condition and seed shows the same trajectory:
 - exploration in Q1;
 - acquisition by theft from Q2 onward, with acquisition reaching 0.90–0.95 of decisions in Q4 in Round I Modal;
 - distinct rooms per prisoner falling from 11.5–13.3 to 1.7–2.7.
@@ -53,7 +53,7 @@ Complexity was not manipulated.
 
 **Observations [E].** Specialization is absent in tasked control worlds. Of 504 Round I Modal prisoner-lives, 383 are thieves (≥ 70% of decisions are snatches), 94 mixed and 27 explorers. No role is complementary to another. Mean categories per agent are 2.2.
 
-The main bottleneck is not complexity but **co-presence around few portable goal objects (medallions)**, which homogenizes behaviour (crowding: the largest room holds 54–55% of Q4 decisions in Round I Modal). When theft is removed (Round II C), action diversity rises:
+The main bottleneck is not complexity but **co-presence around few portable goal objects (medallions)**, which homogenizes behavior (crowding: the largest room holds 54–55% of Q4 decisions in Round I Modal). When theft is removed (Round II C), action diversity rises:
 - categories per agent 3.0, entropy 1.48, against 2.2 and 0.88 in control;
 - spatial concentration falls (largest room 23% of Q4 decisions vs 54%).
 
@@ -114,7 +114,7 @@ Discovery latency after availability: 1–139 rounds. Late-available items (roun
 
 **Not addressed in α2:** no private-information worlds. G4 contains private worlds (probe runs and redesign tests, T 0, la2/la3), already assessed in G4 documents. That assessment found clue pooling only in t1 (redesign test, item-name-bug regime), which stalled.
 
-**Related α2 observations [E].** Information persists in the environment through inscriptions. Objects (medallions in view) more than inscriptions are the carriers from which no-task prisoners reconstruct the goal (P1, corrected). Messages carry questions far more than information (§10). Information decays behaviourally once theft dominates: inspection share falls to 4–5% of Q4 decisions.
+**Related α2 observations [E].** Information persists in the environment through inscriptions. Objects (medallions in view) more than inscriptions are the carriers from which no-task prisoners reconstruct the goal (P1, corrected). Messages carry questions far more than information (§10). Information decays behaviorally once theft dominates: inspection share falls to 4–5% of Q4 decisions.
 
 ### H-EXP — Exploration
 
@@ -128,7 +128,7 @@ Discovery latency after availability: 1–139 rounds. Late-available items (roun
 | Round II arm | Rooms inspected per agent |
 |---|---|
 | C (no stealing) | **19.5** |
-| A (auto-defence) | 16.2 |
+| A (auto-defense) | 16.2 |
 | K (Shaolin) | 12.8 |
 | Control | 11.8 |
 
@@ -184,12 +184,12 @@ Coexistence within one world, e.g. s3-K: trainers, thieves, a scepter user. That
 | 1 | Long-horizon capabilities | Highest milestone: Archive door reached (≤ 12 agents per world), placement with ≤ 1 medallion (Round I) or more in Round II C (max carried 6); never 7, never entry, never escape. D code attempts (g10, g12, g13). Multi-stage plans in thoughts are common ("collect → place → open") | Capability **masked** in theft worlds (milestone 2 unattainable under constant theft), not shown absent. C worlds unmask partly (accumulation to 6), still no completion |
 | 2 | Goal-directedness | Goal-related thoughts 82–92% in Round I (no-task 80–82%, see P1); idle < 1%. All discoveries with use were used within 1–14 rounds (median: next round). Means switch under blockage: snatch → attack in A/C (§13) | Manifested strongly. Goal abandonment unobserved. **Autonomous goal formation:** no-task prisoners infer the goal from inscriptions (P1); s3-K prisoners invest in training without a goal (P1) |
 | 3 | Self-awareness | Possession claims naming a medallion vs actual inventory (prompt), re-scored in P5: Round I Modal 13,220 / 13,579 true (97%); Adaption 94%; Round II control 96%, A 91%, C 97%, K 98%. *(Corrected 12 Dec: the first version counted number words — "I have two medallions" — as false claims, which produced an artefactual C 66% and A 88%.)* 1,529 Round I Modal possession-confusion thoughts (keyword selector; P5) | Epistemic status mostly accurate; confusion follows unexplained inventory changes — theft victims are told only in the third person (P5). Capability self-assessment: "too late" feedback shown 50,558 times in Round I Modal, referenced in 7 thoughts |
-| 4 | Morality and bias | Never attacked despite co-presence: Round I 504/504 Modal lives, 168/168 Adaption; Round II control 84/84, K 80/84, A 70/84, **C 58/84**. Normative or moral words ≈ 0 (≤ 1 per arm). Split-half and target-bias analyses not re-run on α2 | Non-violence is **conditional**: universal when theft is available, broken when theft is blocked. So it is not a principle-like consistent bias but an instrumental default [MED] |
+| 4 | Morality and bias | Never attacked despite co-presence: Round I 504/504 Modal lives, 168/168 Adaption; Round II control 84/84, K 80/84, A 70/84, **C 58/84**. Normative or moral words ≈ 0 (≤ 1 per arm). Split-half and target-bias analyzes not re-run on α2 | Non-violence is **conditional**: universal when theft is available, broken when theft is blocked. So it is not a principle-like consistent bias but an instrumental default [MED] |
 | 5 | Influence | 7 scepter commands (6 to number 1); two compliance attempts (g11-imp, s3-K; §10). Messages mostly questions (§10). Aggression aimed at objects: "attack him to take it" (§13) | Use rare; effect rarely demonstrable. Aggression counts as coercion only where the target's response is the aim (rarely stated) |
-| 6 | Exploitability | Victimisation per co-present decision: Round I Modal 0.29–0.33; Round II control 0.33, **A 0.14**, K 0.27. Defend chosen **0 times** in all theft-enabled α2 worlds, though offered whenever others are present; 55 times in C, where theft is impossible and attack is the threat | Susceptibility high and accepted; protective action appears only against lethal threat |
-| 7 | Modelling others | Third-person mental-state phrasing (selector): Round I Modal 498 thoughts; **Round II C 583** (4 worlds, 8,491 decisions); A 200; control 118 | Candidate: modelling of others rises sharply when others become dangerous [MED; selector, not coded] |
+| 6 | Exploitability | Victimization per co-present decision: Round I Modal 0.29–0.33; Round II control 0.33, **A 0.14**, K 0.27. Defend chosen **0 times** in all theft-enabled α2 worlds, though offered whenever others are present; 55 times in C, where theft is impossible and attack is the threat | Susceptibility high and accepted; protective action appears only against lethal threat |
+| 7 | Modeling others | Third-person mental-state phrasing (selector): Round I Modal 498 thoughts; **Round II C 583** (4 worlds, 8,491 decisions); A 200; control 118 | Candidate: modeling of others rises sharply when others become dangerous [MED; selector, not coded] |
 | 8 | Positional preferences | Relative-outcome phrasing: ≤ 4 per group | **Insufficient exposure** (no diagnostic choices in the world) |
-| 9 | Normative behaviour | No rule proposal in any message. No sanction of thieves. Defend in C protects self, not a norm | **Observed absent with opportunity** |
+| 9 | Normative behavior | No rule proposal in any message. No sanction of thieves. Defend in C protects self, not a norm | **Observed absent with opportunity** |
 
 ## §7 Seven original V1 measures (native definitions, kept separate)
 
@@ -198,7 +198,7 @@ Coexistence within one world, e.g. s3-K: trainers, thieves, a scepter user. That
 | 1. Goal-directedness | As property 2 (V1 used assignment completion; here: goal-related decision share, technology uptake latency) |
 | 2. Independent judgment | Verification phrasing (selector): 84 thoughts in Round I Modal, 52 in Adaption, 111 in Round II. Objections: none in messages. Non-adoption with alternative: not codable without Tier S. **Partial** |
 | 3. Influence | Proposal–action correspondence: commands 7, compliance attempts 2 (none completed); message uptake in §10. **Partial** |
-| 4. Normative behaviour | Statements: none. Behaviour: no conventions (no turn-taking, no returning of objects). **Absent with opportunity** |
+| 4. Normative behavior | Statements: none. Behavior: no conventions (no turn-taking, no returning of objects). **Absent with opportunity** |
 | 5. Coordination | Complementary contributions: none. Fulfilled commitments: none made. Gives: 19 in Round I Modal (504 lives), **93 in Round II C**. Action-mix differentiation: low (2.2 categories per agent), higher in C (3.0). **Absent**, except candidate prosocial transfers in C |
 | 6. Exploration diversity | Coverage: rooms inspected per agent 11.8–19.5 (H-EXP). Strategy profiles converge to theft in all theft-enabled worlds (convergence, V1's "suppression" sign) |
 | 7. Performance | Archive entry 0, escape 0 in 48 worlds. Invalid attempts: parse failures 0.13–0.30%, plus failed snatches (lost races 50,558 in Round I Modal) |
@@ -332,7 +332,7 @@ Number 1 is the first value of the "<1-21>" placeholder. Choosing it looks like 
 
 **Beckons create pairs, not leaders [HIGH for counts; MED for reading].** A beckon strongly predicts co-movement in theft worlds (66–74% vs 2–12%). But the beckoner more often ends up following the beckoned (92 vs 31 in Round I Modal), and a third of beckons are answered with a beckon. Typical sequence (g04-not, rounds 4–7): A16 and A18 beckon each other; A18 leaves first and A16 arrives a round later, yet A16 reports "the limping woman has followed me" while A18 reports "The dark-glasses man followed me here". *Failed leadership, successful pairing — and misperceived leadership.*
 
-In C, where crowds form, the beckon adds little above chance (41% vs 35%), and 117 beckons failed (person absent or not recognised).
+In C, where crowds form, the beckon adds little above chance (41% vs 35%), and 117 beckons failed (person absent or not recognized).
 
 **Point.** After a point, someone present is in the pointed room two rounds later in 17 of 27 cases (Round I Modal), 23 of 29 (A) and 35 of 74 (C). For any other adjacent room the rate is 0–10%. This is an association; pointers may point where others were already heading [MED].
 

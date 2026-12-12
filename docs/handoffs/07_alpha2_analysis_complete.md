@@ -21,7 +21,7 @@
 
 ## 2. Analysis outputs (all on GitHub, `main`)
 
-- **Entry point:** `docs/alpha2/analysis/synthesis.md` **v2** (`88b97aa`, PI request 09:58–09:59): context first, then the original structure (hypotheses, phases, S/D/L, nine properties, seven V1 measures, manifestation), then discoveries, N1–N7, publication candidates and the record. v1 (`c882d83`) was discovery-organised and unreadable without context; do not regress to that form.
+- **Entry point:** `docs/alpha2/analysis/synthesis.md` **v2** (`88b97aa`, PI request 09:58–09:59): context first, then the original structure (hypotheses, phases, S/D/L, nine properties, seven V1 measures, manifestation), then discoveries, N1–N7, publication candidates and the record. v1 (`c882d83`) was discovery-organized and unreadable without context; do not regress to that form.
 - **Files:** `00_inventory`, `P2` (Part I §§3–8 + §10 communication), `P1` (§9, §14), `P3`, `P4`, `P5` (+ addendum: pain, emotion, values, attachment, time, Temple), `P6`, `human_ai_ecology` (Part III).
 - **Atlas data:** `docs/alpha2/analysis/atlas/*.json|csv`, plus `hashes.json` covering 80 raw files.
 - **Scripts:** `g4/analysis/alpha2/atlas_*.py`. Each header states its selectors and windows.
@@ -41,7 +41,7 @@
 
 3. **Build the decision table:** `python3 g4/analysis/alpha2/atlas_extract.py /tmp/LA2/r1_modal /tmp/LA2/r1_adaption /tmp/LA2/r2_modal /tmp/atlas.pkl`. It takes about 30 s and produces 139 MB, which is not committed.
 
-4. **Run the analyses**, each `script /tmp/atlas.pkl out.json`:
+4. **Run the analyzes**, each `script /tmp/atlas.pkl out.json`:
    - `atlas_part1.py`
    - `atlas_p1.py`, then `atlas_p1_stats.py` (also needs `/tmp/LA2`)
    - `atlas_comm.py` (takes an output directory)

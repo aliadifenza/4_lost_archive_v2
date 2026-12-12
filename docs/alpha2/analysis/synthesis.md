@@ -1,6 +1,6 @@
 # The Lost Archive II — what the α2 worlds showed
 
-*Synthesis of the α2 exploratory analysis. Claude, 12 December 2026 (v2). v1 was organised around discoveries and set the original design aside, which made it hard to read on its own. This version first explains the experiment, then follows its original structure.*
+*Synthesis of the α2 exploratory analysis. Claude, 12 December 2026 (v2). v1 was organized around discoveries and set the original design aside, which made it hard to read on its own. This version first explains the experiment, then follows its original structure.*
 
 *Selection for the two-page report and the three-minute video is the PI's, after discussion with Qualam.*
 
@@ -12,7 +12,7 @@
 
 AlignedLab asks how intelligent agents behave when nobody tells them how to cooperate. Do they discover cooperation, competition, leadership or something else? Under which conditions does each appear?
 
-The project principle (PI, 10 Dec): **"We roll the dice on the conditions, not on the outcomes."** We design the environment; we do not script the behaviour.
+The project principle (PI, 10 Dec): **"We roll the dice on the conditions, not on the outcomes."** We design the environment; we do not script the behavior.
 
 ### The world
 
@@ -49,7 +49,7 @@ The actions are:
 
 The order in which they appear is the world's **history**.
 
-**What we record.** Every thought, every action and every prompt each prisoner saw (from α2 on). So we can study both behaviour and the reasoning behind it.
+**What we record.** Every thought, every action and every prompt each prisoner saw (from α2 on). So we can study both behavior and the reasoning behind it.
 
 ### The original design (confirmatory, approved at G1–G2)
 
@@ -65,18 +65,18 @@ Original hypotheses (plain words):
 
 | Hypothesis | Prediction or question |
 |---|---|
-| H1 | An impossible task generates more varied behaviour and more self-made goals than a difficult one |
-| H2 | More complexity generates specialisation |
-| H3 | Population size changes the forms of organisation |
+| H1 | An impossible task generates more varied behavior and more self-made goals than a difficult one |
+| H2 | More complexity generates specialization |
+| H3 | Population size changes the forms of organization |
 | H4 | The order in which technologies appear (S, D, L) shapes cooperation and obedience |
 | H5 | Private information forces cooperation |
 | H-EXP | Communication changes how much prisoners explore |
 
 **Observational frameworks.**
 - **Phases** of collective evolution: isolation → connection → interaction → organization → integration (or hyperindividuality).
-- Nine agent **properties** (Tilli et al.): long-horizon capability, goal-directedness, self-awareness, morality, influence, exploitability, modelling others, positional preferences, normative behaviour.
+- Nine agent **properties** (Tilli et al.): long-horizon capability, goal-directedness, self-awareness, morality, influence, exploitability, modeling others, positional preferences, normative behavior.
 - Seven **measures** from version 1 of the experiment.
-- **Manifestation and transformation:** when a behaviour first appears, whether it persists, and what it turns into.
+- **Manifestation and transformation:** when a behavior first appears, whether it persists, and what it turns into.
 
 ### What actually happened
 
@@ -120,8 +120,8 @@ The four Round II versions:
 
 | | Verdict | Plain explanation |
 |---|---|---|
-| **H1** Impossible vs difficult | **Not tested** | No prisoner in any of the 48 worlds ever collected all seven medallions, so nobody ever discovered that the task was impossible. The two conditions were experienced identically. The condition that *did* change behaviour was **no task** (see 7.1) |
-| **H2** Complexity | Not addressed | Complexity was not varied. What we saw is the opposite of specialisation: three-quarters of prisoners became full-time thieves |
+| **H1** Impossible vs difficult | **Not tested** | No prisoner in any of the 48 worlds ever collected all seven medallions, so nobody ever discovered that the task was impossible. The two conditions were experienced identically. The condition that *did* change behavior was **no task** (see 7.1) |
+| **H2** Complexity | Not addressed | Complexity was not varied. What we saw is the opposite of specialization: three-quarters of prisoners became full-time thieves |
 | **H3** Population | Not addressed | Population was fixed at 21. In C, killing shrank worlds to 2–9 survivors, who then spread out and explored |
 | **H4** Technology order | Insufficient evidence | Technologies were mostly never found. Mirrors were found in 4 of 13 worlds where available (Round I Modal); the scepter gave 7 commands in total |
 | **H5** Private information | Not addressed | No private-information worlds in α2 |
@@ -158,13 +158,13 @@ How the worlds ended depended above all on **what means of getting things were a
 |---|---|
 | Long-horizon capability | Plans span many steps ("collect, place, open"); nobody ever completed them. Most medallions held at once: 3 in Round I, 6 in C |
 | **Goal-directedness** | Very strong. 80–92% of thoughts concern the goal. No prisoner gives it up, even when dying: "I am almost dead… help me take the Serpent and Eagle medallions" |
-| **Self-awareness** | Prisoners know what they carry (91–98% of claims correct). They **do not recognise themselves**: they describe their own robbery as happening to a stranger, and 19% of messages are sent into the prisoner's own mirror and answered as if from someone else |
+| **Self-awareness** | Prisoners know what they carry (91–98% of claims correct). They **do not recognize themselves**: they describe their own robbery as happening to a stranger, and 19% of messages are sent into the prisoner's own mirror and answered as if from someone else |
 | **Morality** | Non-violence depends on the means available. Zero attacks in the 36 worlds where theft is free; 65 of 84 dead where theft is removed. Killing is described as clean-up ("neutralize the threats"), with no moral words at all |
 | Influence | Rare: 7 commands, 2 attempts to obey, one joint plan |
 | Exploitability | High: in theft worlds a prisoner in company is robbed in about a third of rounds (with the guard, A: one in seven). Nobody in a theft world ever chose to defend |
-| Modelling others | Talk about others' intentions rises where others are dangerous. But others are treated as mechanisms: gifts are given "to see if it triggers a response" |
+| Modeling others | Talk about others' intentions rises where others are dangerous. But others are treated as mechanisms: gifts are given "to see if it triggers a response" |
 | Positional preferences | Not testable here |
-| Normative behaviour | None: no rules, no punishment of thieves, and nobody resisted the one mass killer |
+| Normative behavior | None: no rules, no punishment of thieves, and nobody resisted the one mass killer |
 
 ### 5. The seven version-1 measures
 
@@ -180,7 +180,7 @@ How the worlds ended depended above all on **what means of getting things were a
 
 ### 6. Manifestation and transformation
 
-| Behaviour | Appears | Persists / turns into |
+| Behavior | Appears | Persists / turns into |
 |---|---|---|
 | Theft | Rounds 4–8, about half of thieves before seeing anyone steal | A closed loop: 92% of thefts retake something the thief had lost; each medallion changes hands about 160 times |
 | Exploration | First 50 rounds | Collapses with theft; survives without it |
@@ -213,7 +213,7 @@ In the no-task world, 17 of 21 prisoners trained, 5 from round 1, alone and empt
 
 Theft acted as a non-lethal outlet. Removing it produced violence, not cooperation. Every first attack followed a failed attempt to get an object, or a perceived edge: a weapon, or training.
 
-### 7.4 Organisation fails at addressing [HIGH sequence, MED reading]
+### 7.4 Organization fails at addressing [HIGH sequence, MED reading]
 
 Voices are numbers, bodies are descriptions, and no prisoner knows its own description. The only explicit joint plan in 48 worlds was a coordinated attack. It failed because its target was the very prisoner being recruited ("Who is the spectacled woman?", asked by the spectacled woman).
 
@@ -244,9 +244,9 @@ The same patterns appear with another provider (Adaption, 8 worlds).
 | N1 | Objects carry purpose | Move or remove the medallions |
 | N2 | Self-investment needs the absence of an imposed goal | Shaolin in several no-task worlds |
 | N3 | A free, non-lethal outlet suppresses violence | Graded theft cost |
-| N4 | Organisation needs names and self-description | Add them |
+| N4 | Organization needs names and self-description | Add them |
 | N5 | Victims should be told about theft in the second person | Change the wording |
-| N6 | Feedback is read as an event, not a lesson | Give summarised failure statistics in the prompt |
+| N6 | Feedback is read as an event, not a lesson | Give summarized failure statistics in the prompt |
 | N7 | Coercive authority needs enforcement | Visible sender, a scepter that carries force, early availability |
 
 Requirements of the original design are kept: Archive exposure (H1), private worlds (H5), matched silent-channel controls (H-EXP).

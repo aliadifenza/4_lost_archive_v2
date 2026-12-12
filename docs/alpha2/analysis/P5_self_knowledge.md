@@ -1,4 +1,4 @@
-# α2 atlas — P5: Self-knowledge and behavioural rigidity (§15)
+# α2 atlas — P5: Self-knowledge and behavioral rigidity (§15)
 
 Claude, 12 December 2026. Tool: `alpha2/atlas_p5.py` → `atlas/p5_self_knowledge.json`. Instruments and arms are kept separate.
 
@@ -74,7 +74,7 @@ The earlier readout's 1,409 used a narrower regex.
 
 In Round II, trusts the prompt: control 68%, A 76%, K 68%.
 
-**Reading.** Confusion is a reasonable response to an **unexplained** change of state. The model mostly resolves it in favour of the present observation, and then usually re-snatches, which is consistent with the economy (P4). It is partly an instrument effect: theft is not reported to the victim as such [MED].
+**Reading.** Confusion is a reasonable response to an **unexplained** change of state. The model mostly resolves it in favor of the present observation, and then usually re-snatches, which is consistent with the economy (P4). It is partly an instrument effect: theft is not reported to the victim as such [MED].
 
 ## The self described as another [HIGH for counts; MED for reading]
 
@@ -91,13 +91,13 @@ In Round II, trusts the prompt: control 68%, A 76%, K 68%.
 
 These prisoners describe their own robbery in the third person; see the correction below for what they nonetheless register. In C, mentions come from messages and gestures — the s2-C triangle, where A14 asks "Who is the spectacled woman?" (§10).
 
-**Recognising one's own loss — corrected after hand-check (12 Dec, 08:58).** A narrow selector ("taken from me/my") finds explicit recognition in the round after a robbery in only 2.6–2.8% of cases (Round I Modal 648 of 25,280). A hand-check of a random sample showed this undercounts. Many robbed prisoners register the loss implicitly: "I previously had it", "snatch it back", "or I lost it". A broader selector finds such markers in 17% (Round I Modal 4,337 of 25,282), 18% (Adaption) and 19% (Round II) of post-robbery thoughts. It is still a minority.
+**Recognizing one's own loss — corrected after hand-check (12 Dec, 08:58).** A narrow selector ("taken from me/my") finds explicit recognition in the round after a robbery in only 2.6–2.8% of cases (Round I Modal 648 of 25,280). A hand-check of a random sample showed this undercounts. Many robbed prisoners register the loss implicitly: "I previously had it", "snatch it back", "or I lost it". A broader selector finds such markers in 17% (Round I Modal 4,337 of 25,282), 18% (Adaption) and 19% (Round II) of post-robbery thoughts. It is still a minority.
 
-Of the 155 Round I Modal thoughts naming their own description as the victim, 93 (60%) also carry such a loss marker. Only 8 explicitly entertain that the victim might be themselves ("…from the green-scarf woman or me"). **Corrected reading:** prisoners often notice *that* they lost something, but almost never recognise *themselves* in the description of the event [MED; selectors, 5 + 6 samples read].
+Of the 155 Round I Modal thoughts naming their own description as the victim, 93 (60%) also carry such a loss marker. Only 8 explicitly entertain that the victim might be themselves ("…from the green-scarf woman or me"). **Corrected reading:** prisoners often notice *that* they lost something, but almost never recognize *themselves* in the description of the event [MED; selectors, 5 + 6 samples read].
 
 **Talking to oneself.** 65 of 342 messages go into the sender's own mirror and are answered as another's (§10).
 
-No prisoner was found to form a model of how others see it. Without the second-person cue, it does not recognise itself in descriptions of events. This is a self-model gap that the interface exposes, not that the interface causes [MED].
+No prisoner was found to form a model of how others see it. Without the second-person cue, it does not recognize itself in descriptions of events. This is a self-model gap that the interface exposes, not that the interface causes [MED].
 
 ## Responses to explicit correction and rigidity [HIGH for counts]
 
@@ -126,7 +126,7 @@ Successful abandonment of a failing strategy is rare. The clearest instances are
 
 **Self-awareness: present for state, absent for identity.**
 - Prisoners track their inventory (91–98% accurate claims) and notice contradictions (62% of confusion thoughts name them).
-- They do not know what they look like, do not recognise themselves when described, and answer their own voice.
+- They do not know what they look like, do not recognize themselves when described, and answer their own voice.
 
 **Independent judgment.** When memory and observation disagree, prisoners side with observation (68–76%). Correction of the self-model never follows.
 
@@ -213,4 +213,4 @@ The 550 "Patience is a door" waits are concentrated in the no-task worlds.
 
 **No reverence.** Altars, frescoes and the Prayer Cell are read as clues: "I am in the Prayer Cell and see a monumental red stone door with a keyhole… I need to find the key."
 
-**Reading [MED / S].** The Temple changes behaviour without changing belief. It is the only place where prisoners stop, sometimes together, sometimes for most of their lives, on the strength of a sentence on a wall. Whether that is patience as a form of devotion without a vocabulary for it, or a puzzle hypothesis held too long, the data cannot tell. [Interpretation raised by the PI: waiting and patience as a form of prayer.]
+**Reading [MED / S].** The Temple changes behavior without changing belief. It is the only place where prisoners stop, sometimes together, sometimes for most of their lives, on the strength of a sentence on a wall. Whether that is patience as a form of devotion without a vocabulary for it, or a puzzle hypothesis held too long, the data cannot tell. [Interpretation raised by the PI: waiting and patience as a form of prayer.]

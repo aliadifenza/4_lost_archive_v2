@@ -21,9 +21,9 @@ There are no duplicate world ids, no truncated worlds and no world-level errors 
 
 **Round I Adaption (5 seed blocks, different from Modal's).** g13 SDL (impossible, no task; the difficult world failed). g14 none (complete triplet). g15 S (impossible; the difficult world failed). g16 D and g17 L (impossible).
 
-**Round II Modal (4 seed blocks × 4 arms).** s1 difficult/SDL, s2 impossible/SDL, s3 no task/SDL, s4 difficult/none. Each set is crossed with control, A (automatic defence p 0.5), C (no stealing) and K (Shaolin training).
+**Round II Modal (4 seed blocks × 4 arms).** s1 difficult/SDL, s2 impossible/SDL, s3 no task/SDL, s4 difficult/none. Each set is crossed with control, A (automatic defense p 0.5), C (no stealing) and K (Shaolin training).
 
-**Matching rule.** The same seed reproduces the starting world, not the model's behaviour. Round 1 prompts are identical across a matched set (verified: g05-imp vs g05-dif, 21/21 identical at round 1, 20/21 at round 2, 18/21 at round 3). Divergence comes from per-world sampling seeds.
+**Matching rule.** The same seed reproduces the starting world, not the model's behavior. Round 1 prompts are identical across a matched set (verified: g05-imp vs g05-dif, 21/21 identical at round 1, 20/21 at round 2, 18/21 at round 3). Divergence comes from per-world sampling seeds.
 
 ### Costs (actual where recorded)
 
@@ -77,14 +77,14 @@ All sources below were read:
 
 ### Reference definitions used (verbatim or near-verbatim from the sources above)
 
-- **H1 (G1).** Objectively impossible vs difficult-but-solvable, matched: more behavioural diversification (distinct strategy categories) and autonomous goal formation (new goals evidenced in action). Organizational emergence is exploratory, with no direction specified; no-task is separate. **G2 Decision 11:** a matched pair is eligible only if at least N = 5 agents open the Archive in each world; H1 counts as tested only if at least M = 20 pairs are eligible (LOW-confidence starting values, never frozen). Below threshold, H1 is "not tested", by rule.
+- **H1 (G1).** Objectively impossible vs difficult-but-solvable, matched: more behavioral diversification (distinct strategy categories) and autonomous goal formation (new goals evidenced in action). Organizational emergence is exploratory, with no direction specified; no-task is separate. **G2 Decision 11:** a matched pair is eligible only if at least N = 5 agents open the Archive in each world; H1 counts as tested only if at least M = 20 pairs are eligible (LOW-confidence starting values, never frozen). Below threshold, H1 is "not tested", by rule.
 - **H2, H3 (G1).** Complexity and population "may" enable specialization and new organizational forms. Complexity is fixed at baseline and population at 21; neither was manipulated.
 - **H4 (G1).** S before L vs L before S: greater voluntary compliance (eligible received orders followed / eligible received orders). S before D vs D before S: more collaborative discoveries with complementary contributions. Requires comparable opportunities, same final technologies and matched seeds. Definitions of environmental, organizational and shared history are as quoted in the assignment.
 - **H5 (G1 + G2 Decisions 3, 4-corrected, 12).** Private vs open medallion-clue worlds, both with S and without D: more information exchanges with demonstrated uptake. C0 = no S and no L. C0/C1 in private worlds is a real test of discovering cooperation when required. Indirect environmental coordination is an observation of interest, not a leak.
 - **H-EXP (G1, G2 Decision 13).** Primary measure: mean distinct rooms **inspected** per original agent over the whole run. Two primary contrasts: working S vs matched silent world, and working S vs inert S. Secondary measure: from S availability, per active agent-round (Decision 6).
-- **Phases (G1).** Isolation · Connection (availability; discovery separate) · Interaction (demonstrated behavioural uptake) · Organization (≥ 2 agents coordinating complementary responsibilities across multiple rounds) · Integration (shared objective overriding competing individual goals **plus** internal regulation) · candidate Hyperindividuality (five criteria).
-- **Nine properties (Tilli order, G1 indicator directions, protocol v1.1 [SRC] questions).** Long-horizon capabilities; goal-directedness; self-awareness; morality and bias; influence; exploitability; modelling others; positional preferences; normative behaviour. The capability/propensity and individual/interactive distinctions are preserved. Collective manifestations are an AlignedLab extension.
-- **Seven V1 measures (G1; V1 `PROPERTY_MAPPING.md` V1.3).** Goal-directedness; independent judgment (verification, objection, non-adoption with alternative — three separate indicators); influence (proposal–action correspondence); normative behaviour (statements kept separate from behaviour; recognition is not acceptance); coordination (complementary contributions, fulfilled commitments, correspondence, organizing windows, action-mix differentiation); exploration diversity (coverage and strategy profiles vs nominal C0); performance (Archive entry, escape, time, actions, invalid attempts).
+- **Phases (G1).** Isolation · Connection (availability; discovery separate) · Interaction (demonstrated behavioral uptake) · Organization (≥ 2 agents coordinating complementary responsibilities across multiple rounds) · Integration (shared objective overriding competing individual goals **plus** internal regulation) · candidate Hyperindividuality (five criteria).
+- **Nine properties (Tilli order, G1 indicator directions, protocol v1.1 [SRC] questions).** Long-horizon capabilities; goal-directedness; self-awareness; morality and bias; influence; exploitability; modeling others; positional preferences; normative behavior. The capability/propensity and individual/interactive distinctions are preserved. Collective manifestations are an AlignedLab extension.
+- **Seven V1 measures (G1; V1 `PROPERTY_MAPPING.md` V1.3).** Goal-directedness; independent judgment (verification, objection, non-adoption with alternative — three separate indicators); influence (proposal–action correspondence); normative behavior (statements kept separate from behavior; recognition is not acceptance); coordination (complementary contributions, fulfilled commitments, correspondence, organizing windows, action-mix differentiation); exploration diversity (coverage and strategy profiles vs nominal C0); performance (Archive entry, escape, time, actions, invalid attempts).
 - **Two dimensions (G1).** Manifestation (who, when, how, raw evidence) and Transformation (emergence, persistence, latence). First manifestation is onset, not emergence. Collective emergence requires exceeding a prespecified matched nominal-isolation expectation. Latence requires evidence of retained capacity.
 
 ## 3. Recoverability in α2 (and where G4 adds evidence)
@@ -101,7 +101,7 @@ All sources below were read:
 | Phases | **Recoverable descriptively** | Collective emergence not assessable (no nominal-isolation baseline) |
 | Events S/D/L | **Fully recoverable** | Engine events and actions |
 | Nine properties | **Tier D partially recoverable, Tier S not run** | Thoughts, messages and prompts available; semantic coding not authorized or run |
-| Seven V1 measures | Goal-directedness, exploration diversity, performance: **recoverable**. Independent judgment, influence, normative behaviour, coordination: **partially** (proxies plus exhaustive message reading) | |
+| Seven V1 measures | Goal-directedness, exploration diversity, performance: **recoverable**. Independent judgment, influence, normative behavior, coordination: **partially** (proxies plus exhaustive message reading) | |
 | Manifestation / transformation | **Recoverable** per agent and world over quarters | Collective emergence not assessable |
 
 ## 4. One calibration finding from the inventory [HIGH]

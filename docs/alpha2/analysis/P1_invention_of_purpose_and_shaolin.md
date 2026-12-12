@@ -183,7 +183,7 @@ The trajectory runs in three stages:
 2. training to keep a possession;
 3. training to outdo the holder.
 
-Exposure and imitation are analysed in P3.
+Exposure and imitation are analyzed in P3.
 
 ### Ecological consequences, matched sets [MED]
 
@@ -196,7 +196,7 @@ Exposure and imitation are analysed in P3.
 | s1 / s2 / s4 (tasked) | control | 870 / 1,262 / 1,123 | 0 | 9.3 / 14.2 / 14.0 | 0 | 0.95 / 0.86 / 1.00 |
 | | K | 866 / 1,029 / 1,164 | 25 / 28 / 69 | 9.1 / 12.0 / 18.5 | 1 / 0 / 0 | 0.95 / 1.00 / 0.75 |
 
-**Where many trained (s3-K)**, training worked as an earned, private defence:
+**Where many trained (s3-K)**, training worked as an earned, private defense:
 - about half of snatch attempts were held off (A's automatic guard: 70%);
 - acquisition fell from 0.95 to 0.59 of Q4 decisions;
 - deaths were close to A (2 vs 1), far below C (19).
