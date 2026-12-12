@@ -32,6 +32,14 @@ The central interpretation is **the dark side of alignment**: convergence around
 
 These are exploratory observations, not confirmatory findings or evidence of subjective experience. The original hypotheses were not adequately tested; a matched nominal-isolation baseline was absent, and independent results review remains outstanding.
 
+## Hackathon submission
+
+Submitted to the AI Alignment Hackathon, Brazil, 12 December 2026 (late entry accepted by the organizers): a two-page report and a three-minute video narrated by the PI.
+
+- [Two-page report](docs/submission/LostArchiveII_submission_draft.pdf) — the submitted text; this repository copy still carries "DRAFT for PI review" in its page headers, which the PI removed before upload.
+- [Report with Appendices A–F](docs/submission/LostArchiveII_complete_draft.pdf) — the two pages plus condensed appendices (protocol, results, trajectories, human–AI ecology, reproducibility, safety-relevant risks).
+- The video is not stored in this repository.
+
 ## Start here
 
 - [Living Research Atlas](docs/research_atlas.html) — scientific architecture, methods, visualizations and research history (download and open locally to view the interactive HTML).
@@ -39,7 +47,7 @@ These are exploratory observations, not confirmatory findings or evidence of sub
 - [Analysis directory](docs/alpha2/analysis/) — detailed evidence and analysis documents.
 - [Research status](status.md) — chronological decisions, deviations and handoffs.
 - [Presentation outline](docs/alpha2/presentation_outline.md) — three-minute presentation planning.
-- [Report layout](docs/alpha2/report_layout.md) — submission planning, not the finished report.
+- [Report layout](docs/alpha2/report_layout.md) — submission planning; the finished report is linked above.
 
 ## Repository structure
 
@@ -53,7 +61,7 @@ As in Experiment 1, directories are mapped rather than renamed to preserve code 
 | [`docs/g4/`](docs/g4/) | Feasibility probes, property rubrics, redesign and scientific review |
 | [`g4/`](g4/) | Probe, redesign, benchmarking and analysis code |
 | [`docs/alpha2/`](docs/alpha2/) | Exploratory ecological maps, analysis assignment and findings |
-| [`docs/submission/`](docs/submission/) | Report drafts, figures and submission layout |
+| [`docs/submission/`](docs/submission/) | Submitted two-page report, complete report with appendices, figures and layout |
 | [`docs/handoffs/`](docs/handoffs/) | Research continuity records |
 | [`docs/README.md`](docs/README.md) | Documentation navigation by research phase |
 
