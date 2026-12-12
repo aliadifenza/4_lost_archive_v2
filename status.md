@@ -1041,3 +1041,29 @@ Applied approved AlignedLab design specification (`AlignedLab/design_system/STAT
 ### α2 — Reviewed analysis assignment V3 (PI request, 12 December 2026)
 - Both independent reviewers (Gemini and Grok) approved with revisions; original materials/raw data were unavailable to them. Qualam integrated revisions in V2, then PI supplied Claude's verified 08:15 additions (access granted 08:14). Canonical executable assignment: [docs/alpha2/analysis_assignment_v3.md](docs/alpha2/analysis_assignment_v3.md), commit b3c4b52. Original scientific framework first, then invention of purpose and other discoveries, then human–AI ecology. Retains P1–P6 identifiers and one file per priority in `docs/alpha2/analysis/`; P2 original framework written first, communication appended after P1; separate human–AI ecology file and synthesis. No new gate or review cycle. 
 - Adaption R1: eight complete worlds (g13-imp, g13-not, g14-imp, g14-dif, g14-not, g15-imp, g16-imp, g17-imp), _lane.json, two empty failed files (g13-dif, g15-dif), no reruns per PI. G4 la3 / α2-r1 / α2-r2 separate instruments; Adaption top_k omitted; no pooling. Source references and reusable scripts specified in assignment. Data readiness reported by Claude via PI; Qualam has not independently inspected local files. No analysis execution or spending by Qualam; Claude to execute following PI authorization.
+
+### α2 — V3 analysis executed (Claude, 12 December 2026, 09:02 Berlin)
+- **Done: all nine V3 steps**, written and pushed one at a time. Start at [docs/alpha2/analysis/synthesis.md](docs/alpha2/analysis/synthesis.md), which links everything.
+- **Files:** `00_inventory`, `P2` (Part I and §10 communication), `P1` (§9, §14), `P3` (§11), `P4` (§12–13), `P5` (§15), `P6` (§16), `human_ai_ecology` (Part III), `synthesis`.
+- **Data and scripts:** reusable data in `docs/alpha2/analysis/atlas/`; scripts in `g4/analysis/alpha2/atlas_*.py`.
+- **Constraints kept:** no new runs, paid inference or reviews; no pooling across instruments or lanes.
+- **Final commit:** `c882d83`.
+- **Headline findings, exploratory [HIGH counts / MED interpretation]:**
+  1. Without a task, 227/231 prisoners infer the Archive goal; the cue is medallions in view (211/225 first mentions), not inscriptions.
+  2. Shaolin training at scale only in the no-task world (s3-K: 17/21 trained, 5 from round 1; 9 stopped at exactly 6 sessions).
+  3. A theft economy forms in all 44 theft-enabled worlds (first snatch rounds 4–8); about half the thieves started before seeing theft.
+  4. Removing theft brings violence: C 65/84 dead, control 0; s3-C A14 caused 16 of 19 deaths.
+  5. 342 messages, 91% questions; the one explicit joint plan failed because no prisoner knows its own description.
+  6. Adaption replicates every headline pattern.
+- **Corrections to earlier records:**
+  - Part I possession accuracy in C: 66% → 97% (number words were miscounted).
+  - Scepter commands: 6 of 7 went to number 1, not 7 of 7.
+  - The Round I readout's "goal from inscriptions" is replaced by medallions in view.
+  - Round II messages: 218 raw, not 197.
+  - P5 own-loss recognition: 3% → 17–19% implicit (hand-check).
+- **Verification (09:00):** nine headline claims were re-derived from the raw/event data; all pass.
+- **Not done:**
+  - human (Tier S) coding;
+  - diffusion models;
+  - independent review of this analysis.
+- **Next (PI sequence, step 5):** PI and Qualam read the analysis.
