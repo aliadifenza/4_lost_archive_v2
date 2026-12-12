@@ -4,7 +4,7 @@ Usage: python3 atlas_comm.py /tmp/atlas.pkl out_dir
 Writes out_dir/comm.json (summary), comm_messages.csv (every message, coded),
 comm_edges.csv (sender→recipient edge list with uptake), comm_gestures.json.
 
-Definitions fixed before extraction (12 Dec 2026, 08:45):
+Definitions fixed before extraction (12 Dec 2026, by 08:38 Berlin, shell clock):
   Messages. A speak/command message from S to recipient k at round r is DELIVERED if the engine
     put it in k's inbox (k alive, same generation). Denominator for all uptake = delivered messages.
   - reply: k sends any message to S's number in rounds r+1..r+10.

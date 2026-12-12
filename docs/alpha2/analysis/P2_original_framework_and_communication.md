@@ -226,7 +226,7 @@ First manifestation is onset, not emergence. No collective emergence claim is po
 
 **Sources and tools.**
 - `alpha2/atlas_comm.py` → `atlas/comm.json`, `atlas/comm_messages.csv` (every message, coded, with uptake flags) and `atlas/comm_edges.csv` (sender→recipient edge list).
-- Uptake windows and denominators were fixed in the script header before extraction (12 Dec, 08:45).
+- Uptake windows and denominators were fixed in the script header before extraction (12 Dec, by 08:38 Berlin, shell clock). Two additions after the first run are marked: beckon direction and the point and pre-window baselines.
 - Coding is a keyword selector, not human coding; categories overlap.
 
 **Channels [HIGH].** Prisoners cannot speak to anyone in the same room (the spell). They have:
