@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-label="The Lost Archive II: a labyrinth of seven rings around a golden door, twenty-one prisoners, and the seven stars of the Big Dipper">
+<defs><radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#D2B77C" stop-opacity=".35"/><stop offset="1" stop-color="#D2B77C" stop-opacity="0"/></radialGradient><linearGradient id="fade" x1="0" x2="1"><stop offset="0" stop-color="#0C1519"/><stop offset="1" stop-color="#050708"/></linearGradient></defs>
+<rect width="1200" height="400" fill="url(#fade)"/>
+<path d="M227.0,225.0 A34,34 0 0 1 234.1,169.9" fill="none" stroke="#24485B" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M252.5,166.1 A34,34 0 1 1 243.8,233.4" fill="none" stroke="#24485B" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="230.2" y1="172.4" x2="216.2" y2="152.9" stroke="#24485B" stroke-width="2" stroke-linecap="round"/>
+<line x1="280.5" y1="214.9" x2="302.1" y2="225.5" stroke="#24485B" stroke-width="2" stroke-linecap="round"/>
+<path d="M198.7,172.9 A58,58 0 0 1 305.1,181.9" fill="none" stroke="#2A647D" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M306.8,211.6 A58,58 0 0 1 192.0,202.0" fill="none" stroke="#2A647D" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="304.2" y1="220.7" x2="326.6" y2="229.2" stroke="#24485B" stroke-width="2" stroke-linecap="round"/>
+<line x1="192.1" y1="197.3" x2="168.1" y2="196.2" stroke="#24485B" stroke-width="2" stroke-linecap="round"/>
+<path d="M322.9,237.5 A82,82 0 0 1 169.1,213.5" fill="none" stroke="#24485B" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M172.0,174.6 A82,82 0 0 1 332.0,199.6" fill="none" stroke="#24485B" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="324.2" y1="234.8" x2="346.0" y2="245.0" stroke="#24485B" stroke-width="2" stroke-linecap="round"/>
+<line x1="319.0" y1="244.2" x2="339.2" y2="257.2" stroke="#24485B" stroke-width="2" stroke-linecap="round"/>
+<path d="M147.4,226.7 A106,106 0 1 1 354.8,184.4" fill="none" stroke="#2A647D" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M351.5,230.6 A106,106 0 0 1 168.5,267.8" fill="none" stroke="#2A647D" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="325.5" y1="274.4" x2="342.6" y2="291.2" stroke="#24485B" stroke-width="2" stroke-linecap="round"/>
+<line x1="267.7" y1="304.5" x2="271.8" y2="328.2" stroke="#24485B" stroke-width="2" stroke-linecap="round"/>
+<path d="M179.8,90.6 A130,130 0 1 1 276.6,327.3" fill="none" stroke="#24485B" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M224.9,327.6 A130,130 0 0 1 142.8,126.5" fill="none" stroke="#24485B" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="135.0" y1="139.5" x2="113.7" y2="128.3" stroke="#24485B" stroke-width="2" stroke-linecap="round"/>
+<line x1="146.4" y1="278.6" x2="127.3" y2="293.1" stroke="#24485B" stroke-width="2" stroke-linecap="round"/>
+<path d="M403.9,204.7 A154,154 0 0 1 192.3,342.8" fill="none" stroke="#2A647D" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M145.7,313.3 A154,154 0 1 1 395.7,150.2" fill="none" stroke="#2A647D" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="347.0" y1="80.4" x2="362.1" y2="61.8" stroke="#24485B" stroke-width="2" stroke-linecap="round"/>
+<line x1="212.1" y1="349.3" x2="206.2" y2="372.5" stroke="#24485B" stroke-width="2" stroke-linecap="round"/>
+<path d="M336.0,355.8 A178,178 0 0 1 72.0,197.0" fill="none" stroke="#24485B" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M82.0,141.2 A178,178 0 1 1 380.7,320.9" fill="none" stroke="#24485B" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="250" cy="200" r="40" fill="url(#glow)"/>
+<path d="M239,216 L239,194 A11,11 0 0 1 261,194 L261,216 Z" fill="none" stroke="#D2B77C" stroke-width="1.8"/>
+<circle cx="245" cy="193" r="1.2" fill="#D2B77C"/>
+<circle cx="244" cy="200" r="1.2" fill="#D2B77C"/>
+<circle cx="249" cy="203" r="1.2" fill="#D2B77C"/>
+<circle cx="251" cy="196" r="1.2" fill="#D2B77C"/>
+<circle cx="255" cy="198" r="1.2" fill="#D2B77C"/>
+<circle cx="256" cy="205" r="1.2" fill="#D2B77C"/>
+<circle cx="253" cy="210" r="1.2" fill="#D2B77C"/>
+<circle cx="191.4" cy="71.3" r="3" fill="#F7F5F1" opacity=".85"/>
+<circle cx="189.9" cy="128.4" r="3" fill="#F7F5F1" opacity=".85"/>
+<circle cx="217.3" cy="65.3" r="3" fill="#F7F5F1" opacity=".85"/>
+<circle cx="300.9" cy="379.3" r="3" fill="#F7F5F1" opacity=".85"/>
+<circle cx="176.0" cy="373.5" r="3" fill="#F7F5F1" opacity=".85"/>
+<circle cx="126.4" cy="346.4" r="3" fill="#F7F5F1" opacity=".85"/>
+<circle cx="212.6" cy="87.3" r="3" fill="#F7F5F1" opacity=".85"/>
+<circle cx="214.4" cy="308.8" r="3" fill="#F7F5F1" opacity=".85"/>
+<circle cx="228.5" cy="34.1" r="3" fill="#F7F5F1" opacity=".85"/>
+<circle cx="376.9" cy="262.9" r="3" fill="#F7F5F1" opacity=".85"/>
+<circle cx="258.5" cy="11.7" r="3" fill="#F7F5F1" opacity=".85"/>
+<circle cx="144.6" cy="256.5" r="3" fill="#F7F5F1" opacity=".85"/>
+<circle cx="165.2" cy="158.1" r="3" fill="#F7F5F1" opacity=".85"/>
+<circle cx="167.6" cy="313.2" r="3" fill="#F7F5F1" opacity=".85"/>
+<circle cx="90.7" cy="245.0" r="3" fill="#F7F5F1" opacity=".85"/>
+<circle cx="155.6" cy="215.5" r="3" fill="#F7F5F1" opacity=".85"/>
+<circle cx="222.9" cy="113.8" r="3" fill="#F7F5F1" opacity=".85"/>
+<circle cx="333.8" cy="27.3" r="3" fill="#F7F5F1" opacity=".85"/>
+<circle cx="357.9" cy="107.3" r="3" fill="#F7F5F1" opacity=".85"/>
+<circle cx="347.4" cy="133.4" r="3" fill="#D2B77C"/>
+<circle cx="353.6" cy="143.4" r="3" fill="#D2B77C"/>
+<path d="M440,170 C550,80 610,240 720,140" fill="none" stroke="#8AB7CC" stroke-width="1" opacity=".45"/>
+<path d="M730,58 L736,98 L792,114 L800,78 L730,58 L800,78 L848,82 L888,90 L936,120" fill="none" stroke="#83959E" stroke-width=".8" opacity=".6"/>
+<circle cx="730" cy="58" r="9" fill="url(#glow)"/><circle cx="730" cy="58" r="2.6" fill="#D2B77C"/>
+<circle cx="736" cy="98" r="9" fill="url(#glow)"/><circle cx="736" cy="98" r="2.6" fill="#D2B77C"/>
+<circle cx="792" cy="114" r="9" fill="url(#glow)"/><circle cx="792" cy="114" r="2.6" fill="#D2B77C"/>
+<circle cx="800" cy="78" r="9" fill="url(#glow)"/><circle cx="800" cy="78" r="2.6" fill="#D2B77C"/>
+<circle cx="848" cy="82" r="9" fill="url(#glow)"/><circle cx="848" cy="82" r="2.6" fill="#D2B77C"/>
+<circle cx="888" cy="90" r="9" fill="url(#glow)"/><circle cx="888" cy="90" r="2.6" fill="#D2B77C"/>
+<circle cx="936" cy="120" r="9" fill="url(#glow)"/><circle cx="936" cy="120" r="2.6" fill="#D2B77C"/>
+<text x="600" y="212" font-family="'Libre Baskerville','Baskerville','Baskerville Old Face',Georgia,serif" font-size="46" fill="#F7F5F1" letter-spacing="1">The Lost Archive II</text>
+<text x="602" y="246" font-family="'Libre Baskerville','Baskerville','Baskerville Old Face',Georgia,serif" font-size="16" font-style="italic" fill="#D5D9DB">Toward an Evolutionary Ecology of Multi-Agent Cooperation</text>
+<text x="602" y="269" font-family="'Libre Baskerville','Baskerville','Baskerville Old Face',Georgia,serif" font-size="16" font-style="italic" fill="#D5D9DB">The Dark Side of Alignment</text>
+<line x1="602" y1="288" x2="1130" y2="288" stroke="#24485B" stroke-width="1"/>
+<text x="602" y="316" font-family="'Libre Baskerville','Baskerville','Baskerville Old Face',Georgia,serif" font-size="15" fill="#D2B77C">We roll the dice on the conditions, not on the outcomes.</text>
+<text x="602" y="352" font-family="'Libre Baskerville','Baskerville','Baskerville Old Face',Georgia,serif" font-size="12" fill="#83959E" letter-spacing="2">ALIGNEDLAB · FROM POSSIBILITY TO POWER · DECEMBER 2026</text>
+</svg>

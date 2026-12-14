@@ -1,4 +1,4 @@
-![The Lost Archive II — seven rings, twenty-one prisoners, a sealed Archive and the Big Dipper](docs/assets/lost_archive_ii_banner.svg)
+![The Lost Archive II — seven rings, twenty-one prisoners, a sealed Archive and the Big Dipper](docs/assets/lost_archive_ii_banner_v2.png)
 
 # The Lost Archive II: Toward an Evolutionary Ecology of Multi-Agent Cooperation / The Dark Side of Alignment
 
