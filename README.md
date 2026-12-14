@@ -1,8 +1,6 @@
 ![The Lost Archive II — seven rings, twenty-one prisoners, a sealed Archive and the Big Dipper](docs/assets/lost_archive_ii_banner.svg)
 
-# The Lost Archive II
-**Toward an Evolutionary Ecology of Multi-Agent Cooperation**  
-*The Ecology of the Dark Side of Alignment*
+# The Lost Archive II: Toward an Evolutionary Ecology of Multi-Agent Cooperation / The Dark Side of Alignment
 
 **AlignedLab · Experiment 4 · Dr. Ali Antonio Di Fenza (PI) · December 2026**
 
