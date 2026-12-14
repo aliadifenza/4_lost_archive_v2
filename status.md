@@ -1302,3 +1302,10 @@ Repository: `aliadifenza/4_lost_archive_v2`
 
 ### 14 December 2026 — PI title decision
 Canonical project title: **The Lost Archive II: Toward an Evolutionary Ecology of Multi-Agent Cooperation / The Dark Side of Alignment**. Applies to current public-facing materials; historical records and previously submitted artifacts retain their original wording for provenance.
+
+### H1 verdict wording aligned with the pre-registered vocabulary (PI decision, 14 December 2026, 13:22 Berlin)
+- **Original:** H1 was marked "not tested" in synthesis v3, the Atlas and the Brazil report.
+- **Change:** "insufficient evidence (exposure rule unmet: 0 Archive openings)". Gemini's review of the Apart report noted that "not tested" is outside the four verdicts allowed by G2 (consistent / inconsistent / not addressed / insufficient evidence). Meaning unchanged.
+- **Applied to:** the Apart Track 2 report, the Atlas (`docs/research_atlas.html`) and `synthesis.md` §3. Historical entries in this file and the Brazil report keep the original wording as a dated record.
+- **Same day:** Atlas accuracy check by Claude. About 30 headline figures were verified against raw logs and atlas tables. Two presentation fixes: a malformed design-spec link was removed (it pointed at the private lab repo), and the theft share is now labeled as a world median.
+

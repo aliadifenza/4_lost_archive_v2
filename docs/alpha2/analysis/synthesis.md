@@ -152,7 +152,7 @@ The order in which events appear is the world's **environmental history**: "how 
 
 ### §3 Original hypotheses
 
-#### H1 — Environmental conditions as generative forces (axis 1, Solvability) — **not tested**
+#### H1 — Environmental conditions as generative forces (axis 1, Solvability) — **insufficient evidence** (exposure rule unmet; first recorded as "not tested", a term outside the four-verdict vocabulary; corrected by PI decision, 14 Dec)
 
 **Exposure (G2 rule).** The No Solution vs Difficult comparison counts only where at least 5 prisoners reach and open the Archive.
 - The Archive was opened in **0 of 48 worlds**. No prisoner ever held all seven medallions: at most 3 in Round I, 6 in C.
