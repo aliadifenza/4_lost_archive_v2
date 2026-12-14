@@ -12,6 +12,12 @@ Can independent artificial agents discover cooperation as an adaptation strategy
 
 > We roll the dice on the conditions, not on the outcomes.
 
+## Explore the Research Atlas — V2
+
+**[Interactive Atlas (GitHub Pages)](https://aliadifenza.github.io/4_lost_archive_v2/research_atlas.html)** · [HTML source / download](docs/research_atlas.html)
+
+The definitive α2 research edition: scientific origin, experimental architecture, discoveries, safety questions, all 48 completed worlds, 1,008 individual records, interactive charts and the complete historical evidence trail. The GitHub Pages link requires Pages to be enabled for `main /docs`; the HTML can also be downloaded and opened in a browser.
+
 ## Research overview
 
 The Lost Archive II investigates the evolutionary ecology of multi-agent cooperation in an isolated simulated environment. Each world contains 21 Gemma-4-31B prisoners, 105 rooms, seven districts, and a 200-round horizon. Agents perceive their local environment, retain memories, record a short thought, and select actions. In task worlds, seven medallions provide access to an Archive containing the key to freedom.
@@ -20,7 +26,7 @@ Three environmental technologies can become available: **Switchboard** (communic
 
 ## Alpha 2: mapping the territory
 
-The original confirmatory design exceeded available resources. Alpha 2 is an exploratory investigation, comprising 48 worlds: 24 initial Modal worlds, eight Adaption worlds, and 16 Modal intervention worlds. Provider and instrument results are analyzed separately. The synthesis reports approximately USD 55 of GPU time plus Adaption credits.
+The original confirmatory design exceeded available resources. Alpha 2 is an exploratory investigation, comprising 48 worlds: 24 initial Modal worlds, eight Adaption worlds, and 16 Modal intervention worlds. Provider and instrument results are analyzed separately. The synthesis initially reported approximately USD 55 GPU time plus Adaption credits; the 12 December status correction records about USD 62 including failed launch and CPU. G4 feasibility costs are separate.
 
 | Observation | Result |
 |---|---|
@@ -45,7 +51,7 @@ Submitted to the AI Alignment Hackathon, Brazil, 12 December 2026 (late entry ac
 
 ## Start here
 
-- [Living Research Atlas](docs/research_atlas.html) — scientific architecture, methods, visualizations and research history (download and open locally to view the interactive HTML).
+- [Research Atlas V2 (interactive website)](https://aliadifenza.github.io/4_lost_archive_v2/research_atlas.html) — scientific architecture, methods, findings, world and individual explorers, and research history. [HTML source](docs/research_atlas.html) for offline viewing.
 - [Alpha 2 synthesis V3](docs/alpha2/analysis/synthesis.md) — methods, evidence, interpretation and limitations.
 - [Analysis directory](docs/alpha2/analysis/) — detailed evidence and analysis documents.
 - [Research status](status.md) — chronological decisions, deviations and handoffs.
