@@ -1,4 +1,6 @@
-# docs/alpha2 — α2: mapping the territory (11–12 December 2026)
+# The Lost Archive II: Toward an Evolutionary Ecology of Multi-Agent Cooperation / The Dark Side of Alignment
+
+docs/alpha2 — α2: mapping the territory (11–12 December 2026)
 
 After G4 the PI pivoted from the confirmatory experiment to exploratory mapping: 48 worlds in separate configurations, never pooled. Round I: 24 Modal and 8 Adaption worlds over original conditions. Round II: 16 Modal worlds in four arms (control, automatic defense, no stealing, Shaolin training).
 
