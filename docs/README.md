@@ -1,4 +1,6 @@
-# Experiment 4 — Research archive index
+# The Lost Archive II: Toward an Evolutionary Ecology of Multi-Agent Cooperation / The Dark Side of Alignment
+
+Experiment 4 — Research archive index
 
 Start with the [repository overview](../README.md), the [Living Research Atlas](research_atlas.html) (download and open locally), and the [living status record](../status.md).
 
