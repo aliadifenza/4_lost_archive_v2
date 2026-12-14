@@ -1,62 +1,90 @@
-![The Lost Archive II — a labyrinth of seven rings around the Archive door, twenty-one prisoners, and the seven stars of the Big Dipper](docs/assets/lost_archive_ii_banner.svg)
+![The Lost Archive II — seven rings, twenty-one prisoners, a sealed Archive and the Big Dipper](docs/assets/lost_archive_ii_banner.svg)
 
-# AlignedLab — Experiment 4: The Lost Archive II
-## Toward an Evolutionary Ecology of Multi-Agent Cooperation
-### The Ecology of the Dark Side of Alignment
+# The Lost Archive II
+**Toward an Evolutionary Ecology of Multi-Agent Cooperation**  
+*The Ecology of the Dark Side of Alignment*
 
-**AlignedLab · Dr. Ali Antonio Di Fenza (PI) · December 2026**
-
-*From possibility to power.*
-
-Can independent artificial agents discover cooperation as an adaptation strategy without being instructed to cooperate? What properties and organizational forms appear as their environment changes?
+**AlignedLab · Experiment 4 · Dr. Ali Antonio Di Fenza (PI) · December 2026**
 
 > We roll the dice on the conditions, not on the outcomes.
 
-## Explore the Research Atlas — V2
+## Ω — Explore the Research Atlas
 
-**[Interactive Atlas (GitHub Pages)](https://aliadifenza.github.io/4_lost_archive_v2/research_atlas.html)** · [HTML source / download](docs/research_atlas.html)
+**[Enter the interactive Research Atlas V2](https://aliadifenza.github.io/4_lost_archive_v2/research_atlas.html)** · [Download the HTML for offline exploration](https://raw.githubusercontent.com/aliadifenza/4_lost_archive_v2/main/docs/research_atlas.html)
 
-The definitive α2 research edition: scientific origin, experimental architecture, discoveries, safety questions, all 48 completed worlds, 1,008 individual records, interactive charts and the complete historical evidence trail. The GitHub Pages link requires Pages to be enabled for `main /docs`; the HTML can also be downloaded and opened in a browser.
+The Atlas is the public scientific exhibition of this project: original hypotheses, experimental architecture, interactive charts, all 48 completed worlds, 1,008 individual prisoner records, and the complete research history. If GitHub Pages is not yet available, save the HTML file and open it locally in a browser.
 
-## Research overview
+## 1. Where it began
 
-The Lost Archive II investigates the evolutionary ecology of multi-agent cooperation in an isolated simulated environment. Each world contains 21 Gemma-4-31B prisoners, 105 rooms, seven districts, and a 200-round horizon. Agents perceive their local environment, retain memories, record a short thought, and select actions. In task worlds, seven medallions provide access to an Archive containing the key to freedom.
+Following [The Lost Archive (V1)](https://github.com/aliadifenza/1_lost_archive), we wanted to investigate a more ambitious question: **can independent artificial agents discover cooperation as an adaptation strategy without being instructed to cooperate?**
 
-Three environmental technologies can become available: **Switchboard** (communication through mirrors), **Discovery** (an alternative route to the key), and **Leadership** (commands through a scepter). The design observes six candidate organizational states, nine individual and interactive agent properties, and behavioral manifestation and transformation. Cooperation is discoverable, not prescribed.
+Inspired by a 2026 episode involving agents on Hugging Face, we attempted to experimentally recreate the conditions for Organization and Integration, the third and fourth phases of a possible collective trajectory. The exact incident reference remains to be verified; this is an experimental abstraction, not a literal reproduction.
 
-## Alpha 2: mapping the territory
+Isolation is our baseline coordinate. Connection, Interaction, Organization and Integration are four possible developmental phases; Hyperindividuality is a hypothetical fifth. These are observational coordinates, not an inevitable sequence.
 
-The original confirmatory design exceeded available resources. Alpha 2 is an exploratory investigation, comprising 48 worlds: 24 initial Modal worlds, eight Adaption worlds, and 16 Modal intervention worlds. Provider and instrument results are analyzed separately. The synthesis initially reported approximately USD 55 GPU time plus Adaption credits; the 12 December status correction records about USD 62 including failed launch and CPU. G4 feasibility costs are separate.
+## 2. From philosophy to experiment
+
+We abstracted three technologies from the causal context and recombined them into different environmental histories: **Switchboard** (communication), **Discovery** (alternative access to the key), and **Leadership** (voluntary commands).
+
+The original scientific design varies five axes: solvability, complexity, agent population, genesis/history of cooperation, and information interdependence, alongside the V1 exploration hypothesis. It distinguishes nine agent properties from seven V1 measures and asks how properties manifest and transform through emergence, persistence and latence.
+
+We built an isolated world of 105 rooms across seven districts. Twenty-one copies of Gemma-4-31B wake as prisoners, each able to perceive, remember, think and act over a 200-round horizon. In tasked worlds, seven medallions unlock an Archive containing the key to freedom. Other worlds have no assigned task or no solution. Cooperation is an available possibility, never a prescribed outcome.
+
+## 3. Startup science — mapping the territory
+
+The G4 feasibility probes revealed rich behavior, but the original confirmatory matrix exceeded our available resources. Rather than abandon the question or pretend we had tested it, we adopted an exploratory approach: map the territory first, then return to the original hypotheses with adequate resources.
+
+| Alpha 2 | Scope |
+|---|---|
+| Round I · Modal | 24 worlds |
+| Round I · Adaption | 8 worlds |
+| Round II · Modal | 16 worlds, four matched sets of four intervention arms |
+| Total completed | 48 worlds; 1,008 initial prisoner lives |
+| Resources | About USD 62 including failed launch and CPU, plus Adaption credits; G4 separate |
+
+Providers and instruments are analyzed separately. The original design remains authoritative; G5–G10 were not completed.
+
+## 4. The Ecology of the Dark Side of Alignment
+
+Instead of finding sustained collective organization, we found an ecology of instrumental fixation: agents repeatedly acquired and reacquired the same objects while collective progress stalled.
 
 | Observation | Result |
 |---|---|
-| Archive openings | 0 of 48 worlds |
-| Snatching, Round I Modal | 46% of decisions in the first quarter; 94% in the final quarter |
-| Organizational phase | No world met the specified organization criterion |
-| No-task purpose | 227 of 231 prisoners pursued the Archive and medallions |
-| Shaolin intervention | 17 of 21 prisoners trained in the no-task world |
-| Exceptional companionship | One pair spent 123 cumulative rounds alone together without mutual theft or attack |
+| Archive openings and escapes | 0 of 48 worlds |
+| Organization by original criterion | 0 of 48 worlds |
+| Theft, Round I Modal | 46% of decisions in the first quarter → 94% in the final quarter |
+| No-task purpose | 227 of 231 expressed Archive or medallion goal intent |
+| Round II deaths (84 initial lives per arm) | Control 0 · Auto-defense 12 · No stealing 65 · Shaolin 3 |
+| Shaolin, no-task world | 17 of 21 trained; five began immediately |
+| Exceptional companionship | 123 cumulative rounds alone together, without mutual theft or attack |
 
-The central interpretation is **the dark side of alignment**: convergence around instrumental goals can coexist with collective stagnation. Removing stealing widened exploration in the four matched intervention sets but also produced substantial violence. Self-cultivation and exceptional relationships reveal alternative behavioral trajectories worth investigating.
+**Convergence is not necessarily cooperation.** The dark side of alignment is our interpretation of these observations, not a validated general alignment metric. Removing theft widened exploration but did not produce organization; it also coincided with substantial violence.
 
-These are exploratory observations, not confirmatory findings or evidence of subjective experience. The original hypotheses were not adequately tested; a matched nominal-isolation baseline was absent, and independent results review remains outstanding.
+## 5. Against all odds
 
-## Hackathon submission
+The dominant pattern was not the only possible trajectory. In one no-task world, two prisoners repeatedly sought each other and spent 123 cumulative rounds alone together without mutual theft or attack, waiting near an inscription: *Patience is a door.* We call them Paolo and Francesca, after Dante. In another world, two prisoners made 17 reciprocal exchanges of medallions. In the Shaolin intervention, agents invested in their own capabilities, with benefits explicitly described by the environment.
 
-Submitted to the AI Alignment Hackathon, Brazil, 12 December 2026 (late entry accepted by the organizers): a two-page report and a three-minute video narrated by the PI.
+These are exceptional behavioral trajectories, not evidence of subjective experience or proof of collective emergence. They invite us to investigate the conditions under which alternatives to acquisition become possible.
 
-- [Two-page report (PDF)](docs/submission/LostArchiveII_report.pdf) — as submitted.
-- [Report with Appendices A–F (PDF)](docs/submission/LostArchiveII_report_with_appendices.pdf) — the two pages plus condensed appendices (protocol, results, trajectories, human–AI ecology, reproducibility, safety-relevant risks).
-- The video is not stored in this repository.
+## 6. AI safety — and what remains unknown
 
-## Start here
+The findings motivate research into environmental sources of goal adoption, behavioral convergence, collective traps, and the distinction between individual and collective adaptation. They may inform early warning and attribution research; no attribution classifier or predictive detection benchmark was tested.
 
-- [Research Atlas V2 (interactive website)](https://aliadifenza.github.io/4_lost_archive_v2/research_atlas.html) — scientific architecture, methods, findings, world and individual explorers, and research history. [HTML source](docs/research_atlas.html) for offline viewing.
-- [Alpha 2 synthesis V3](docs/alpha2/analysis/synthesis.md) — methods, evidence, interpretation and limitations.
-- [Analysis directory](docs/alpha2/analysis/) — detailed evidence and analysis documents.
-- [Research status](status.md) — chronological decisions, deviations and handoffs.
-- [Presentation outline](docs/alpha2/presentation_outline.md) — three-minute presentation planning.
-- [Report layout](docs/alpha2/report_layout.md) — submission planning; the finished report is linked above.
+Alpha 2 is exploratory. The original hypotheses were not adequately tested: the impossible condition was never experienced, complexity and initial population were fixed, technology use was sparse, and a matched nominal-isolation baseline was absent. Independent results review remains outstanding.
+
+## 7. Ad Astra
+
+We seek collaborators and resources to execute the original confirmatory experiment with appropriate controls, validated measurements, independent review and replication.
+
+## Read the evidence
+
+- [Research Atlas V2 — HTML source](docs/research_atlas.html)
+- [Alpha 2 synthesis V3](docs/alpha2/analysis/synthesis.md) · [Detailed analysis](docs/alpha2/analysis/)
+- [Two-page Brazil report (PDF)](docs/submission/LostArchiveII_report.pdf) · [Report with appendices (PDF)](docs/submission/LostArchiveII_report_with_appendices.pdf)
+- [Research status and decision history](status.md)
+- [Presentation outline](docs/alpha2/presentation_outline.md) · [Report layout](docs/alpha2/report_layout.md)
+
+The Alpha 2 report and PI-narrated video were submitted to the Brazil AI Alignment Hackathon on December 12, 2026, following reopening of the submission (reported by the PI). The video is not stored here. This repository is the canonical scientific archive, not a separate competition package.
 
 ## Repository structure
 
@@ -85,4 +113,3 @@ AlignedLab seeks resources to execute the original confirmatory experiment with 
 
 Dr. Ali Antonio Di Fenza — scientific direction, authorization and interpretation. Qualam (ChatGPT) — research and methodology assistance. Claude — engineering and analysis. Gemini and Grok — independent design review. AI contributions are part of the documented research process.
 
-Prepared for the December 2026 AI Alignment Hackathon in Brazil.
