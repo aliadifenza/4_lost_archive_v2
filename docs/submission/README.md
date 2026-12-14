@@ -1,4 +1,6 @@
-# docs/submission — Hackathon submission (12 December 2026)
+# The Lost Archive II: Toward an Evolutionary Ecology of Multi-Agent Cooperation / The Dark Side of Alignment
+
+docs/submission — Hackathon submission (12 December 2026)
 
 | File | What |
 |---|---|
